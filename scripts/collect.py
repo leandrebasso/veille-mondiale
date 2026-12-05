@@ -132,6 +132,8 @@ def point_gdacs(entree):
         return None, None
 
 
+NIVEAUX = {"green": "vert", "orange": "orange", "red": "rouge"}
+
 TYPES_API = {
     "EQ": "Séisme",
     "TC": "Cyclone tropical",
@@ -168,17 +170,20 @@ def catastrophes():
             continue
         vus.add(identifiant)
         code = str(proprietes.get("eventtype") or "").upper()
-        libelle = TYPES_API.get(code, "Catastrophe")
-        nom = (proprietes.get("name") or proprietes.get("description") or "").strip()
-        pays = (proprietes.get("country") or "").strip()
+        if code == "EQ":
+            continue
         niveau = str(proprietes.get("alertlevel") or "").lower()
+        if niveau not in ("orange", "red"):
+            continue
+        libelle = TYPES_API.get(code, "Catastrophe")
+        pays = (proprietes.get("country") or "").strip()
         liens = proprietes.get("url") or {}
         adresse = liens.get("report") if isinstance(liens, dict) else ""
         sortie.append({
             "id": "gdacs-" + (identifiant or str(len(sortie))),
             "cat": "catastrophe",
-            "titre": libelle + ((" : " + nom[:120]) if nom else ""),
-            "resume": (pays + " — " if pays else "") + "Suivi par GDACS, niveau " + (niveau or "vert"),
+            "titre": libelle + ((" — " + pays) if pays else ""),
+            "resume": "Épisode suivi par GDACS, niveau " + NIVEAUX.get(niveau, niveau) + ".",
             "lat": float(coordonnees[1]),
             "lon": float(coordonnees[0]),
             "temps": proprietes.get("fromdate") or proprietes.get("datemodified"),
@@ -186,7 +191,8 @@ def catastrophes():
             "url": adresse or "https://www.gdacs.org/",
             "source": "GDACS",
         })
-    return sortie
+    sortie.sort(key=lambda e: e.get("temps") or "", reverse=True)
+    return sortie[:40]
 
 
 CATEGORIES_EONET = {
@@ -345,16 +351,21 @@ CREDITS = [
 ]
 
 
+def ressemble_credit(valeur):
+    return bool(re.search(r"Photo|©|Getty|AFP|Reuters|/", valeur or ""))
+
+
 def sans_credit(titre):
     for motif in CREDITS:
         titre = motif.sub("", titre)
+    titre = re.sub(r"^[^\w«\"'À-ÿ(]+", "", titre)
     return titre.strip(" -–|")
 
 
 def media_de(entree, defaut):
     titre = sans_credit(titre_propre(entree.get("title")))
     source = entree.get("source")
-    if isinstance(source, dict) and source.get("title"):
+    if isinstance(source, dict) and source.get("title") and not ressemble_credit(source["title"]):
         return source["title"], titre
     trouve = re.search(r"\s+-\s+([^-]{2,40})$", titre)
     if trouve and not re.search(r"Photo|©|Getty|AFP|Reuters", trouve.group(1)):
