@@ -1,41 +1,65 @@
 {
- "updated_at": "2026-12-05T17:32:17+00:00",
+ "updated_at": "2026-12-05T23:26:37+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Des frappes russes font au moins huit morts en Ukraine - franceinfo",
+   "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-05T17:32:17+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-05T23:26:37+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZV9ESkwyU3B5d250TmliZWgxSWdBdU9NY0QyZi1vZnItMTkydzVzWURKekFybVM0SkdqT2t0M1dRZ21MOFd5bDhUa1ZTWlFlVHh4MFpocTVyZDBsU1J1ZEJLcFpPRV85dUJ3dXZkTVIyNnhkTTZpa21HU3JXbjJKZk1lYzRad293MkJsRVNpVlBuTlljNTcybXFnNzBjQTBJNzN5dTYxX1JIbkgwWkxRcnRWMHRMaGs3czFfZ1RXamZ5YURQVXRzMVhsUmE?oc=5",
-   "source": "franceinfo"
+   "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot - Le Monde.fr",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-05T17:32:17+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-05T23:26:37+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSnlsVzVpY3lTWUJIZVE3amd1dkdrMm5WVlU3V093OE15cVlTWXdoZ0JsWmZQLXhacmtCVkFlMHM4clFCdkNZRGRNcmNua3NlRWN1VDJQeDlmY1VUbEtlSFV2dFVHYTMtQl9YVko1VWx5YlRiR0pOQjNjMmMzRmdldy1CVlZuTGFuQXRRUkVlNXJFUWpYZnJySDNHUXlzZGdLMHlzZnFCb2prdlBaaHRJdDBmQ0h3eG0xMVlWYmFMN0Z1dmdsQnVFd042MmozV3UtNS1nYzdybm1WTEpOZkhCVHlGMlp0dmMzZy1Qd1FNVm5yN1QteU1faFl3X3FaTXZUQ2V3LUpwRnZoMG9HdndUcjB5aUNtWjRPbTlna3JybVQ3UXRQYm1FN0JILUFsRkRQNmhJZVIzX2FCWVMyUFR0cjJkTFM5QQ?oc=5",
+   "source": "Le Monde.fr"
   },
   {
-   "id": "politique-2",
-   "cat": "politique",
-   "titre": "Législatives anticipées dans la partie turque de Chypre: une nouvelle relance de la réunification?",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 35.1,
-   "lon": 33.2,
-   "temps": "2026-12-05T17:32:17+00:00",
-   "gravite": 1,
-   "url": "https://www.rfi.fr/fr/europe/20261205-l%C3%A9gislatives-anticip%C3%A9es-dans-la-partie-turque-de-chypre-une-nouvelle-relance-de-la-r%C3%A9unification",
-   "source": "RFI"
+   "id": "usgs-us6000ufzl",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "103 km au nord-nord-est de Tatsugō, Japan",
+   "lat": 29.3134,
+   "lon": 129.9919,
+   "temps": "2026-12-05T20:28:38.763000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufz5",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "south of the Kermadec Islands",
+   "lat": -32.3153,
+   "lon": -178.2411,
+   "temps": "2026-12-05T19:22:37.150000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufxr",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "83 km au sud-sud-est de Mil’kovo, Russia",
+   "lat": 54.0502,
+   "lon": 159.2687,
+   "temps": "2026-12-05T15:45:13.519000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
+   "source": "USGS"
   },
   {
    "id": "usgs-us6000ufxa",
@@ -182,30 +206,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us6000ufsm",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 6,4",
-   "resume": "Fiji region",
-   "lat": -21.8333,
-   "lon": -179.6413,
-   "temps": "2026-12-04T22:15:57.515000+00:00",
-   "gravite": 6.4,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ufpy",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,0",
-   "resume": "Prince Edward Islands region",
-   "lat": -43.8307,
-   "lon": 41.571,
-   "temps": "2026-12-04T18:30:30.971000+00:00",
-   "gravite": 5.0,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001354",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Îles Salomon",
@@ -222,11 +222,11 @@
    "cat": "catastrophe",
    "titre": "Cyclone tropical",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.99,
-   "lon": 85.95,
+   "lat": -4.93,
+   "lon": 85.59,
    "temps": "2026-12-03T06:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=13&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=14&eventtype=TC",
    "source": "GDACS"
   },
   {
@@ -243,6 +243,174 @@
   }
  ],
  "news": [
+  {
+   "cat": "International",
+   "titre": "Italie: les personnels de santé dans la rue pour dénoncer le sous-financement du secteur",
+   "source": "AP - Alessandra Tarantino",
+   "url": "https://www.rfi.fr/fr/europe/20261205-italie-les-personnels-de-sant%C3%A9-dans-la-rue-pour-d%C3%A9noncer-le-sous-financement-du-secteur",
+   "temps": "2026-12-05T23:14:18+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Lignes de défense - L'impossible défense sol-air de l'Ukraine - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampvTlY2RkNXaXRIWGJ2NTQxbDR1dlJKWmdPVG1zRzFCVlZWa05RUUZ4Y1lCMk02NDlRd1owSGx0TlNEc00wSGtnNC11Y1hMWUlnMnE1QzhiU2ZncGk4YWxuYmhQVnZ0TW1PRzRCdnhOSWh1Z3hSUHZ2eVd2MlItUGJyTmNjamJveExDa1VGSk53dy1FVXNLa0VuaEo0Tl9IWFNvdmliSzdMY1N4VEE?oc=5",
+   "temps": "2026-12-05T23:00:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+   "temps": "2026-12-05T21:51:13+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSnlsVzVpY3lTWUJIZVE3amd1dkdrMm5WVlU3V093OE15cVlTWXdoZ0JsWmZQLXhacmtCVkFlMHM4clFCdkNZRGRNcmNua3NlRWN1VDJQeDlmY1VUbEtlSFV2dFVHYTMtQl9YVko1VWx5YlRiR0pOQjNjMmMzRmdldy1CVlZuTGFuQXRRUkVlNXJFUWpYZnJySDNHUXlzZGdLMHlzZnFCb2prdlBaaHRJdDBmQ0h3eG0xMVlWYmFMN0Z1dmdsQnVFd042MmozV3UtNS1nYzdybm1WTEpOZkhCVHlGMlp0dmMzZy1Qd1FNVm5yN1QteU1faFl3X3FaTXZUQ2V3LUpwRnZoMG9HdndUcjB5aUNtWjRPbTlna3JybVQ3UXRQYm1FN0JILUFsRkRQNmhJZVIzX2FCWVMyUFR0cjJkTFM5QQ?oc=5",
+   "temps": "2026-12-05T21:49:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
+   "source": "REUTERS - Sarah Meyssonnier",
+   "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
+   "temps": "2026-12-05T21:49:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte",
+   "temps": "2026-12-05T21:28:12+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Ambassades endommagées en Ukraine : l’Union européenne condamne les frappes russes - Libnanews",
+   "source": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQVhTRDRxWXJqd052UmFOMmxwQlpTcFA4aUJoVm9iYVFOUUEtOWNDeGVXSWRKcTk5UmlVamFlT1lXb0E2VWNBTHM0emhpbUZPeDVabjZVVkR2TXhXRlZzQ3VwUW1NVzRDWGVnYnNfczVxX3EyWVVZQXRkRGNXTzlnYk14SWk5MXhVN2h1TnBEV2xjRnhXTGhHYll4QVBhQzhPallIdA?oc=5",
+   "temps": "2026-12-05T21:02:24+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Al-Hassan Miqdad Ali, du Nigeria, remporte la notre Concours international de mémorisation et de récitation du Noble Coran - Grande Mosquée de Paris",
+   "source": "Grande Mosquée de Paris",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDFfUFZFSGNld3FaTUlIdEhkQzZnSW5IYjRFUlU3cjc5RDhlODczaEV0cHAtUm9hYzNENXpTYnN6cVBzWVgxNjB4UWdkTnpKcFpFbllSVWNtZ19EOEdDZW9rYlFKRW1FTG5sWmdkUVJST3N5NHNfSnlKSHMtZ1EtenpvQzFJTm85WC1BakI5UXprYTZEUWhPak9KZHJuMmR5Qk4wNk1YRmtCMXpzekdsbnhYRQ?oc=5",
+   "temps": "2026-12-05T20:58:23+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Paul Gogo : \"Poutine s'est beaucoup servi de la réécriture de l'Histoire pour asseoir son pouvoir\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+   "temps": "2026-12-05T20:54:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
+   "temps": "2026-12-05T20:17:25+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
+   "temps": "2026-12-05T19:40:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Attentat de Fort Hood en 2009 : le tueur a été fusillé au Texas, une première depuis 1961",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-attentat-terroriste-de-fort-hood-en-2009-le-tueur-sur-le-point-d-%C3%AAtre-fusill%C3%A9-au-texas",
+   "temps": "2026-12-05T19:33:45+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
+   "temps": "2026-12-05T19:24:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "«Sextorsion» en ligne: Meta supprime près de deux millions de comptes au Nigeria et en Côte d'Ivoire",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261205-sextorsion-en-ligne-meta-supprime-pr%C3%A8s-de-deux-millions-de-comptes-au-nigeria-et-en-c%C3%B4te-d-ivoire",
+   "temps": "2026-12-05T19:21:11+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "«Sextorsion» en ligne: Meta supprime près de deux millions de comptes au Nigeria et en Côte d'Ivoire - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMjRyNVl2TVVKMFJiZFVXVkRPM0xncUpVNTJxczdHa3QtMy1ERGhta2UxeTZOY21Oc29GUWdFd2I5a1pGQ0VuNl8xYll4aC1SaG45LXNxNU5ielJEbzRHLTZ2TmJuTUg0X2g4cmhrQTFuaDF2STBHWWVfWGlldm1YWVVnUEFMZmxZOXJNUUY5YTRGMlAySVJ6Z1UwRERZXzJwYXFOR282c2Q3ZXFwNXhfMzladGFJNmxZa3BiNHRFM3RVYUwtUFJ2VGVKcHRNUWRVTVBtRFl3Unh1cWIwWF93?oc=5",
+   "temps": "2026-12-05T19:21:11+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "« Impressionnant ! » : des milliers de personnes devant la base sous-marine de Saint-Nazaire pour le feu d’artifice des festivités de Noël - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOaDZiVlJiY2V0LWRvMjJZVkVrN0x6VWVwd2VQODh0NE1fdUN5TnFJcWZqZjk5Uk9VUUlDUU9KZTVtWmViUkxkeHBuamhtekpMOVRMZTVPNEFaX2MwYnpib0h2c005bW5VUEpoUGRFY213SHlaelRMWmR5TXVMbmphdWR5MHcwUVR5ZUwzNlFWampndFVkUGxuekk3WjdvUW5aN3ZTb1ZjR3QxWTRORmc3dW53NXNhM3dzQkVBZVVLVFVtWVRFemZmZXF4VWduSUVJb0JvNDJlOW5TbVJ0dkQ1RlNoc2R6eWhra19aLXhvU1VDZUxBdEtoR1hFNzFlSnJRWFFxQW9CZWlJVnJWaWlCdVNQNE5yVXI2ZnRhSlE1aXBiSVZzb21qTzBhZS04RmN3M1llLW5xcVM?oc=5",
+   "temps": "2026-12-05T19:20:25+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+   "temps": "2026-12-05T18:52:56+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Sécheresse 2026 : la commune de Port-en-Bessin-Huppain reconnue en état de catastrophe naturelle - Actu.fr",
+   "source": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNblVwRnZvYmRBNWFPOUNNRUt6WFNMc0hpT1RyN1Q5LWowYXhnSjl0bC1RV3NCcktJekc3T05BRW9OTnhidzhmbTJWSzhkWGtYSXpkeVFNaTJfRzU4MGt4NmRxQlpuX2xHZUhVWWhkYWVxUjJaQzBjUVotNnNCNG5DRXJ1T1QtN3M4R2x0VkpBcDlSbnJnU20xbTdYZG92WWpzSXQ2aEcwMXRQNWZkbXR4eTJKVmNnX1JhS3BPeDRnVnczWWRINTV0WVVoWGplTjh6ckY2cjNrYlhSY0JhRF9OZ3ZFNDFrMXhsUWhMMWp1Z3FLRWh2UHc?oc=5",
+   "temps": "2026-12-05T18:40:02+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "En Amérique latine, la poussée de l’extrême droite s’accélère - L'Express",
+   "source": "L'Express",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXNodmszc3FBdTY3M3d4MkIzUUlnZUV0NGFnNmV5R1NKWjk0Y2laMmJFOGc4aC01cDhSSkN0WlJya2twZTNoQkFfREF6X0YzYmlDSWxTVFR2RzkzWFFOWl9ucnhkcHJxbmc4RURva19KNl94S08ySjNzeWxPa0x3MDlzV3l3QlFna1FDY2FLVXl2ZnZFSTNjTjdudFBCUXF4dWRrNnc1VjNKMjl4eWotRDlHcU9za0E?oc=5",
+   "temps": "2026-12-05T18:34:48+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
+   "temps": "2026-12-05T18:32:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un millionnaire de la cryptomonnaie cherche à établir son propre État libertarien dans les Caraïbes",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-un-millionnaire-de-la-cryptomonnaie-cherche-%C3%A0-%C3%A9tablir-son-propre-%C3%A9tat-libertarien-dans-les-cara%C3%AFbes",
+   "temps": "2026-12-05T18:22:37+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Drame en Chine : un semi-remorque prend feu dans un tunnel autoroutier, au moins 26 morts sont à déplorer - Centre Presse Aveyron",
+   "source": "Centre Presse Aveyron",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb2N1RHFqRS01TVVoaHo1aUFQbVFrMFVTYjVTV1JfZnFEbG9nbEpIRWRZRmpGcVVuUzdLTE93X1F5dldXeXlYdlllRjZMTW5VU0lBTlRIdjdVQUgzTE52VnJkVEZ6NnpEcGJ5c2lCR0p4N3BlRUU1cFA1Ymg4aUl0SHU2UmRvU3BuNkdNaU9DMjY0VE5ySzl3WnFydWxUSkNHTGlfNUtIaElrVk1QbG9ZYmFpQ29pM1hTQmZjN2UwcHo4a29FY2dsbHBKVUNKRlpEWHlGbURpcDFLTzJuYzJGODE2blVQeFAxZUc3M3g3dUQyakk?oc=5",
+   "temps": "2026-12-05T17:56:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Liban: le chef du Hezbollah hausse le ton contre le gouvernement et appelle à «un combat pour l'existence»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261205-liban-le-chef-du-hezbollah-hausse-le-ton-contre-le-gouvernement-et-appelle-%C3%A0-un-combat-pour-l-existence",
+   "temps": "2026-12-05T17:51:33+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Des frappes russes font au moins douze morts en Ukraine - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUW5fUEJiTEh0clk0cEZ3VjF5WXhFRUt4cXNLU1pxa0RITkVaU2gxcEJtdFFPcWdNYmk5bzFSdDlQMDhpTWZOZXpmYXdfYnY4RGd3NjFDUWsxX2hzVW9OcjYyWVdXb1IxOUU2U040Zlo0dGRQQ0JHVGRqZlNQSlJNV0s1NHVsQjByTzRYeWU3RTJHaVctbHpGOXE1TWI0cDVYYnhzU3RJc29SNEExVFJHRC1vV2tyal9HZFZTNC1LR19wQk5GSU5uWGpqaVB3aUNsQklsdW5n?oc=5",
+   "temps": "2026-12-05T17:41:00+00:00"
+  },
   {
    "cat": "International",
    "titre": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
@@ -265,18 +433,11 @@
    "temps": "2026-12-05T17:05:06+00:00"
   },
   {
-   "cat": "International",
-   "titre": "«Quand la Chine manipule le monde», de la sinologue Valérie Niquet",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/livre-international/20261205-quand-la-chine-manipule-le-monde-de-la-sinologue-val%C3%A9rie-niquet",
-   "temps": "2026-12-05T17:02:38+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "À Doha, Lavrov exploite la fausse conversation Macron-Burnham pour écarter l’Europe - L'Echo",
-   "source": "L'Echo",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaUVHQ2szSEp6em82QUxjMWRDY1hyUVYzQk5Ja0NWYVgzVnF0S0ViVEZsZTFnZGVTZnhEenRDMjFSUXJGdE5PMVgxb2d6SF8yNERCRk9GZUZQejViZ1pRbnlQVXJmY1ZsVFN1STVQa0NST1lacnNrUFZpYnJmWXk2bjdpZjZuNUJ1ZW9EZWJTY2pUVG9ZSUFxZzJzTmVOVk5IYkFyWExtbTlEdnpiTkdaVXEza3NpRnZuLUtyczg5c0Uyak1HVkV2ZVdpNDNwY09INnE0M1E0MFlZZ3ExZW1peTRRZw?oc=5",
-   "temps": "2026-12-05T16:48:31+00:00"
+   "cat": "Afrique",
+   "titre": "Près de Châteaubriant, un accident de la route impliquant trois voitures fait plusieurs blessés, dont deux transportés à l’hôpital - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNkF3ZmZmOExOVFA5NWhnNTdpTWNIZWhxSmNsc0tpWGw5QWlIZGlpVjFrSnN2ci02d0RiSlhabmlaOUFNVjFXWnc4NUlPd1VUelJNRFRRNkVUb3R1UlN1TnlXRTdpVkp2eTZiZTFwRWhPVjdINThVUlllTmxGa3BZUzhpOGcwZHNaOXhJNF9aVmtBRVFnazFpMHVjRU1FVXJvNDhMTjM5QmZlSXdpVVd5TElzeTBmTkFKX0lYdzZNUGFnOGJkTVRjSXozM0NuY0t3Z2RYaXlVdVctWEpIMTEyejRidWNNSGZUM2VoVFp0YzNwc2FsdzFBbkxjUTdfWnVqaFM5N092a0I1Rlp2bV8xcUQtSEdJV1IySUoxZ2dsX1BtN0FIcHQyMS1rYTdraWdETzZseF9LT18wS1FjUXhKckxoU3M?oc=5",
+   "temps": "2026-12-05T17:01:34+00:00"
   },
   {
    "cat": "International",
@@ -286,11 +447,11 @@
    "temps": "2026-12-05T16:47:51+00:00"
   },
   {
-   "cat": "Moyen-Orient",
-   "titre": "\"Tout a été détruit\" : la bande de Gaza inondée, l'ONU exige la levée des obstacles à l'aide humanitaire - TF1 Info",
-   "source": "TF1 Info",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSWxGRkJxX0hBOG9Za2xSQ1NKN1k3ZHF6Z1Z4ZVVXWi12b1hTQXZZTGVURWd2OGVtTWpVMlFja3pHVXB1b0plc3FqenZ4RVlMaGp3Y3VCRnZsdlRHUGlKb2ttRExXWXZYQ2hmZ3h0MkZwRFI4ZlVJeWQ2S1VKdjB6N3o5eWJROWxhd05ZZnhvdDU3d19LTUsyTnZoTy1mLXR0VnlxT01xamxVODJQSnJYelByWUpEVnZibk1mZGtoZ09HRkVjSURTMWdCVk5taWNGNG1HWHd6bTlxaGFSSFh3OUgzSnotdTdrMFNWemZuTHA?oc=5",
-   "temps": "2026-12-05T16:30:44+00:00"
+   "cat": "International",
+   "titre": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+   "temps": "2026-12-05T16:32:54+00:00"
   },
   {
    "cat": "International",
@@ -314,13 +475,6 @@
    "temps": "2026-12-05T16:20:27+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNaTZUZGFHSWdTNUh2QlBJbXJETEJMM2hPdGFYQTdfN0FONk44Q1J4RnFlaW1jWU9rVjhWd213amhwazJ5N2wweFFrWWxfZ2JuaGotNTZUUmVRQXFwZnhlLUtDdEpuUlliVUpzMEZWTzJEbFQzMmo4TVJZWUZ4cktFT3I4ZGdRajE5dzQ5MkFTQnRXWWdJT2M0SVp4M2ttTGRhSUoyWHM3czE5UXZ6cXFIa3AyRXJQaUdacDZOU0JsWXFPTXB2Z0FOTHZDQi1PNWpnRVJ2Z0hsQUdKR3Q2cjZyTjgzZDhqWG9HekEzZDNFMzV2aXR2V29WWGJRWHVLRXFEYUd2all3?oc=5",
-   "temps": "2026-12-05T16:20:27+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Indonésie - Papouasie : le bilan des violences monte à 62 morts (police)",
    "source": "France 24",
@@ -340,13 +494,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-guerre-en-ukraine-moscou-accentue-la-d%C3%A9stabilisation",
    "temps": "2026-12-05T16:14:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pakistan : la prise d'otages est toujours en cours",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-pakistan-la-prise-d-otages-est-toujours-en-cours",
-   "temps": "2026-12-05T16:14:04+00:00"
   },
   {
    "cat": "International",
@@ -377,6 +524,13 @@
    "temps": "2026-12-05T15:41:15+00:00"
   },
   {
+   "cat": "Moyen-Orient",
+   "titre": "F-16 abattu dans le détroit d'Ormuz : Washington accuse l'Iran, Téhéran dément... Vers une nouvelle escalade - L'Humanité",
+   "source": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTmtZZEFXNW9KMGR5YVRFSEhhLTI5SHJleExkbXFkczJfZ0pqY0hPSkdyMGxZSDVfLUd0bmFLS1ZxRlNPV25TU1Q5RUhTTjI3TFY0LVd0UklTUDFkZzBmRFQ3QXdLQnhpckdCb0dGLXpGaHUwZUNxMng4T0RHTmFxWEg5T3FwTVZUWHg5VG43OTZXcmIzb1BOUG9nNURDMXJPcGRVYW5IWmx2SGV2aEtSai1aLWZ2UG9iWHQxcmFqM1VZSnBBZ2g0d3FrYlRmcmlHd2dHNDFWdnpPb2VNUkE?oc=5",
+   "temps": "2026-12-05T15:33:34+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Au Liban, le Hezbollah mobilise ses partisans et durcit le ton contre les autorités",
    "source": "Le Monde",
@@ -398,25 +552,11 @@
    "temps": "2026-12-05T15:26:08+00:00"
   },
   {
-   "cat": "Afrique",
-   "titre": "L’Europe au Sahel La tentation du déshonneur - La Nouvelle Revue Politique",
-   "source": "La Nouvelle Revue Politique",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0Z2OFhRRm1sZlhOY0hMRkJ3clFiN0t1RDd5T3VadnJ5dlVfMzR1Yi1VWHN6TTJEMUQ2c3JLWnNWdm9aNW5LSHJMd2MwbGg1eUFIUzRPZWRMaXdMX2d0R2lkRTFnTTVQMUhwZUhXTUtMMWxKcmNCbWo3dGQ2bVBpZTh1VXI?oc=5",
-   "temps": "2026-12-05T15:19:41+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Attaque d’un projet minier au Baloutchistan : au moins cinq morts et des dizaines d’otages",
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/pakistan-attaque-d-un-projet-minier-au-baloutchistan-au-moins-cinq-morts-et-des-dizaines-d-otages_292977",
    "temps": "2026-12-05T15:17:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Nos journalistes racontent les printemps arabes",
-   "source": "20 ans de France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-nos-journalistes-racontent-les-printemps-arabes-20-ans-de-france-24",
-   "temps": "2026-12-05T15:17:02+00:00"
   },
   {
    "cat": "Ukraine",
@@ -434,150 +574,10 @@
   },
   {
    "cat": "International",
-   "titre": "La France va diviser par deux le nombre de visas touristiques accordés aux Russes",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261205-france-va-diviser-nombre-visas-touristiques-accord%C3%A9s-russes",
-   "temps": "2026-12-05T15:08:11+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html",
    "temps": "2026-12-05T15:00:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les baobabs de contrebande, “dernier caprice des ultrariches d’Europe de l’Est”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/environnement-les-baobabs-de-contrebande-dernier-caprice-des-ultrariches-d-europe-de-l-est_292460",
-   "temps": "2026-12-05T14:43:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
-   "temps": "2026-12-05T14:30:06+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Voiture autonome : la France soutiendra le déploiement de la conduite assistée de Tesla dans l’Union européenne - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPQTRYVUVaZGJGNzE5SHRBX25KNUlTdE5nNTJ5VUp5QnRNMGE1eUM2Vzk1VEtLUEFVcVJYMUNWSzRvcXpKSmY1cGhaWkNjaENrQkMweVE3VDhZM2ZaNHU0MldrT0h3cWZDV2lOeFhzUlhMR2Q0M3k5LWphVV9xUjRnZ1puQUdpUzBTemlXN1FCRHJYbm1vMWlKRTUxQklMQjlMVlZWbjMxWGtZTW5XRlAxWnR5X2NZRHUxMjU2eFNiZVNuTnVyUXdpdXktS01hSlRQWXZtWDhjU0lHMF83bkd4bjZpcjBqUTRhYUFrRmhmdldBN3ViVE8zRkNxUTg0UlNodFJXWE4tek5wdEpyZEwwVlpqYTc4U01Ya2pSSGFWczRpWllLOElXcg?oc=5",
-   "temps": "2026-12-05T14:14:26+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Salvador, derrière le succès sécuritaire de Bukele, des procès collectifs et des prisonniers politiques",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/droits-humains-au-salvador-derriere-le-succes-securitaire-de-bukele-des-proces-collectifs-et-des-prisonniers-politiques_285978",
-   "temps": "2026-12-05T14:05:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Suisse à nouveau épinglée par le Conseil de l'Europe pour son inaction climatique",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261205-la-suisse-%C3%A0-nouveau-%C3%A9pingl%C3%A9e-par-le-conseil-de-l-europe-pour-son-inaction-climatique",
-   "temps": "2026-12-05T14:00:00+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : la France va diviser par deux le nombre de visas touristiques délivrés aux Russes - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeE9fbDM4NWVncjItZ193bHhldERZajZnMnl4TENibzlmWE00VGg1NE02YkVVN1FuMjZ4eFJ0MDQtMTgxOUNsRlVmU0FUemFTQllRRDU2dk1ia1VDNFo4SHpLVHJvSHZNVk5oWXFLQU9YYnpldFJaelI0YVZmbGZuSTkxbjJZcVFha3JYQ2FuRVN3Vzg5SGpJb0o4Y1A2QVRocUNnYXlmUlhyMGhHcUp2WjBzSFQzaUljaE53cXplemVmVjFOa2lObEgzZEM1N3VET0JxcUtUaF9tNW5KUFlTQWZBVy1jT1Q5SWtBbjNuSEsxeEN2cjJ4a2cyekZ1VHduOXZMU3pUQVFSSFpZaHpBTDZ1NTBfckJs?oc=5",
-   "temps": "2026-12-05T13:59:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Législatives anticipées dans la partie turque de Chypre: une nouvelle relance de la réunification?",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261205-l%C3%A9gislatives-anticip%C3%A9es-dans-la-partie-turque-de-chypre-une-nouvelle-relance-de-la-r%C3%A9unification",
-   "temps": "2026-12-05T13:52:32+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ukraine: au moins huit morts dans des frappes russes",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/info-en-continu/20261205-ukraine-au-moins-huit-morts-dans-des-frappes-russes",
-   "temps": "2026-12-05T13:47:30+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
-   "temps": "2026-12-05T13:43:51+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\"",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261205-dany-laferri%C3%A8re-le-premier-pays-d-un-%C3%A9crivain-est-sa-biblioth%C3%A8que",
-   "temps": "2026-12-05T13:11:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "De plus en plus de débris spatiaux tombent sur Terre chaque jour",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/pollution-de-plus-en-plus-de-debris-spatiaux-tombent-sur-terre-chaque-jour_269953",
-   "temps": "2026-12-05T13:00:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
-   "temps": "2026-12-05T13:00:07+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "ALBI. La Maison de l'Europe du Tarn veut rapprocher l'Union européenne des citoyens - letarnlibre.com",
-   "source": "letarnlibre.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWFFseVV1YTF0dlJvZFRwTm04QlBBY0E0Z3RjNUg1blZPOFQ4a25OdGVxREZfNVBnV2R5OTJ6czc0cmR1VC1rcnJEYVlyeGdEZXJDOEF6TGpvbC1XYVZaaUVYQzYyWVNYRm9PR3BSb2otUU90ZmJhVTFHRzVldU5neUxrdmNubllqLVZFa3lqVkJUYTZTUlVMeUtCXzZfVTJRTUdESWNqcTRWUnBaNS1Tb0FiU19aZ0hubEszdlBtcGNYQzd4?oc=5",
-   "temps": "2026-12-05T13:00:00+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Centre du Nigeria : des hommes armés tuent au moins 50 personnes - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFhHU1Y0TGNLT0UxdHByTnpNSHprUXFIaGFMTHNjdTNsS1c3bVkxSmZQcTc1S0lHSFloZkZuVmt2cU5SNjdKY1phZmhFX1NYNG50STFra3ZpY1haMXh6MlZ0b1g0dV9wcXh2eFhYZkVvUnZqLVZEQXJiVE9ZanV1Z09fWHBrcnRSOEZwS2p0dHhnZ3V2OEp0enZWaDRieVdWSjRkUHhTWERYaDI4TnFrVA?oc=5",
-   "temps": "2026-12-05T12:56:00+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Fissures à Bayeux : 30 jours pour les déclarer après l'arrêté sécheresse du 13 novembre - www.actual-immo.fr",
-   "source": "www.actual-immo.fr",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHb2dYOUs1Tk5sRDBybko5YVQ1M0xaQVJpTm5ZRy1GM3RaV2FESFFiOUNXczUtMWc4OEJlcEl6VmJCN1k2bHVDdEhJWlhiWkRScmpxNnNCSnpqaHNGX2xwOTk4dnhaU0tqQUJmUzJCUEVnS0V6TFRIQy11ckM?oc=5",
-   "temps": "2026-12-05T12:55:00+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Nigeria : plus de 30 morts et 1 000 maisons incendiées lors d’attaques dans le centre du pays - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNczdGOTFiTnJ0M2w3dUViTm5NLS1uN21GZDRHVDJYbHVXY1NESFdfd3RHZlNMR1huT2wxTVIyTUlQVXJkYW9mejhmRFlYazc4aF9OT0FvVnpHa0V6ZDl1a1B3T0thZVpsRVYxR19PTldfM3pTbVM5c0k3TmdJRDdyNmZxdmtTVlpxUXZ4WHFUUmNTTktHTzNnT3NtdE41dHIxZldRYTJvX2lzdDBSbnpWWUVfTm9hNUFkVm1zOFVwT0dhV1NoZmZtOWVIRGN4S0F1SHY4?oc=5",
-   "temps": "2026-12-05T12:45:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Japon: alcool, sorties... les militaires américains à Okinawa soumis à un régime drastique",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-japon-alcool-sorties-les-militaires-am%C3%A9ricains-%C3%A0-okinawa-soumis-%C3%A0-un-r%C3%A9gime-drastique",
-   "temps": "2026-12-05T12:43:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le report du sommet Turquie-Afrique prévu à Tripoli révèle les limites de la diplomatie d’influence d’Ankara",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html",
-   "temps": "2026-12-05T12:30:09+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Des hommes armés tuent au moins 50 personnes dans le centre du Nigeria - 20 Minutes",
-   "source": "20 Minutes",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUGJtX3RoMzZNc3hBM0hPYkx0WnE4RXpsaGh2d0l4RXhUNl9Lemk3a1M5cjI3emkyT2pvUnp6WFdoOWltY0VteGdWVkxnelhwM3AwMmpyR0twS1U1eTBBQWJWenFJcjlTOE5jdjNBYk02N1JNYlZzOWprMHJ4RWhKY2JjZVk5VU5SWk9Uck9ackhjTDlZZklVaGp0S3ktbTBJNndQUF9fUWM?oc=5",
-   "temps": "2026-12-05T12:29:00+00:00"
   }
  ],
  "avertissements": []
