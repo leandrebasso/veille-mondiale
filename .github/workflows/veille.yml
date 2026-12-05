@@ -36,4 +36,11 @@ jobs:
             exit 0
           fi
           git commit -m "Données du $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          for essai in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            sleep 5
+            git pull --rebase --autostash origin main || true
+          done
+          exit 1
