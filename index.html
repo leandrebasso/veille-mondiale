@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille mondiale — conflits, séismes, catastrophes et sanctions</title>
+<title>Veille mondiale — politique, séismes, catastrophes et sanctions</title>
 <meta name="description" content="Tableau de bord mondial en français : points chauds, séismes, catastrophes naturelles, alertes météo, régimes de sanctions et actualités sourcées. Données libres, gratuit, sans compte.">
 <meta property="og:title" content="Veille mondiale">
 <meta property="og:description" content="Ce qui se passe dans le monde, en français, sur une seule carte.">
@@ -52,7 +52,8 @@
     <p class="note-bas" id="note-bas"></p>
   </section>
 
-  <section class="colonne carte-col" aria-label="Carte du monde">
+  <section class="colonne carte-col" id="carte-col" aria-label="Carte du monde">
+    <button class="plein-ecran" id="plein" type="button" aria-pressed="false">Plein écran</button>
     <div id="carte"></div>
     <div class="legende">
       <h3>Légende</h3>
@@ -71,7 +72,7 @@
     </section>
     <section class="panneau petit">
       <h2>Sources</h2>
-      <p>Séismes : <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a>. Catastrophes : <a href="https://www.gdacs.org/" target="_blank" rel="noopener">GDACS</a> (Commission européenne). Météo : <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Actualités : Google News, médias cités. Points chauds et sanctions : repères éditoriaux, mis à jour à la main.</p>
+      <p>Séismes : <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a>. Catastrophes : <a href="https://www.gdacs.org/" target="_blank" rel="noopener">GDACS</a> (Commission européenne). Météo : <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Actualités et incidents politiques : Google News, médias cités. Points chauds et sanctions : repères éditoriaux, mis à jour à la main.</p>
       <p class="code">Code et données ouvertes sur <a id="lien-depot" href="#" target="_blank" rel="noopener">GitHub</a>.</p>
     </section>
   </aside>
@@ -79,7 +80,7 @@
 
 <footer class="pied">
   <div class="wrap">
-    <p>Veille mondiale — page statique, gratuite, sans pisteur. Les données sont rafraîchies toutes les trente minutes par un robot hébergé sur GitHub. Une information n’est jamais une confirmation officielle : chaque entrée renvoie à sa source.</p>
+    <p>Veille mondiale — page statique, gratuite, sans pisteur. Les données sont rafraîchies toutes les cinq minutes par un robot hébergé sur GitHub. Une information n’est jamais une confirmation officielle : chaque entrée renvoie à sa source.</p>
   </div>
 </footer>
 
