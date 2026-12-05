@@ -5,11 +5,12 @@
   var CATS = {
     seisme:      { nom: "Séismes",       couleur: "#7A4B2A" },
     catastrophe: { nom: "Catastrophes",  couleur: "#A8681A" },
+    politique:   { nom: "Politique",     couleur: "#8C2F2F" },
     meteo:       { nom: "Météo",         couleur: "#1F4E6B" },
     repere:      { nom: "Points chauds", couleur: "#2C5F45" },
     sanctions:   { nom: "Sanctions",     couleur: "#5B3E7A" }
   };
-  var ORDRE = ["repere", "seisme", "catastrophe", "meteo", "sanctions"];
+  var ORDRE = ["repere", "politique", "seisme", "catastrophe", "meteo", "sanctions"];
 
   var etat = { actifs: {}, q: "", tout: [], carte: null, marqueurs: {}, cartes: {} };
   ORDRE.forEach(function (c) { etat.actifs[c] = true; });
@@ -82,8 +83,8 @@
 
   function trier(liste) {
     return liste.slice().sort(function (a, b) {
-      var pa = a.cat === "catastrophe" ? 0 : 1;
-      var pb = b.cat === "catastrophe" ? 0 : 1;
+      var pa = a.cat === "catastrophe" ? 0 : (a.cat === "politique" ? 1 : 2);
+      var pb = b.cat === "catastrophe" ? 0 : (b.cat === "politique" ? 1 : 2);
       if (pa !== pb) return pa - pb;
       var ta = a.temps ? new Date(a.temps).getTime() : -1;
       var tb = b.temps ? new Date(b.temps).getTime() : -1;
@@ -290,6 +291,21 @@
       etat.q = el.q.value;
       dessinerListe(); dessinerMarqueurs(); dessinerChiffres();
     });
+    var btnPlein = document.getElementById("plein");
+    function basculerPlein(forcer) {
+      var col = document.getElementById("carte-col");
+      var ouvert = typeof forcer === "boolean" ? forcer : !col.classList.contains("plein");
+      col.classList.toggle("plein", ouvert);
+      document.body.classList.toggle("plein-ouvert", ouvert);
+      btnPlein.setAttribute("aria-pressed", ouvert ? "true" : "false");
+      btnPlein.textContent = ouvert ? "Quitter" : "Plein écran";
+      setTimeout(function () { etat.carte.invalidateSize(); }, 200);
+    }
+    if (btnPlein) btnPlein.addEventListener("click", function () { basculerPlein(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") basculerPlein(false);
+    });
+
     charger();
     setInterval(charger, 60 * 1000);
   });
