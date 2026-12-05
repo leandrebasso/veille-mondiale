@@ -577,7 +577,9 @@ MOTS_POLITIQUES = [
     "contestation", "grève générale", "état d'urgence", "état d’urgence", "répression",
     "insurrection", "soulèvement", "attentat", "prise d'otage", "prise d’otage",
     "offensive", "cessez-le-feu", "élection contestée", "référendum", "dissolution",
-    "arrestation", "opposition",
+    "arrestation", "opposition", "guerre", "frappe", "frappes", "attaque",
+    "élection", "présidentielle", "législatives", "censure", "coalition",
+    "négociations", "sommet", "tension", "crise politique", "grève",
 ]
 
 
