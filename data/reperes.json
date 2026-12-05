@@ -1,0 +1,160 @@
+{
+  "hotspots": [
+    {
+      "nom": "Ukraine",
+      "lat": 48.6,
+      "lon": 37.6,
+      "texte": "Guerre à grande échelle depuis février 2022 ; ligne de front dans l’est et le sud.",
+      "source": "https://www.lemonde.fr/international/"
+    },
+    {
+      "nom": "Bande de Gaza et Israël",
+      "lat": 31.4,
+      "lon": 34.4,
+      "texte": "Guerre depuis octobre 2023 ; cessez-le-feu fragile et reconstruction bloquée.",
+      "source": "https://www.lemonde.fr/international/"
+    },
+    {
+      "nom": "Liban",
+      "lat": 33.9,
+      "lon": 35.6,
+      "texte": "Frappes et tensions récurrentes avec Israël ; crise économique profonde.",
+      "source": "https://www.lorientlejour.com/"
+    },
+    {
+      "nom": "Iran",
+      "lat": 32.4,
+      "lon": 53.7,
+      "texte": "Tensions régionales, programme nucléaire et régime de sanctions internationales.",
+      "source": "https://www.reuters.com/world/middle-east/"
+    },
+    {
+      "nom": "Soudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "texte": "Guerre civile depuis avril 2023 entre l’armée et les forces de soutien rapide.",
+      "source": "https://www.rfi.fr/fr/afrique/"
+    },
+    {
+      "nom": "Yémen",
+      "lat": 15.4,
+      "lon": 47.5,
+      "texte": "Conflit armé depuis 2014 ; crise humanitaire et attaques en mer Rouge.",
+      "source": "https://www.reuters.com/world/middle-east/"
+    },
+    {
+      "nom": "Sahel central",
+      "lat": 16,
+      "lon": -1,
+      "texte": "Insurrections djihadistes, coups d’État et retrait des forces occidentales.",
+      "source": "https://www.rfi.fr/fr/afrique/"
+    },
+    {
+      "nom": "Birmanie",
+      "lat": 21,
+      "lon": 96,
+      "texte": "Guerre civile depuis le coup d’État de février 2021.",
+      "source": "https://www.lemonde.fr/international/"
+    },
+    {
+      "nom": "Haïti",
+      "lat": 19,
+      "lon": -72.3,
+      "texte": "Crise sécuritaire, gangs armés et déploiement d’une mission internationale.",
+      "source": "https://www.lemonde.fr/ameriques/"
+    },
+    {
+      "nom": "Taïwan et détroit",
+      "lat": 23.8,
+      "lon": 121,
+      "texte": "Tensions militaires autour du détroit ; exercices et incursions réguliers.",
+      "source": "https://www.reuters.com/world/asia-pacific/"
+    },
+    {
+      "nom": "Corée du Nord",
+      "lat": 40.3,
+      "lon": 127.5,
+      "texte": "Programme nucléaire et balistique sous sanctions du Conseil de sécurité.",
+      "source": "https://www.reuters.com/world/asia-pacific/"
+    },
+    {
+      "nom": "Syrie",
+      "lat": 35,
+      "lon": 38.5,
+      "texte": "Recomposition après la chute du régime en 2025 ; violences localisées.",
+      "source": "https://www.lemonde.fr/international/"
+    }
+  ],
+  "sanctions": [
+    {
+      "nom": "Russie",
+      "lat": 60,
+      "lon": 90,
+      "texte": "Sanctions de l’Union européenne, des États-Unis et de plusieurs alliés depuis 2014, élargies en 2022.",
+      "source": "https://www.sanctionsmap.eu/"
+    },
+    {
+      "nom": "Iran",
+      "lat": 32.4,
+      "lon": 53.7,
+      "texte": "Sanctions onusiennes sur le nucléaire, complétées par des régimes européens et américains.",
+      "source": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+    },
+    {
+      "nom": "Corée du Nord",
+      "lat": 40.3,
+      "lon": 127.5,
+      "texte": "Embargos du Conseil de sécurité sur les armes, l’énergie et les exportations.",
+      "source": "https://www.un.org/securitycouncil/sanctions/information"
+    },
+    {
+      "nom": "Syrie",
+      "lat": 35,
+      "lon": 38.5,
+      "texte": "Sanctions occidentales ; allègements partiels engagés depuis 2025.",
+      "source": "https://www.sanctionsmap.eu/"
+    },
+    {
+      "nom": "Biélorussie",
+      "lat": 53.7,
+      "lon": 27.9,
+      "texte": "Sanctions européennes et américaines après la répression de 2020.",
+      "source": "https://www.sanctionsmap.eu/"
+    },
+    {
+      "nom": "Venezuela",
+      "lat": 6.4,
+      "lon": -66.6,
+      "texte": "Sanctions américaines et européennes ciblant l’État, le pétrole et des responsables.",
+      "source": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+    },
+    {
+      "nom": "Myanmar",
+      "lat": 21,
+      "lon": 96,
+      "texte": "Sanctions occidentales après le coup d’État de 2021.",
+      "source": "https://www.sanctionsmap.eu/"
+    },
+    {
+      "nom": "Soudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "texte": "Sanctions ciblées des Nations unies, des États-Unis et de l’Union européenne.",
+      "source": "https://www.un.org/securitycouncil/sanctions/information"
+    },
+    {
+      "nom": "Mali",
+      "lat": 17,
+      "lon": -4,
+      "texte": "Sanctions régionales et européennes liées à la transition politique.",
+      "source": "https://www.sanctionsmap.eu/"
+    },
+    {
+      "nom": "Haïti",
+      "lat": 19,
+      "lon": -72.3,
+      "texte": "Embargo ciblé des Nations unies sur les armes et gels d’avoirs de chefs de gangs.",
+      "source": "https://www.un.org/securitycouncil/sanctions/information"
+    }
+  ]
+}
