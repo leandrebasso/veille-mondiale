@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:20:20+00:00",
+ "updated_at": "2026-12-05T08:20:55+00:00",
  "events": [
   {
    "id": "usgs-us6000ufw1",
@@ -380,13 +380,6 @@
   },
   {
    "cat": "Ukraine",
-   "titre": "Au moins deux morts et 17 blessés dans une attaque russe sur Kiev - La Libre.be",
-   "source": "La Libre.be",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeW83anVzV1lDcGxhMzJESjVEWWROSEdhQ2NudFRHdkoyUHltQzQyQnJ0YVBQYWY4VXBRR09iV1BfZ2tRZ3ZSazVkM3g3U3JvOWxMY1ZndFQxUHg5cVBiZ0JNR0Q0eUxEYktBNVFJcFlGOUtKMWI5S1hMR1hONkZiWHRpdEhoSkc5V0hWcDJGajlkamQ2VlNveGRsMnk3RHRsS2RhLWZ3VjNFalNtdFc1TlN2VTk1QzROR2tjOE1lZ2dPU1hHVTY2RzViVkRvRG9PMXBFQTVhUVR3VW9pdmUtWWltRzRvTVdBVVE1Q045RmFYT25SSXQ3UnZFTE9KYU0?oc=5",
-   "temps": "2026-12-05T06:49:00+00:00"
-  },
-  {
-   "cat": "Ukraine",
    "titre": "EN DIRECT, guerre en Ukraine : deux morts dans une attaque russe à Kiev, vendredi soir - Le Monde.fr",
    "source": "Le Monde.fr",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMXBHdktOZ2M3RVJLWGk0S2NfbTFyaThLTGxvNGxJZm5ydGdkQzBzel9qT05yWFhQQzhQZlB3WHRLV28wSFJQOUNkdUZYVDBMemc3UW9iRUwtR29CTWNPMlNDcEdUWUZLN25XUkVHYm4tc2UxNFdVa1VGVUVLN3F0VktMOVUxRjVpNGM3dEJiN09yWlNpN0tRaFg2cWlLY05qSzg1bzFHUnNMZ1gzY2hzTU9JaHZrY0JjQWF1X2FMY3NOWFM1Rng1OERESDlUQW1tZ2NkRHgxV2RrME1Ub2FwZTFrU3VnNmVkQVJremExQmpndw?oc=5",
@@ -491,13 +484,6 @@
    "temps": "2026-12-05T05:31:58+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Ukraine : cinq blessés à Kyiv après de nouvelles frappes russes - Libnanews",
-   "source": "Libnanews",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEY4cENrX212QTRqZDg2dUhIZWh0UW9MaTJvakNnbWpyT2FSVmRzWDZqU0RKcndzNFpNNjNmTGQzUWlqOGpRMVNxZkRETmljd05JZTJjVzNCbmlodnpWTEx2NV9UZkM3QTVWZDZNdUVPWG95UEZBdUc0UlNHWGRhSENmSmRrRlY5NllXcw?oc=5",
-   "temps": "2026-12-05T05:31:38+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945",
    "source": "Le Monde",
@@ -517,6 +503,13 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
    "temps": "2026-12-05T05:17:31+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine: 16.000 Ukrainiens arrêtés dans les territoires occupés et détenus en Russie, selon une ONG - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOTFGOFlPQ2QtdHU4cklkVmpXUk83bEFlMkpjYVVvMVh5M0VuX0FtVFktWmtsQm1rdjZHbUVLa296a3BGd2dzY1V4VTdTTWpPQ3BOeUxTUUpFanpwb2FGdjNHR0lqY0hoX1hNV0pTN2xuVjRLVUxoQXg1MTRCWVdHTHhkd0luNnhDR3NtY1BBTmlqOUtDcHNrTU9xWW53UTZQY3lvMUJfLU1jU3oyMFRxVGM3bk1VTm5YWWdOX3ZxVHZLYTNQU1RzOXctTFFieEJldUxFUXJTZk1ZRmNDU3RZUWk1T2lkT3dwODU1NW1GUWwyb3paSnZxS2EzR3dobGlHZXB4T2lhcUNzbFBFYWtN?oc=5",
+   "temps": "2026-12-05T05:13:44+00:00"
   },
   {
    "cat": "Afrique",
@@ -566,6 +559,13 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-ramen-est-il-une-soupe_288445",
    "temps": "2026-12-05T04:41:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au revoir”, ou plutôt “adieu”, la langue française",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-revoir-ou-plutot-adieu-la-langue-francaise_289912",
+   "temps": "2026-12-05T04:36:03+00:00"
   }
  ],
  "avertissements": []
