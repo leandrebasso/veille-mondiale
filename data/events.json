@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:20:55+00:00",
+ "updated_at": "2026-12-05T08:21:49+00:00",
  "events": [
   {
    "id": "usgs-us6000ufw1",
@@ -194,18 +194,6 @@
    "source": "GDACS"
   },
   {
-   "id": "gdacs-1018545",
-   "cat": "catastrophe",
-   "titre": "Sécheresse — Brunei, Indonésie, Cambodge, Laos, Malaisie, Papouasie-Nouvelle-Guinée, Philippines, Singapour, Viêt Nam",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 13.746,
-   "lon": 107.999,
-   "temps": "2026-03-21T00:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=21&eventtype=DR",
-   "source": "GDACS"
-  },
-  {
    "id": "gdacs-1018546",
    "cat": "catastrophe",
    "titre": "Sécheresse — États-Unis",
@@ -215,18 +203,6 @@
    "temps": "2025-08-21T00:00:00",
    "gravite": 1,
    "url": "https://www.gdacs.org/report.aspx?eventid=1018546&episodeid=21&eventtype=DR",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1015915",
-   "cat": "catastrophe",
-   "titre": "Sécheresse — Brésil",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -10.702,
-   "lon": -37.804,
-   "temps": "2022-09-21T00:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1015915&episodeid=7&eventtype=DR",
    "source": "GDACS"
   }
  ],
