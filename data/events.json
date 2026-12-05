@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:48:16+00:00",
+ "updated_at": "2026-12-05T08:48:34+00:00",
  "events": [
   {
    "id": "politique-0",
@@ -8,7 +8,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 30.4,
    "lon": 69.3,
-   "temps": "2026-12-05T08:48:16+00:00",
+   "temps": "2026-12-05T08:48:34+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
    "source": "Le Monde"
@@ -20,7 +20,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 9.1,
    "lon": 8.7,
-   "temps": "2026-12-05T08:48:16+00:00",
+   "temps": "2026-12-05T08:48:34+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDNkN1BFOFhLbTlKM2FJZ1pHYzFtYnlTcUl2eDBxUkN5R21Gb3ZEN21faUFzRHJYcGNZTm5CZk1lMUE0M2xud21GU1dPUDExQlNIX3BRSVpJNHVQTk1PeEZKcWgwMWFtT3FrU1h4bnlmSk81Z1Y3X3VxeHZEQmY1WFc1VjhpSHBHT1RZajRVNk9INWNwZ0M5MVpnTHhYdlI2WXJDbUd6R1pWaEgweDFqdklfbXVzdTJ6U1p0M3Y4VmdoWFdaZnlYUEVXTTdGYWVF?oc=5",
    "source": "RFI"
@@ -259,6 +259,13 @@
   },
   {
    "cat": "International",
+   "titre": "À cause du changement climatique, la foudre pourrait être deux fois plus fréquente",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/environnement/20261205-%C3%A0-cause-du-changement-climatique-la-foudre-pourrait-%C3%AAtre-deux-fois-plus-fr%C3%A9quente",
+   "temps": "2026-12-05T08:29:31+00:00"
+  },
+  {
+   "cat": "International",
    "titre": "Records en série aux Mondiaux : les raisons du succès de Léon Marchand",
    "source": "France 24",
    "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
@@ -277,6 +284,13 @@
    "source": "Libération",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVGViUWV6M1djNnBzRFJMY2VXRTZtb3JwZ1hCVTlQb3dGdG1HMl9SS0Y0dWlYMUowdWNlRnRRMDZjYUxCdzU3bnUwQ2Njb0xqbTI1UmdLRl9iWWxSaUNLX01kZFZ6TEtlOGdEcm0ycUpyZWoySTBBU3lQZ2tkcDdFUmJ5QklJREFwc3pXTlI1cEd6N1lmUUQxVURqNU1iSDF4SFpqQndJbGZ3Z3FGQjEyOUFmdF9zaUxCSnljeGJzR1BNT0V1Vk1VNVV6WWdENEJjUzlLLU82UVE3X0FpT1lmV01EWVRObmNMMGNrUVVtQkg0V28zWUNR?oc=5",
    "temps": "2026-12-05T08:05:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "«Nous devons protéger notre récit»: au Liban, le combat pour sauver les archives des destructions israéliennes",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261205-nous-devons-prot%C3%A9ger-notre-r%C3%A9cit-au-liban-le-combat-pour-sauver-les-archives-des-destructions-isra%C3%A9liennes",
+   "temps": "2026-12-05T08:02:08+00:00"
   },
   {
    "cat": "International",
@@ -557,27 +571,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html",
    "temps": "2026-12-05T05:00:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Guerre en Ukraine : la Russie manie la propagande pour éjecter les Européens des pourparlers de paix",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
-   "temps": "2026-12-05T05:00:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911",
-   "temps": "2026-12-05T04:50:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
-   "temps": "2026-12-05T04:48:21+00:00"
   }
  ],
  "avertissements": []
