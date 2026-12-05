@@ -526,6 +526,90 @@ def collecter(nom, fonction):
         return []
 
 
+
+# --- Incidents politiques repérés dans la presse -------------------------
+# Aucune source géolocalisée libre ne couvre les tensions politiques :
+# on rattache les titres de presse à un pays et à son centre.
+PAYS_POINTS = {
+    "France": (46.6, 2.4), "Allemagne": (51.2, 10.4), "Royaume-Uni": (54.0, -2.0),
+    "Espagne": (40.2, -3.7), "Italie": (42.8, 12.5), "Belgique": (50.6, 4.6),
+    "Suisse": (46.8, 8.2), "Pologne": (52.1, 19.4), "Ukraine": (49.0, 31.4),
+    "Russie": (60.0, 90.0), "Biélorussie": (53.7, 27.9), "Turquie": (39.0, 35.2),
+    "Grèce": (39.0, 22.0), "Serbie": (44.0, 20.9), "Hongrie": (47.1, 19.5),
+    "Roumanie": (45.9, 24.9), "Suède": (62.0, 15.0), "Norvège": (64.0, 11.0),
+    "Finlande": (64.0, 26.0), "Danemark": (56.0, 10.0), "Irlande": (53.2, -8.0),
+    "Portugal": (39.6, -8.0), "Pays-Bas": (52.2, 5.5), "Autriche": (47.6, 14.1),
+    "États-Unis": (39.5, -98.4), "Canada": (56.1, -106.3), "Mexique": (23.6, -102.5),
+    "Brésil": (-10.8, -52.9), "Argentine": (-34.0, -64.0), "Chili": (-33.0, -71.0),
+    "Colombie": (4.6, -74.3), "Venezuela": (7.1, -66.2), "Pérou": (-9.2, -75.0),
+    "Bolivie": (-16.3, -63.6), "Équateur": (-1.4, -78.4), "Cuba": (21.5, -79.5),
+    "Haïti": (19.0, -72.3), "Maroc": (31.8, -7.1), "Algérie": (28.0, 2.6),
+    "Tunisie": (34.0, 9.5), "Libye": (27.0, 17.0), "Égypte": (26.8, 30.8),
+    "Soudan": (15.5, 30.2), "Éthiopie": (9.1, 40.5), "Somalie": (5.2, 46.2),
+    "Nigeria": (9.1, 8.7), "Mali": (17.6, -4.0), "Niger": (17.6, 8.1),
+    "Burkina Faso": (12.3, -1.6), "Sénégal": (14.5, -14.5), "Tchad": (15.5, 18.7),
+    "Cameroun": (5.7, 12.7), "RD Congo": (-4.0, 21.8), "Kenya": (-0.2, 37.9),
+    "Tanzanie": (-6.4, 34.9), "Mozambique": (-18.7, 35.5), "Afrique du Sud": (-30.6, 22.9),
+    "Zimbabwe": (-19.0, 29.2), "Angola": (-11.2, 17.9), "Ghana": (7.9, -1.0),
+    "Côte d'Ivoire": (7.5, -5.5), "Guinée": (10.4, -11.0), "Rwanda": (-1.9, 29.9),
+    "Burundi": (-3.4, 29.9), "Ouganda": (1.4, 32.3), "Soudan du Sud": (7.9, 30.2),
+    "Arabie saoudite": (23.9, 45.1), "Yémen": (15.6, 48.0), "Oman": (21.0, 57.0),
+    "Émirats arabes unis": (24.0, 54.0), "Qatar": (25.3, 51.2), "Koweït": (29.3, 47.5),
+    "Irak": (33.2, 43.7), "Iran": (32.4, 53.7), "Syrie": (34.8, 38.9),
+    "Liban": (33.9, 35.8), "Israël": (31.0, 34.9), "Palestine": (31.9, 35.2),
+    "Jordanie": (31.2, 36.8), "Afghanistan": (33.9, 67.7), "Pakistan": (30.4, 69.3),
+    "Inde": (20.6, 79.0), "Bangladesh": (23.7, 90.4), "Sri Lanka": (7.9, 80.8),
+    "Népal": (28.4, 84.1), "Chine": (35.9, 104.2), "Taïwan": (23.7, 121.0),
+    "Japon": (36.2, 138.3), "Corée du Sud": (35.9, 127.8), "Corée du Nord": (40.3, 127.5),
+    "Mongolie": (46.9, 103.8), "Kazakhstan": (48.0, 66.9), "Ouzbékistan": (41.4, 64.6),
+    "Kirghizistan": (41.2, 74.8), "Tadjikistan": (38.9, 71.3), "Turkménistan": (38.9, 59.6),
+    "Azerbaïdjan": (40.1, 47.6), "Arménie": (40.1, 45.0), "Géorgie": (42.3, 43.4),
+    "Australie": (-25.3, 133.8), "Nouvelle-Zélande": (-41.0, 174.0),
+    "Indonésie": (-0.8, 113.9), "Philippines": (12.9, 121.8), "Viêt Nam": (14.1, 108.3),
+    "Thaïlande": (15.9, 101.0), "Malaisie": (4.2, 101.9), "Birmanie": (21.9, 95.9),
+    "Cambodge": (12.6, 104.9), "Laos": (19.9, 102.5), "Singapour": (1.35, 103.8),
+    "Papouasie-Nouvelle-Guinée": (-6.3, 143.9), "Gaza": (31.4, 34.4),
+    "Kosovo": (42.6, 20.9), "Chypre": (35.1, 33.2), "Malte": (35.9, 14.4),
+}
+
+MOTS_POLITIQUES = [
+    "manifestation", "manifestants", "émeute", "coup d'état", "coup d’etat", "putsch",
+    "contestation", "grève générale", "état d'urgence", "état d’urgence", "répression",
+    "insurrection", "soulèvement", "attentat", "prise d'otage", "prise d’otage",
+    "offensive", "cessez-le-feu", "élection contestée", "référendum", "dissolution",
+    "arrestation", "opposition",
+]
+
+
+def politique(articles):
+    trouves = []
+    vus = set()
+    maintenant = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for article in articles:
+        texte = (article.get("titre") or "").lower()
+        if not any(mot in texte for mot in MOTS_POLITIQUES):
+            continue
+        for pays, (lat, lon) in PAYS_POINTS.items():
+            if pays.lower() in texte:
+                if pays in vus:
+                    break
+                vus.add(pays)
+                trouves.append({
+                    "id": "politique-" + str(len(trouves)),
+                    "cat": "politique",
+                    "titre": article.get("titre") or "",
+                    "resume": "Tension politique ou sécuritaire signalée par la presse.",
+                    "lat": lat,
+                    "lon": lon,
+                    "temps": maintenant,
+                    "gravite": 1,
+                    "url": article.get("url") or "",
+                    "source": article.get("source") or "Presse",
+                })
+                break
+    return trouves[:12]
+
+
 def principal():
     print("Veille mondiale — collecte", flush=True)
     evenements = []
@@ -536,6 +620,7 @@ def principal():
     evenements += catastrophes_gdacs
     evenements += collecter("Open-Meteo", meteo)
     articles = collecter("Actualités", actualites)
+    evenements += collecter("Presse", lambda: politique(articles))
 
     evenements.sort(key=lambda e: e.get("temps") or "", reverse=True)
 
