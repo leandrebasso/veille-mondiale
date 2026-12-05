@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-05T08:17:03+00:00",
+ "updated_at": "2026-12-05T08:20:20+00:00",
  "events": [
   {
    "id": "usgs-us6000ufw1",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 4.5",
+   "titre": "Séisme de magnitude 4,5",
    "resume": "131 km au sud de Severo-Kuril’sk, Russia",
    "lat": 49.4939,
    "lon": 156.1021,
@@ -16,7 +16,7 @@
   {
    "id": "usgs-us6000ufvn",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 6.1",
+   "titre": "Séisme de magnitude 6,1",
    "resume": "southern East Pacific Rise",
    "lat": -56.0877,
    "lon": -124.3657,
@@ -28,7 +28,7 @@
   {
    "id": "usgs-us6000ufuz",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 4.9",
+   "titre": "Séisme de magnitude 4,9",
    "resume": "77 km au est-sud-est de Pangai, Tonga",
    "lat": -20.1677,
    "lon": -173.7192,
@@ -40,7 +40,7 @@
   {
    "id": "usgs-us6000ufuw",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 4.7",
+   "titre": "Séisme de magnitude 4,7",
    "resume": "232 km au est de Lospalos, Timor Leste",
    "lat": -8.2088,
    "lon": 129.0866,
@@ -52,7 +52,7 @@
   {
    "id": "usgs-us6000ufui",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 4.5",
+   "titre": "Séisme de magnitude 4,5",
    "resume": "77 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
    "lat": 49.9926,
    "lon": 155.9043,
@@ -64,7 +64,7 @@
   {
    "id": "usgs-us6000ufsm",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 6.4",
+   "titre": "Séisme de magnitude 6,4",
    "resume": "Fiji region",
    "lat": -21.8333,
    "lon": -179.6413,
@@ -76,7 +76,7 @@
   {
    "id": "usgs-us6000ufpy",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 5.0",
+   "titre": "Séisme de magnitude 5,0",
    "resume": "Prince Edward Islands region",
    "lat": -43.8307,
    "lon": 41.571,
@@ -88,7 +88,7 @@
   {
    "id": "usgs-us6000uflx",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 5.3",
+   "titre": "Séisme de magnitude 5,3",
    "resume": "113 km au ouest-nord-ouest de Lata, Solomon Islands",
    "lat": -10.5212,
    "lon": 164.7775,
@@ -100,7 +100,7 @@
   {
    "id": "usgs-us6000ufli",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 5.1",
+   "titre": "Séisme de magnitude 5,1",
    "resume": "west of Macquarie Island",
    "lat": -54.2123,
    "lon": 144.0112,
@@ -112,7 +112,7 @@
   {
    "id": "usgs-us6000ufl5",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 4.9",
+   "titre": "Séisme de magnitude 4,9",
    "resume": "South Sandwich Islands region",
    "lat": -59.6402,
    "lon": -23.9314,
@@ -196,7 +196,7 @@
   {
    "id": "gdacs-1018545",
    "cat": "catastrophe",
-   "titre": "Sécheresse — Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+   "titre": "Sécheresse — Brunei, Indonésie, Cambodge, Laos, Malaisie, Papouasie-Nouvelle-Guinée, Philippines, Singapour, Viêt Nam",
    "resume": "Épisode suivi par GDACS, niveau vert.",
    "lat": 13.746,
    "lon": 107.999,
@@ -231,6 +231,13 @@
   }
  ],
  "news": [
+  {
+   "cat": "International",
+   "titre": "Records en série aux Mondiaux : les raisons du succès de Léon Marchand",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
+   "temps": "2026-12-05T08:17:29+00:00"
+  },
   {
    "cat": "International",
    "titre": "Pakistan : des séparatistes du Baloutchistan revendiquent la prise en otage de 30 personnes dans un camp minier, dont des étrangers",
@@ -559,13 +566,6 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-ramen-est-il-une-soupe_288445",
    "temps": "2026-12-05T04:41:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au revoir”, ou plutôt “adieu”, la langue française",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-revoir-ou-plutot-adieu-la-langue-francaise_289912",
-   "temps": "2026-12-05T04:36:03+00:00"
   }
  ],
  "avertissements": []
