@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-05T08:26:00+00:00",
+ "updated_at": "2026-12-05T08:48:16+00:00",
  "events": [
+  {
+   "id": "politique-0",
+   "cat": "politique",
+   "titre": "Pakistan : au moins 5 morts et 14 blessés dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 30.4,
+   "lon": 69.3,
+   "temps": "2026-12-05T08:48:16+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-1",
+   "cat": "politique",
+   "titre": "Nigeria: l'opposition cherche à faire front commun en vue des élections de janvier 2027 - RFI",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 9.1,
+   "lon": 8.7,
+   "temps": "2026-12-05T08:48:16+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDNkN1BFOFhLbTlKM2FJZ1pHYzFtYnlTcUl2eDBxUkN5R21Gb3ZEN21faUFzRHJYcGNZTm5CZk1lMUE0M2xud21GU1dPUDExQlNIX3BRSVpJNHVQTk1PeEZKcWgwMWFtT3FrU1h4bnlmSk81Z1Y3X3VxeHZEQmY1WFc1VjhpSHBHT1RZajRVNk9INWNwZ0M5MVpnTHhYdlI2WXJDbUd6R1pWaEgweDFqdklfbXVzdTJ6U1p0M3Y4VmdoWFdaZnlYUEVXTTdGYWVF?oc=5",
+   "source": "RFI"
+  },
   {
    "id": "usgs-us6000ufw1",
    "cat": "seisme",
@@ -221,6 +245,20 @@
  "news": [
   {
    "cat": "International",
+   "titre": "En images : vingt personnalités africaines qui ont façonné vingt ans d'actualité à France 24",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261205-en-images-vingt-personnalites-africaines-qui-ont-fa%C3%A7onne-vingt-ans-actualite-a-france-24",
+   "temps": "2026-12-05T08:39:23+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Musée de Londres, rouvert après quatre ans, balade au cœur de l’histoire de la capitale britannique",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/05/au-musee-de-londres-rouvert-apres-quatre-ans-balade-au-c-ur-de-l-histoire-de-la-capitale-britannique_6818529_3246.html",
+   "temps": "2026-12-05T08:30:07+00:00"
+  },
+  {
+   "cat": "International",
    "titre": "Records en série aux Mondiaux : les raisons du succès de Léon Marchand",
    "source": "France 24",
    "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
@@ -228,24 +266,24 @@
   },
   {
    "cat": "International",
-   "titre": "Pakistan : des séparatistes du Baloutchistan revendiquent la prise en otage de 30 personnes dans un camp minier, dont des étrangers",
+   "titre": "Pakistan : au moins 5 morts et 14 blessés dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
-   "temps": "2026-12-05T08:05:24+00:00"
+   "temps": "2026-12-05T08:05:22+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Un avion de chasse américain F16 se crashe près de l’Iran, le pilote secouru - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVGViUWV6M1djNnBzRFJMY2VXRTZtb3JwZ1hCVTlQb3dGdG1HMl9SS0Y0dWlYMUowdWNlRnRRMDZjYUxCdzU3bnUwQ2Njb0xqbTI1UmdLRl9iWWxSaUNLX01kZFZ6TEtlOGdEcm0ycUpyZWoySTBBU3lQZ2tkcDdFUmJ5QklJREFwc3pXTlI1cEd6N1lmUUQxVURqNU1iSDF4SFpqQndJbGZ3Z3FGQjEyOUFmdF9zaUxCSnljeGJzR1BNT0V1Vk1VNVV6WWdENEJjUzlLLU82UVE3X0FpT1lmV01EWVRObmNMMGNrUVVtQkg0V28zWUNR?oc=5",
+   "temps": "2026-12-05T08:05:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "«Nous devons protéger notre récit»: au Liban, le combat pour sauver les archives des destructions israéliennes",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261205-nous-devons-prot%C3%A9ger-notre-r%C3%A9cit-au-liban-le-combat-pour-sauver-les-archives-des-destructions-isra%C3%A9liennes",
-   "temps": "2026-12-05T08:02:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par un tir d’un « autre avion de chasse américain »",
+   "titre": "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/l-armee-iranienne-affirme-que-le-crash-du-f-16-americain-dont-le-pilote-a-ete-secouru-a-ete-cause-par-un-tir-d-un-autre-avion-de-chasse-americain_6818365_3211.html",
-   "temps": "2026-12-05T08:00:50+00:00"
+   "temps": "2026-12-05T08:00:49+00:00"
   },
   {
    "cat": "Ukraine",
@@ -253,27 +291,6 @@
    "source": "Sud Ouest",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOFBQREFtZllaUXpZbS1uclViSzBZdjRzR2lGODc0ei1YT3lhQnRsZktwT3BXMExkQ2VoR3JUeHdwSk9iTlItVVN2b29RdEF5TEIzZVAtbE1WSy1KTGJ4bUhnRWc0V2tUcWYtZDk0MVRQcTRVbHRsMW42UTZtazN4d3hfdVllcG1wcE9JbUJEcTdhNXJEMjhrbkh4dFB6djhZT0VyUXc3bkpELWVjejVqX2wxWWpVUUdab0Rxcmljd3ItRWt5UXZHUkRpcnFzZjdsWXpCRTRzd3VGeWRsSW1jTzdiOGtJUXZ5bU5oRzhLbkdwaGRud2tWSDBlV1BkTW85SzZMakpzS3k?oc=5",
    "temps": "2026-12-05T07:51:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "2027: le jeu trouble de François Hollande",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261205-2027-le-jeu-trouble-de-fran%C3%A7ois-hollande",
-   "temps": "2026-12-05T07:50:35+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Forum de Doha: «Doha est peut-être le dernier médiateur crédible dans la région»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261205-forum-de-doha-doha-est-peut-%C3%AAtre-le-dernier-m%C3%A9diateur-cr%C3%A9dible-dans-la-r%C3%A9gion",
-   "temps": "2026-12-05T07:46:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Hôtels, restaurants, transport... l’IA bouleverse la préparation des voyages et les coulisses du tourisme",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/technologies/20261205-h%C3%B4tels-restaurants-transport-l-ia-bouleverse-la-pr%C3%A9paration-des-voyages-et-les-coulisses-du-tourisme",
-   "temps": "2026-12-05T07:41:33+00:00"
   },
   {
    "cat": "International",
@@ -325,13 +342,6 @@
    "temps": "2026-12-05T07:14:35+00:00"
   },
   {
-   "cat": "Asie",
-   "titre": "Absences de preuves, utilisation de l’IA : Anne-Isabelle Tollet a-t-elle bidonné son livre sur son marathon en Corée du Nord - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdC1LSkxQLXFQSHg4cHpqc1FpWFdERUl6Q1ZZSWxxMXF5WlNlRW9GYWxVazhtYWI2dTZMMktVNWJHUHVOX095UTZjd3hZVjB3RWZ1SDFKeGRZZFg4N3hpcXQwYk1OSTFHR256T1dkcWdGdWFDMnE5amlUV3pLcDE5clR0TldCbDhUVEtSWEVvd0dmQ3ZoeGVrUXBDemN0end0TmxKc25kbXc4WVh5Q3JDZXRNenNYX2hOM3R1ZkZKa1VJRENILUltQzl2V2FtTHNRTWQ4RTc0bHg2TUY1c0V2LTlPSjFnalduREhhT1Vfd3U3QzhpcWJxUXViTFFEeVREcE5jc3Fwb2JIbTRNdFgyc2ZKbVNJZFBpcGRScHV3?oc=5",
-   "temps": "2026-12-05T07:03:46+00:00"
-  },
-  {
    "cat": "International",
    "titre": "L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs",
    "source": "Courrier international",
@@ -350,6 +360,13 @@
    "titre": "Le parc mondial de robots industriels bondit de 9%, la Chine représente plus de la moitié des installations - L'Usine Nouvelle",
    "source": "L'Usine Nouvelle",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSmg4WEVNUmRsYjJaXzR1Uzh5SmNJN21GZDZRX2ZUaV80RVBxUDV1Tk1QNzZodEJNR0Z0WGliTGxPQmpWYjJJR01BZkNTbmVMdjZ1Sjc4NHFFNmZ1Mmt4OGE0OUxwTlNSb0Fka29sZ2JGMUJBWFd6d0hqaUF3UlMwYmJVQmJDNW04Q2RMQ1FsSUpGX0kyaWtrQmtxc3JVZjdnZ1o0THdJc0pLcWEtUmI3WjFpTmdpR3ppTkR1Q09FWkVHUEprX3UzOWNvTUxDMm9QTV85bnBhNlVHMmh3eURqVnB6RmFtOWV0TjlTUTJnZndWc3JJUnNyU3dYR1lpd3lwUWdrWnh5ZHN6cHl3d2h6VndnMDZVUkEtaHJ2TW9acmNkbGdqaUU4?oc=5",
+   "temps": "2026-12-05T07:00:00+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Absences de preuves, utilisation de l’IA : Anne-Isabelle Tollet a-t-elle bidonné son livre sur son marathon en Corée du Nord - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdC1LSkxQLXFQSHg4cHpqc1FpWFdERUl6Q1ZZSWxxMXF5WlNlRW9GYWxVazhtYWI2dTZMMktVNWJHUHVOX095UTZjd3hZVjB3RWZ1SDFKeGRZZFg4N3hpcXQwYk1OSTFHR256T1dkcWdGdWFDMnE5amlUV3pLcDE5clR0TldCbDhUVEtSWEVvd0dmQ3ZoeGVrUXBDemN0end0TmxKc25kbXc4WVh5Q3JDZXRNenNYX2hOM3R1ZkZKa1VJRENILUltQzl2V2FtTHNRTWQ4RTc0bHg2TUY1c0V2LTlPSjFnalduREhhT1Vfd3U3QzhpcWJxUXViTFFEeVREcE5jc3Fwb2JIbTRNdFgyc2ZKbVNJZFBpcGRScHV3?oc=5",
    "temps": "2026-12-05T07:00:00+00:00"
   },
   {
@@ -374,6 +391,13 @@
    "temps": "2026-12-05T06:47:44+00:00"
   },
   {
+   "cat": "International",
+   "titre": "Cameroun: Radio Balafon victime de «bashing» sur fond de polarisation politique du pays",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261205-cameroun-radio-balafon-victime-de-bashing-sur-fond-de-polarisation-politique-du-pays",
+   "temps": "2026-12-05T06:38:03+00:00"
+  },
+  {
    "cat": "Asie",
    "titre": "Chine : au moins 26 morts après un incendie dans un tunnel autoroutier - CNews",
    "source": "CNews",
@@ -389,7 +413,7 @@
   },
   {
    "cat": "International",
-   "titre": "France: malgré les avancées, la maladie de Charcot reste un immense défi pour la recherche médicale",
+   "titre": "France: la maladie de Charcot, un combat à mener contre ce syndrome neurodégénératif encore incurable",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/science/20261205-france-la-maladie-de-charcot-un-combat-%C3%A0-mener-contre-ce-syndrome-neurod%C3%A9g%C3%A9n%C3%A9ratif-encore-incurable",
    "temps": "2026-12-05T06:29:47+00:00"
@@ -430,6 +454,13 @@
    "temps": "2026-12-05T06:04:00+00:00"
   },
   {
+   "cat": "Asie",
+   "titre": "Chine : le dégel Boeing se poursuit, Xiamen Air et Shanghai Airlines scrutées pour le 787-10 - Air Journal",
+   "source": "Air Journal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUJpNldyT1owMk1jNUVzbjl6TE1PWnBzZUpXZ1FLZmtBbVFhRzVndDc4OTB2TFpla3RLby0ycVRNcFowOGk1aDNGVlU0dFhvUUV1VnBPcDFUTldxcTlydTFVMHlJR1ZUZjh5QXJLdEJ2c2drMG1CQVdlY0JmTEVIb1RwR3VrOV9aVl9lSURSRi1KN1E2QVIxLVFQX29JTDU2ZkpQQUpJTzNUTFgwbUNfdGxJVm5vSlpra0tVM245XzBVVkg1dUcwdDRES1N1Yk4ySDhiNGFSMA?oc=5",
+   "temps": "2026-12-05T06:00:20+00:00"
+  },
+  {
    "cat": "Moyen-Orient",
    "titre": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie - UN News",
    "source": "UN News",
@@ -456,6 +487,13 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html",
    "temps": "2026-12-05T05:49:56+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sommet Adopt AI à Paris: les entreprises européennes s'inquiètent pour leur souveraineté",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261205-sommet-adopt-ai-%C3%A0-paris-les-entreprises-europ%C3%A9ennes-s-inqui%C3%A8tent-pour-leur-souverainet%C3%A9",
+   "temps": "2026-12-05T05:43:24+00:00"
   },
   {
    "cat": "International",
@@ -540,20 +578,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
    "temps": "2026-12-05T04:48:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le ramen est-il une soupe ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-ramen-est-il-une-soupe_288445",
-   "temps": "2026-12-05T04:41:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au revoir”, ou plutôt “adieu”, la langue française",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-revoir-ou-plutot-adieu-la-langue-francaise_289912",
-   "temps": "2026-12-05T04:36:03+00:00"
   }
  ],
  "avertissements": []
