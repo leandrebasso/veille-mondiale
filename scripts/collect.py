@@ -74,7 +74,7 @@ def lieu_en_francais(lieu):
 
 
 def seismes():
-    url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
+    url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
     donnees = en_json(url)
     sortie = []
     for objet in donnees.get("features", []):
