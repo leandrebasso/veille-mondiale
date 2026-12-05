@@ -3,14 +3,13 @@
   "use strict";
 
   var CATS = {
-    conflit:     { nom: "Conflits",      couleur: "#A82A1F" },
     seisme:      { nom: "Séismes",       couleur: "#7A4B2A" },
     catastrophe: { nom: "Catastrophes",  couleur: "#A8681A" },
     meteo:       { nom: "Météo",         couleur: "#1F4E6B" },
     repere:      { nom: "Points chauds", couleur: "#2C5F45" },
     sanctions:   { nom: "Sanctions",     couleur: "#5B3E7A" }
   };
-  var ORDRE = ["conflit", "seisme", "catastrophe", "meteo", "repere", "sanctions"];
+  var ORDRE = ["repere", "seisme", "catastrophe", "meteo", "sanctions"];
 
   var etat = { actifs: {}, q: "", tout: [], carte: null, marqueurs: {}, cartes: {} };
   ORDRE.forEach(function (c) { etat.actifs[c] = true; });
@@ -221,7 +220,7 @@
     (brut.events || []).forEach(function (e, i) {
       out.push({
         id: e.id || "ev-" + i,
-        cat: CATS[e.cat] ? e.cat : "conflit",
+        cat: CATS[e.cat] ? e.cat : "repere",
         titre: e.titre || "Sans titre",
         resume: e.resume || "",
         lat: typeof e.lat === "number" ? e.lat : null,
