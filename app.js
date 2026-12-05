@@ -244,6 +244,11 @@
       fetch(base + "data/reperes.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("reperes"); return r.json(); }).catch(function () { return { hotspots: [], sanctions: [] }; })
     ]).then(function (res) {
       var live = res[0], rep = res[1];
+      if (etat.derniereMaj && live.updated_at === etat.derniereMaj) {
+        el.maj.textContent = "Données " + depuis(live.updated_at);
+        return;
+      }
+      etat.derniereMaj = live.updated_at;
       var evts = normaliser(live);
 
       (rep.hotspots || []).forEach(function (h, i) {
@@ -286,6 +291,6 @@
       dessinerListe(); dessinerMarqueurs(); dessinerChiffres();
     });
     charger();
-    setInterval(charger, 5 * 60 * 1000);
+    setInterval(charger, 60 * 1000);
   });
 })();
