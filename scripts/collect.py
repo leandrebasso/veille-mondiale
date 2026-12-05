@@ -18,7 +18,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 ENTETES = {"User-Agent": "VeilleMondiale/1.0 (+https://github.com/leandrebasso/veille-mondiale)"}
@@ -132,29 +132,107 @@ def point_gdacs(entree):
         return None, None
 
 
+TYPES_API = {
+    "EQ": "Séisme",
+    "TC": "Cyclone tropical",
+    "FL": "Inondation",
+    "VO": "Éruption volcanique",
+    "DR": "Sécheresse",
+    "WF": "Incendie",
+    "TS": "Tsunami",
+    "EP": "Épidémie",
+}
+
+
 def catastrophes():
-    import feedparser
-    flux = feedparser.parse("https://www.gdacs.org/xml/rss.xml")
+    """Événements GDACS des trente derniers jours, via l'API publique."""
+    fin = datetime.now(timezone.utc)
+    debut = fin - timedelta(days=30)
+    url = (
+        "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH"
+        "?fromdate=" + debut.strftime("%Y-%m-%d") +
+        "&todate=" + fin.strftime("%Y-%m-%d") +
+        "&alertlevel=Green%3BOrange%3BRed"
+    )
+    donnees = en_json(url)
+    vus = set()
     sortie = []
-    for entree in flux.entries[:60]:
-        latitude, longitude = point_gdacs(entree)
-        if latitude is None:
+    for objet in donnees.get("features", []):
+        proprietes = objet.get("properties") or {}
+        geometrie = objet.get("geometry") or {}
+        coordonnees = geometrie.get("coordinates") or []
+        if len(coordonnees) < 2:
             continue
-        titre = (entree.get("title") or "").strip()
-        libelle, reste = type_et_titre_gdacs(titre)
-        niveau = (entree.get("gdacs_alertlevel") or "").lower()
-        gravite = {"red": 3, "orange": 2}.get(niveau, 1)
+        identifiant = str(proprietes.get("eventid") or "")
+        if identifiant and identifiant in vus:
+            continue
+        vus.add(identifiant)
+        code = str(proprietes.get("eventtype") or "").upper()
+        libelle = TYPES_API.get(code, "Catastrophe")
+        nom = (proprietes.get("name") or proprietes.get("description") or "").strip()
+        pays = (proprietes.get("country") or "").strip()
+        niveau = str(proprietes.get("alertlevel") or "").lower()
+        liens = proprietes.get("url") or {}
+        adresse = liens.get("report") if isinstance(liens, dict) else ""
         sortie.append({
-            "id": "gdacs-" + str(entree.get("id") or entree.get("link") or len(sortie)),
+            "id": "gdacs-" + (identifiant or str(len(sortie))),
             "cat": "catastrophe",
-            "titre": libelle + " : " + reste[:130],
-            "resume": (entree.get("where") or "").strip() or "Zone suivie par GDACS",
-            "lat": latitude,
-            "lon": longitude,
-            "temps": iso_depuis_rfc822(entree.get("published") or entree.get("updated")),
-            "gravite": gravite,
-            "url": entree.get("link") or "",
+            "titre": libelle + ((" : " + nom[:120]) if nom else ""),
+            "resume": (pays + " — " if pays else "") + "Suivi par GDACS, niveau " + (niveau or "vert"),
+            "lat": float(coordonnees[1]),
+            "lon": float(coordonnees[0]),
+            "temps": proprietes.get("fromdate") or proprietes.get("datemodified"),
+            "gravite": {"red": 3, "orange": 2}.get(niveau, 1),
+            "url": adresse or "https://www.gdacs.org/",
             "source": "GDACS",
+        })
+    return sortie
+
+
+CATEGORIES_EONET = {
+    "Wildfires": "Incendie",
+    "Severe Storms": "Tempête",
+    "Volcanoes": "Éruption volcanique",
+    "Floods": "Inondation",
+    "Drought": "Sécheresse",
+    "Earthquakes": "Séisme",
+    "Landslides": "Glissement de terrain",
+    "Sea and Lake Ice": "Banquise",
+    "Snow": "Neige",
+    "Temperature Extremes": "Températures extrêmes",
+    "Dust and Haze": "Poussières",
+    "Manmade": "Incident industriel",
+    "Water Color": "Eau colorée",
+}
+
+
+def eonet():
+    """Filet de sécurité : événements naturels ouverts de la NASA (EONET)."""
+    url = "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&days=30"
+    donnees = en_json(url)
+    sortie = []
+    for objet in donnees.get("events", [])[:60]:
+        geometries = objet.get("geometry") or []
+        if not geometries:
+            continue
+        derniere = geometries[-1]
+        coordonnees = derniere.get("coordinates") or []
+        if len(coordonnees) < 2:
+            continue
+        categories = objet.get("categories") or []
+        titre_categorie = categories[0].get("title") if categories else ""
+        libelle = CATEGORIES_EONET.get(titre_categorie, "Événement naturel")
+        sortie.append({
+            "id": "eonet-" + str(objet.get("id")),
+            "cat": "catastrophe",
+            "titre": libelle + " : " + (objet.get("title") or "")[:120],
+            "resume": "Événement suivi par la NASA (EONET).",
+            "lat": float(coordonnees[1]),
+            "lon": float(coordonnees[0]),
+            "temps": derniere.get("date"),
+            "gravite": 2,
+            "url": objet.get("link") or "https://eonet.gsfc.nasa.gov/",
+            "source": "NASA EONET",
         })
     return sortie
 
@@ -259,13 +337,27 @@ def titre_propre(valeur):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", valeur or "")).strip()
 
 
+CREDITS = [
+    re.compile(r"^©[^|]{0,90}\|\s*"),
+    re.compile(r"^AP Photo/[^|]{0,90}\|\s*"),
+    re.compile(r"^\(?Photo[^|]{0,90}\|\s*", re.IGNORECASE),
+    re.compile(r"^\[?Image[^|]{0,90}\|\s*", re.IGNORECASE),
+]
+
+
+def sans_credit(titre):
+    for motif in CREDITS:
+        titre = motif.sub("", titre)
+    return titre.strip(" -–|")
+
+
 def media_de(entree, defaut):
+    titre = sans_credit(titre_propre(entree.get("title")))
     source = entree.get("source")
     if isinstance(source, dict) and source.get("title"):
-        return source["title"], titre_propre(entree.get("title"))
-    titre = titre_propre(entree.get("title"))
+        return source["title"], titre
     trouve = re.search(r"\s+-\s+([^-]{2,40})$", titre)
-    if trouve:
+    if trouve and not re.search(r"Photo|©|Getty|AFP|Reuters", trouve.group(1)):
         return trouve.group(1).strip(), titre[:trouve.start()].strip()
     return defaut, titre
 
@@ -340,7 +432,10 @@ def principal():
     print("Veille mondiale — collecte", flush=True)
     evenements = []
     evenements += collecter("USGS", seismes)
-    evenements += collecter("GDACS", catastrophes)
+    catastrophes_gdacs = collecter("GDACS", catastrophes)
+    if not catastrophes_gdacs:
+        catastrophes_gdacs = collecter("NASA EONET", eonet)
+    evenements += catastrophes_gdacs
     evenements += collecter("Open-Meteo", meteo)
     articles = collecter("Actualités", actualites)
 
