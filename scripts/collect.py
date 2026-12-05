@@ -132,6 +132,82 @@ def point_gdacs(entree):
         return None, None
 
 
+PAYS_FR = {
+    "United States": "États-Unis", "USA": "États-Unis", "Canada": "Canada",
+    "Mexico": "Mexique", "Guatemala": "Guatemala", "Honduras": "Honduras",
+    "El Salvador": "Salvador", "Nicaragua": "Nicaragua", "Costa Rica": "Costa Rica",
+    "Panama": "Panama", "Cuba": "Cuba", "Haiti": "Haïti",
+    "Dominican Republic": "République dominicaine", "Jamaica": "Jamaïque",
+    "Bahamas": "Bahamas", "Trinidad and Tobago": "Trinité-et-Tobago",
+    "Brazil": "Brésil", "Argentina": "Argentine", "Chile": "Chili",
+    "Peru": "Pérou", "Bolivia": "Bolivie", "Ecuador": "Équateur",
+    "Colombia": "Colombie", "Venezuela": "Venezuela", "Paraguay": "Paraguay",
+    "Uruguay": "Uruguay", "Guyana": "Guyana", "Suriname": "Suriname",
+    "United Kingdom": "Royaume-Uni", "Ireland": "Irlande", "France": "France",
+    "Germany": "Allemagne", "Netherlands": "Pays-Bas", "Belgium": "Belgique",
+    "Switzerland": "Suisse", "Austria": "Autriche", "Italy": "Italie",
+    "Spain": "Espagne", "Portugal": "Portugal", "Greece": "Grèce",
+    "Poland": "Pologne", "Czech Republic": "Tchéquie", "Slovakia": "Slovaquie",
+    "Hungary": "Hongrie", "Romania": "Roumanie", "Bulgaria": "Bulgarie",
+    "Serbia": "Serbie", "Croatia": "Croatie",
+    "Bosnia and Herzegovina": "Bosnie-Herzégovine", "Albania": "Albanie",
+    "North Macedonia": "Macédoine du Nord", "Slovenia": "Slovénie",
+    "Sweden": "Suède", "Norway": "Norvège", "Finland": "Finlande",
+    "Denmark": "Danemark", "Iceland": "Islande", "Estonia": "Estonie",
+    "Latvia": "Lettonie", "Lithuania": "Lituanie", "Ukraine": "Ukraine",
+    "Belarus": "Biélorussie", "Moldova": "Moldavie",
+    "Russian Federation": "Russie", "Russia": "Russie",
+    "Turkey": "Turquie", "Türkiye": "Turquie", "Cyprus": "Chypre", "Malta": "Malte",
+    "Syria": "Syrie", "Lebanon": "Liban", "Israel": "Israël",
+    "Palestine": "Palestine", "Jordan": "Jordanie", "Iraq": "Irak",
+    "Iran": "Iran", "Iran, Islamic Republic of": "Iran",
+    "Saudi Arabia": "Arabie saoudite", "Yemen": "Yémen", "Oman": "Oman",
+    "United Arab Emirates": "Émirats arabes unis", "Qatar": "Qatar",
+    "Kuwait": "Koweït", "Bahrain": "Bahreïn",
+    "Afghanistan": "Afghanistan", "Pakistan": "Pakistan", "India": "Inde",
+    "Nepal": "Népal", "Bhutan": "Bhoutan", "Bangladesh": "Bangladesh",
+    "Sri Lanka": "Sri Lanka", "Maldives": "Maldives", "Myanmar": "Birmanie",
+    "Thailand": "Thaïlande", "Vietnam": "Viêt Nam", "Viet Nam": "Viêt Nam",
+    "Laos": "Laos", "Cambodia": "Cambodge", "Malaysia": "Malaisie",
+    "Singapore": "Singapour", "Brunei": "Brunei", "Indonesia": "Indonésie",
+    "Philippines": "Philippines", "Timor-Leste": "Timor oriental",
+    "China": "Chine", "Taiwan": "Taïwan", "Japan": "Japon",
+    "South Korea": "Corée du Sud", "Korea, Republic of": "Corée du Sud",
+    "North Korea": "Corée du Nord",
+    "Korea, Democratic People's Republic of": "Corée du Nord",
+    "Mongolia": "Mongolie", "Kazakhstan": "Kazakhstan",
+    "Kyrgyzstan": "Kirghizistan", "Tajikistan": "Tadjikistan",
+    "Uzbekistan": "Ouzbékistan", "Turkmenistan": "Turkménistan",
+    "Azerbaijan": "Azerbaïdjan", "Armenia": "Arménie", "Georgia": "Géorgie",
+    "Australia": "Australie", "New Zealand": "Nouvelle-Zélande",
+    "Papua New Guinea": "Papouasie-Nouvelle-Guinée", "Fiji": "Fidji",
+    "Vanuatu": "Vanuatu", "Solomon Islands": "Îles Salomon", "Samoa": "Samoa",
+    "Tonga": "Tonga", "New Caledonia": "Nouvelle-Calédonie",
+    "French Polynesia": "Polynésie française",
+    "Morocco": "Maroc", "Algeria": "Algérie", "Tunisia": "Tunisie",
+    "Libya": "Libye", "Egypt": "Égypte", "Sudan": "Soudan",
+    "South Sudan": "Soudan du Sud", "Ethiopia": "Éthiopie", "Eritrea": "Érythrée",
+    "Djibouti": "Djibouti", "Somalia": "Somalie", "Kenya": "Kenya",
+    "Uganda": "Ouganda", "Rwanda": "Rwanda", "Burundi": "Burundi",
+    "Tanzania": "Tanzanie", "Mozambique": "Mozambique", "Madagascar": "Madagascar",
+    "Malawi": "Malawi", "Zambia": "Zambie", "Zimbabwe": "Zimbabwe",
+    "Angola": "Angola", "Namibia": "Namibie", "Botswana": "Botswana",
+    "South Africa": "Afrique du Sud", "Lesotho": "Lesotho", "Eswatini": "Eswatini",
+    "Nigeria": "Nigéria", "Niger": "Niger", "Mali": "Mali", "Chad": "Tchad",
+    "Cameroon": "Cameroun", "Ghana": "Ghana", "Senegal": "Sénégal",
+    "Côte d'Ivoire": "Côte d'Ivoire", "Guinea": "Guinée",
+    "Sierra Leone": "Sierra Leone", "Liberia": "Libéria",
+    "Burkina Faso": "Burkina Faso", "Benin": "Bénin", "Togo": "Togo",
+    "Mauritania": "Mauritanie", "Gambia": "Gambie",
+    "Guinea-Bissau": "Guinée-Bissau", "Gabon": "Gabon",
+    "Equatorial Guinea": "Guinée équatoriale",
+    "Central African Republic": "République centrafricaine",
+    "Congo": "Congo", "Republic of the Congo": "Congo",
+    "Congo, DRC": "RD Congo", "Democratic Republic of the Congo": "RD Congo",
+    "Mauritius": "Maurice", "Seychelles": "Seychelles", "Comoros": "Comores",
+    "Cabo Verde": "Cap-Vert", "Sao Tome and Principe": "Sao Tomé-et-Principe",
+}
+
 NIVEAUX = {"green": "vert", "orange": "orange", "red": "rouge"}
 
 TYPES_API = {
@@ -178,6 +254,7 @@ def catastrophes():
             continue
         libelle = TYPES_API.get(code, "Catastrophe")
         pays = (proprietes.get("country") or "").strip()
+        pays = PAYS_FR.get(pays, pays)
         liens = proprietes.get("url") or {}
         adresse = liens.get("report") if isinstance(liens, dict) else ""
         sortie.append({
