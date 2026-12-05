@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille mondiale — conflits, séismes, catastrophes et sanctions</title>
+<meta name="description" content="Tableau de bord mondial en français : points chauds, séismes, catastrophes naturelles, alertes météo, régimes de sanctions et actualités sourcées. Données libres, gratuit, sans compte.">
+<meta property="og:title" content="Veille mondiale">
+<meta property="og:description" content="Ce qui se passe dans le monde, en français, sur une seule carte.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='6' fill='%2315171B'/><circle cx='32' cy='32' r='14' fill='none' stroke='%23F6F4EE' stroke-width='3'/><path d='M18 32h28M32 18v28' stroke='%23F6F4EE' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <h1>Veille mondiale</h1>
+        <p>Conflits, catastrophes, météo et sanctions — en français, sans compte.</p>
+      </div>
+    </div>
+    <div class="status">
+      <span class="dot" id="pastille" aria-hidden="true"></span>
+      <span id="maj">Chargement des données…</span>
+      <span class="sep" aria-hidden="true"></span>
+      <time id="horloge"></time>
+    </div>
+  </div>
+</header>
+
+<nav class="barre" aria-label="Filtres">
+  <div class="wrap barre-inner">
+    <div class="chips" id="chips" role="group" aria-label="Catégories"></div>
+    <label class="recherche">
+      <span class="sr">Rechercher un lieu ou un fait</span>
+      <input id="q" type="search" placeholder="Rechercher un pays, une ville, un mot…" autocomplete="off">
+    </label>
+  </div>
+</nav>
+
+<main class="wrap grille">
+  <section class="colonne liste" aria-labelledby="t-liste">
+    <div class="entete-col">
+      <h2 id="t-liste">Ce qui se passe</h2>
+      <span class="compte" id="compte"></span>
+    </div>
+    <ul id="liste" class="cartes"><li class="vide">Chargement…</li></ul>
+    <p class="note-bas" id="note-bas"></p>
+  </section>
+
+  <section class="colonne carte-col" aria-label="Carte du monde">
+    <div id="carte"></div>
+    <div class="legende">
+      <h3>Légende</h3>
+      <ul id="legende"></ul>
+    </div>
+  </section>
+
+  <aside class="colonne cote" aria-label="Repères et actualités">
+    <section class="panneau">
+      <h2>Repères</h2>
+      <dl class="chiffres" id="chiffres"></dl>
+    </section>
+    <section class="panneau">
+      <h2>À la une en français</h2>
+      <ul class="actu" id="actu"><li class="vide">Chargement…</li></ul>
+    </section>
+    <section class="panneau petit">
+      <h2>Sources</h2>
+      <p>Séismes : <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS</a>. Catastrophes : <a href="https://www.gdacs.org/" target="_blank" rel="noopener">GDACS</a> (Commission européenne). Météo : <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Actualités : Google News, médias cités. Points chauds et sanctions : repères éditoriaux, mis à jour à la main.</p>
+      <p class="code">Code et données ouvertes sur <a id="lien-depot" href="#" target="_blank" rel="noopener">GitHub</a>.</p>
+    </section>
+  </aside>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <p>Veille mondiale — page statique, gratuite, sans pisteur. Les données sont rafraîchies toutes les trente minutes par un robot hébergé sur GitHub. Une information n’est jamais une confirmation officielle : chaque entrée renvoie à sa source.</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
