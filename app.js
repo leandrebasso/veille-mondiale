@@ -82,6 +82,9 @@
 
   function trier(liste) {
     return liste.slice().sort(function (a, b) {
+      var pa = a.cat === "catastrophe" ? 0 : 1;
+      var pb = b.cat === "catastrophe" ? 0 : 1;
+      if (pa !== pb) return pa - pb;
       var ta = a.temps ? new Date(a.temps).getTime() : -1;
       var tb = b.temps ? new Date(b.temps).getTime() : -1;
       if (ta !== tb) return tb - ta;
