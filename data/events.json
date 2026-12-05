@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:22:29+00:00",
+ "updated_at": "2026-12-05T08:26:00+00:00",
  "events": [
   {
    "id": "usgs-us6000ufw1",
@@ -146,6 +146,18 @@
    "source": "GDACS"
   },
   {
+   "id": "gdacs-1104314",
+   "cat": "catastrophe",
+   "titre": "Inondation — Irak",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": 35.4719,
+   "lon": 44.3954,
+   "temps": "2026-12-02T01:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104314&episodeid=1&eventtype=FL",
+   "source": "GDACS"
+  },
+  {
    "id": "gdacs-1104311",
    "cat": "catastrophe",
    "titre": "Inondation — Paraguay",
@@ -182,27 +194,27 @@
    "source": "GDACS"
   },
   {
+   "id": "gdacs-1104292",
+   "cat": "catastrophe",
+   "titre": "Inondation — Turquie",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": 36.2099,
+   "lon": 35.955,
+   "temps": "2026-11-16T01:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104292&episodeid=4&eventtype=FL",
+   "source": "GDACS"
+  },
+  {
    "id": "gdacs-1104253",
    "cat": "catastrophe",
    "titre": "Inondation — Indonésie",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 4.3685,
-   "lon": 97.0253,
+   "lat": 0.483,
+   "lon": 121.2213,
    "temps": "2026-10-24T01:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=90&eventtype=FL",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1018546",
-   "cat": "catastrophe",
-   "titre": "Sécheresse — États-Unis",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 35.699,
-   "lon": -94.77,
-   "temps": "2025-08-21T00:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1018546&episodeid=21&eventtype=DR",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=92&eventtype=FL",
    "source": "GDACS"
   }
  ],
