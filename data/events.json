@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:48:34+00:00",
+ "updated_at": "2026-12-05T08:48:57+00:00",
  "events": [
   {
    "id": "politique-0",
@@ -8,7 +8,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 30.4,
    "lon": 69.3,
-   "temps": "2026-12-05T08:48:34+00:00",
+   "temps": "2026-12-05T08:48:57+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
    "source": "Le Monde"
@@ -16,11 +16,59 @@
   {
    "id": "politique-1",
    "cat": "politique",
+   "titre": "Guerre en Ukraine : l’UE, le Royaume-Uni et l’Otan appellent la Russie à engager des négociations « sans plus tarder » - Sud Ouest",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 54.0,
+   "lon": -2.0,
+   "temps": "2026-12-05T08:48:57+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOFBQREFtZllaUXpZbS1uclViSzBZdjRzR2lGODc0ei1YT3lhQnRsZktwT3BXMExkQ2VoR3JUeHdwSk9iTlItVVN2b29RdEF5TEIzZVAtbE1WSy1KTGJ4bUhnRWc0V2tUcWYtZDk0MVRQcTRVbHRsMW42UTZtazN4d3hfdVllcG1wcE9JbUJEcTdhNXJEMjhrbkh4dFB6djhZT0VyUXc3bkpELWVjejVqX2wxWWpVUUdab0Rxcmljd3ItRWt5UXZHUkRpcnFzZjdsWXpCRTRzd3VGeWRsSW1jTzdiOGtJUXZ5bU5oRzhLbkdwaGRud2tWSDBlV1BkTW85SzZMakpzS3k?oc=5",
+   "source": "Sud Ouest"
+  },
+  {
+   "id": "politique-2",
+   "cat": "politique",
+   "titre": "En Allemagne, les clubs de montée d’escaliers atteignent des sommets",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 51.2,
+   "lon": 10.4,
+   "temps": "2026-12-05T08:48:57+00:00",
+   "gravite": 1,
+   "url": "https://www.courrierinternational.com/article/sport-en-allemagne-les-clubs-de-montee-d-escaliers-atteignent-des-sommets_287005",
+   "source": "Courrier international"
+  },
+  {
+   "id": "politique-3",
+   "cat": "politique",
+   "titre": "EN DIRECT, guerre en Ukraine : deux morts dans une attaque russe à Kiev, vendredi soir - Le Monde.fr",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-05T08:48:57+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMXBHdktOZ2M3RVJLWGk0S2NfbTFyaThLTGxvNGxJZm5ydGdkQzBzel9qT05yWFhQQzhQZlB3WHRLV28wSFJQOUNkdUZYVDBMemc3UW9iRUwtR29CTWNPMlNDcEdUWUZLN25XUkVHYm4tc2UxNFdVa1VGVUVLN3F0VktMOVUxRjVpNGM3dEJiN09yWlNpN0tRaFg2cWlLY05qSzg1bzFHUnNMZ1gzY2hzTU9JaHZrY0JjQWF1X2FMY3NOWFM1Rng1OERESDlUQW1tZ2NkRHgxV2RrME1Ub2FwZTFrU3VnNmVkQVJremExQmpndw?oc=5",
+   "source": "Le Monde.fr"
+  },
+  {
+   "id": "politique-4",
+   "cat": "politique",
+   "titre": "En Colombie, la course contre la montre pour rendre un nom aux 200.000 disparus de la guerre - Asociación Almendrón",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 4.6,
+   "lon": -74.3,
+   "temps": "2026-12-05T08:48:57+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDQtT1haMmRZeWZ1VFJqelNkVXdYQWpXaGtaSDQwQzZjX3FheVFxcjRJdC1zeEI5ZXB1c3JrTkwwSVhNNXNSNGJlQW54RWdTSnpqNnpoSnhFZWM5dlpZc2VybkRGTl9tVlItQ0NSYTQzTzZ6X05Ydzg2dTI1Zm9oamFJb1NpcXNsSUVvSGo4cjhuWWU5eWVZb2JvLUlYNkFpQ1RsUkNIN19JOTgxUkdyV1BEZ29KX25nT2wzenQyVUV1ci1v?oc=5",
+   "source": "Asociación Almendrón"
+  },
+  {
+   "id": "politique-5",
+   "cat": "politique",
    "titre": "Nigeria: l'opposition cherche à faire front commun en vue des élections de janvier 2027 - RFI",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 9.1,
    "lon": 8.7,
-   "temps": "2026-12-05T08:48:34+00:00",
+   "temps": "2026-12-05T08:48:57+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDNkN1BFOFhLbTlKM2FJZ1pHYzFtYnlTcUl2eDBxUkN5R21Gb3ZEN21faUFzRHJYcGNZTm5CZk1lMUE0M2xud21GU1dPUDExQlNIX3BRSVpJNHVQTk1PeEZKcWgwMWFtT3FrU1h4bnlmSk81Z1Y3X3VxeHZEQmY1WFc1VjhpSHBHT1RZajRVNk9INWNwZ0M5MVpnTHhYdlI2WXJDbUd6R1pWaEgweDFqdklfbXVzdTJ6U1p0M3Y4VmdoWFdaZnlYUEVXTTdGYWVF?oc=5",
    "source": "RFI"
@@ -308,6 +356,27 @@
   },
   {
    "cat": "International",
+   "titre": "2027: le jeu trouble de François Hollande",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261205-2027-le-jeu-trouble-de-fran%C3%A7ois-hollande",
+   "temps": "2026-12-05T07:50:35+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Forum de Doha: «Doha est peut-être le dernier médiateur crédible dans la région»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261205-forum-de-doha-doha-est-peut-%C3%AAtre-le-dernier-m%C3%A9diateur-cr%C3%A9dible-dans-la-r%C3%A9gion",
+   "temps": "2026-12-05T07:46:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Hôtels, restaurants, transport... l’IA bouleverse la préparation des voyages et les coulisses du tourisme",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/technologies/20261205-h%C3%B4tels-restaurants-transport-l-ia-bouleverse-la-pr%C3%A9paration-des-voyages-et-les-coulisses-du-tourisme",
+   "temps": "2026-12-05T07:41:33+00:00"
+  },
+  {
+   "cat": "International",
    "titre": "En Allemagne, les clubs de montée d’escaliers atteignent des sommets",
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/sport-en-allemagne-les-clubs-de-montee-d-escaliers-atteignent-des-sommets_287005",
@@ -405,13 +474,6 @@
    "temps": "2026-12-05T06:47:44+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Cameroun: Radio Balafon victime de «bashing» sur fond de polarisation politique du pays",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261205-cameroun-radio-balafon-victime-de-bashing-sur-fond-de-polarisation-politique-du-pays",
-   "temps": "2026-12-05T06:38:03+00:00"
-  },
-  {
    "cat": "Asie",
    "titre": "Chine : au moins 26 morts après un incendie dans un tunnel autoroutier - CNews",
    "source": "CNews",
@@ -427,7 +489,7 @@
   },
   {
    "cat": "International",
-   "titre": "France: la maladie de Charcot, un combat à mener contre ce syndrome neurodégénératif encore incurable",
+   "titre": "France: malgré les avancées, la maladie de Charcot reste un immense défi pour la recherche médicale",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/science/20261205-france-la-maladie-de-charcot-un-combat-%C3%A0-mener-contre-ce-syndrome-neurod%C3%A9g%C3%A9n%C3%A9ratif-encore-incurable",
    "temps": "2026-12-05T06:29:47+00:00"
@@ -501,13 +563,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html",
    "temps": "2026-12-05T05:49:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sommet Adopt AI à Paris: les entreprises européennes s'inquiètent pour leur souveraineté",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261205-sommet-adopt-ai-%C3%A0-paris-les-entreprises-europ%C3%A9ennes-s-inqui%C3%A8tent-pour-leur-souverainet%C3%A9",
-   "temps": "2026-12-05T05:43:24+00:00"
   },
   {
    "cat": "International",
