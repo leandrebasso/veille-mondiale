@@ -61,8 +61,8 @@
   function initCarte() {
     etat.carte = L.map("carte", { zoomControl: true, minZoom: 2, maxZoom: 9, worldCopyJump: true, attributionControl: true })
       .setView([24, 12], 2);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-      subdomains: "abcd", maxZoom: 9, attribution: "&copy; OpenStreetMap, &copy; CARTO"
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 9, attribution: "Esri, HERE, Garmin, &copy; OpenStreetMap contributors"
     }).addTo(etat.carte);
   }
 
