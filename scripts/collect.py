@@ -1,0 +1,365 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Veille mondiale — construit data/events.json.
+
+Sources libres, sans clé d'API :
+  - USGS       : séismes de magnitude 2,5 et plus sur 24 heures
+  - GDACS      : catastrophes suivies par la Commission européenne
+  - Open-Meteo : alertes météo simples sur une liste de villes
+  - Flux français (Le Monde, RFI, France 24, Courrier international)
+    et Google News, pour les titres.
+
+Le script ne casse jamais : chaque source est isolée, les échecs sont
+consignés dans "avertissements" et le fichier est écrit malgré tout.
+"""
+
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+
+ENTETES = {"User-Agent": "VeilleMondiale/1.0 (+https://github.com/leandrebasso/veille-mondiale)"}
+DELAI = 25
+AVERTISSEMENTS = []
+
+
+def telecharger(url):
+    requete = urllib.request.Request(url, headers=ENTETES)
+    with urllib.request.urlopen(requete, timeout=DELAI) as reponse:
+        return reponse.read()
+
+
+def en_json(url):
+    return json.loads(telecharger(url).decode("utf-8"))
+
+
+def iso_depuis_ms(millisecondes):
+    try:
+        return datetime.fromtimestamp(float(millisecondes) / 1000.0, tz=timezone.utc).isoformat()
+    except (TypeError, ValueError, OSError):
+        return None
+
+
+def iso_depuis_rfc822(valeur):
+    if not valeur:
+        return None
+    try:
+        return parsedate_to_datetime(valeur).astimezone(timezone.utc).isoformat()
+    except (TypeError, ValueError):
+        return None
+
+
+DIRECTIONS = {
+    "N": "nord", "S": "sud", "E": "est", "W": "ouest",
+    "NE": "nord-est", "NW": "nord-ouest", "SE": "sud-est", "SW": "sud-ouest",
+    "NNE": "nord-nord-est", "ENE": "est-nord-est", "ESE": "est-sud-est",
+    "SSE": "sud-sud-est", "SSW": "sud-sud-ouest", "WSW": "ouest-sud-ouest",
+    "WNW": "ouest-nord-ouest", "NNW": "nord-nord-ouest",
+}
+
+
+def lieu_en_francais(lieu):
+    """Traduit « 45 km SSE of Tokyo » en « 45 km au sud-sud-est de Tokyo »."""
+    if not lieu:
+        return "Localisation non précisée"
+    trouve = re.match(r"^(\d+(?:[.,]\d+)?)\s*km\s+([NSEW]{1,3})\s+of\s+(.+)$", lieu.strip())
+    if trouve:
+        direction = DIRECTIONS.get(trouve.group(2).upper())
+        if direction:
+            return trouve.group(1) + " km au " + direction + " de " + trouve.group(3)
+    return lieu
+
+
+def seismes():
+    url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
+    donnees = en_json(url)
+    sortie = []
+    for objet in donnees.get("features", []):
+        proprietes = objet.get("properties") or {}
+        geometrie = objet.get("geometry") or {}
+        coordonnees = geometrie.get("coordinates") or []
+        magnitude = proprietes.get("mag")
+        if magnitude is None or len(coordonnees) < 2:
+            continue
+        sortie.append({
+            "id": "usgs-" + str(objet.get("id")),
+            "cat": "seisme",
+            "titre": "Séisme de magnitude " + ("%.1f" % float(magnitude)),
+            "resume": lieu_en_francais(proprietes.get("place")),
+            "lat": float(coordonnees[1]),
+            "lon": float(coordonnees[0]),
+            "temps": iso_depuis_ms(proprietes.get("time")),
+            "gravite": float(magnitude),
+            "url": proprietes.get("url") or "",
+            "source": "USGS",
+        })
+    return sortie
+
+
+TYPES_GDACS = [
+    ("Tropical Cyclone", "Cyclone tropical"),
+    ("Earthquake", "Séisme"),
+    ("Flood", "Inondation"),
+    ("Volcano", "Éruption volcanique"),
+    ("Drought", "Sécheresse"),
+    ("Wildfire", "Incendie"),
+    ("Tsunami", "Tsunami"),
+    ("Epidemic", "Épidémie"),
+]
+
+
+def type_et_titre_gdacs(titre):
+    """Retire le mot anglais du début et renvoie (type français, titre nettoyé)."""
+    nettoye = titre.strip()
+    for mot, libelle in TYPES_GDACS:
+        if nettoye.lower().startswith(mot.lower()):
+            reste = nettoye[len(mot):].lstrip(" :-–")
+            return libelle, reste or nettoye
+    return "Catastrophe", nettoye
+
+
+def point_gdacs(entree):
+    latitude = entree.get("geo_lat") or entree.get("latitude")
+    longitude = entree.get("geo_long") or entree.get("longitude")
+    if latitude is None or longitude is None:
+        return None, None
+    try:
+        return float(latitude), float(longitude)
+    except (TypeError, ValueError):
+        return None, None
+
+
+def catastrophes():
+    import feedparser
+    flux = feedparser.parse("https://www.gdacs.org/xml/rss.xml")
+    sortie = []
+    for entree in flux.entries[:60]:
+        latitude, longitude = point_gdacs(entree)
+        if latitude is None:
+            continue
+        titre = (entree.get("title") or "").strip()
+        libelle, reste = type_et_titre_gdacs(titre)
+        niveau = (entree.get("gdacs_alertlevel") or "").lower()
+        gravite = {"red": 3, "orange": 2}.get(niveau, 1)
+        sortie.append({
+            "id": "gdacs-" + str(entree.get("id") or entree.get("link") or len(sortie)),
+            "cat": "catastrophe",
+            "titre": libelle + " : " + reste[:130],
+            "resume": (entree.get("where") or "").strip() or "Zone suivie par GDACS",
+            "lat": latitude,
+            "lon": longitude,
+            "temps": iso_depuis_rfc822(entree.get("published") or entree.get("updated")),
+            "gravite": gravite,
+            "url": entree.get("link") or "",
+            "source": "GDACS",
+        })
+    return sortie
+
+
+VILLES = [
+    ("Kyiv", 50.45, 30.52),
+    ("Gaza", 31.50, 34.47),
+    ("Beyrouth", 33.89, 35.50),
+    ("Téhéran", 35.70, 51.42),
+    ("Khartoum", 15.50, 32.56),
+    ("Sanaa", 15.37, 44.19),
+    ("Bamako", 12.64, -8.00),
+    ("Rangoun", 16.87, 96.20),
+    ("Port-au-Prince", 18.54, -72.34),
+    ("Taipei", 25.03, 121.57),
+    ("Pyongyang", 39.04, 125.76),
+    ("Damas", 33.51, 36.29),
+    ("Paris", 48.86, 2.35),
+    ("Washington", 38.90, -77.04),
+]
+
+SEUILS = {
+    "canicule": (38.0, 42.0),
+    "froid": (-12.0, -20.0),
+    "vent": (80.0, 110.0),
+    "pluie": (50.0, 100.0),
+}
+
+
+def meteo():
+    latitudes = ",".join(str(v[1]) for v in VILLES)
+    longitudes = ",".join(str(v[2]) for v in VILLES)
+    url = (
+        "https://api.open-meteo.com/v1/forecast?latitude=" + latitudes +
+        "&longitude=" + longitudes +
+        "&current=temperature_2m,weather_code,wind_speed_10m"
+        "&daily=temperature_2m_max,temperature_2m_min,precipitation_sum"
+        "&timezone=auto&forecast_days=1"
+    )
+    donnees = en_json(url)
+    if isinstance(donnees, dict):
+        donnees = [donnees]
+    sortie = []
+    for ville, bloc in zip(VILLES, donnees):
+        nom, latitude, longitude = ville
+        actuel = bloc.get("current") or {}
+        jour = bloc.get("daily") or {}
+        tmax = (jour.get("temperature_2m_max") or [None])[0]
+        tmin = (jour.get("temperature_2m_min") or [None])[0]
+        pluie = (jour.get("precipitation_sum") or [None])[0]
+        vent = actuel.get("wind_speed_10m")
+        code = actuel.get("weather_code")
+        alertes = []
+        if tmax is not None and tmax >= SEUILS["canicule"][0]:
+            alertes.append(("Canicule", "maximales de " + ("%.0f" % tmax) + " °C", 3 if tmax >= SEUILS["canicule"][1] else 2))
+        if tmin is not None and tmin <= SEUILS["froid"][0]:
+            alertes.append(("Grand froid", "minimales de " + ("%.0f" % tmin) + " °C", 3 if tmin <= SEUILS["froid"][1] else 2))
+        if vent is not None and vent >= SEUILS["vent"][0]:
+            alertes.append(("Vent fort", "rafales de " + ("%.0f" % vent) + " km/h", 3 if vent >= SEUILS["vent"][1] else 2))
+        if pluie is not None and pluie >= SEUILS["pluie"][0]:
+            alertes.append(("Fortes pluies", ("%.0f" % pluie) + " mm attendus", 3 if pluie >= SEUILS["pluie"][1] else 2))
+        if code is not None and float(code) >= 95:
+            alertes.append(("Orages", "orages violents signalés", 2))
+        for libelle, detail, gravite in alertes:
+            identifiant = "meteo-" + nom.lower().replace(" ", "-") + "-" + libelle.lower().replace(" ", "-")
+            sortie.append({
+                "id": identifiant,
+                "cat": "meteo",
+                "titre": libelle + " à " + nom,
+                "resume": detail[:1].upper() + detail[1:] + ".",
+                "lat": latitude,
+                "lon": longitude,
+                "temps": datetime.now(timezone.utc).isoformat(),
+                "gravite": gravite,
+                "url": "https://open-meteo.com/",
+                "source": "Open-Meteo",
+            })
+    return sortie
+
+
+FLUX_FRANCAIS = [
+    ("Le Monde", "https://www.lemonde.fr/international/rss_full.xml"),
+    ("RFI", "https://www.rfi.fr/fr/rss"),
+    ("France 24", "https://www.france24.com/fr/rss"),
+    ("Courrier international", "https://www.courrierinternational.com/feed/all/rss.xml"),
+    ("Le Figaro", "https://www.lefigaro.fr/rss/figaro_international.xml"),
+]
+
+THEMES = [
+    ("Conflits", "guerre OR conflit armé"),
+    ("Moyen-Orient", "Iran OR Proche-Orient OR Gaza"),
+    ("Ukraine", "Ukraine OR Russie"),
+    ("Asie", "Chine OR Taïwan OR Corée"),
+    ("Afrique", "Sahel OR Soudan OR Nigeria"),
+    ("Europe", "Union européenne OR OTAN"),
+    ("Amériques", "États-Unis OR Amérique latine"),
+    ("Catastrophes", "séisme OR catastrophe naturelle OR cyclone"),
+]
+
+
+def titre_propre(valeur):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", valeur or "")).strip()
+
+
+def media_de(entree, defaut):
+    source = entree.get("source")
+    if isinstance(source, dict) and source.get("title"):
+        return source["title"], titre_propre(entree.get("title"))
+    titre = titre_propre(entree.get("title"))
+    trouve = re.search(r"\s+-\s+([^-]{2,40})$", titre)
+    if trouve:
+        return trouve.group(1).strip(), titre[:trouve.start()].strip()
+    return defaut, titre
+
+
+def actualites():
+    import feedparser
+    vues = set()
+    articles = []
+
+    for media, url in FLUX_FRANCAIS:
+        try:
+            flux = feedparser.parse(url)
+            for entree in flux.entries[:12]:
+                nom_media, titre = media_de(entree, media)
+                if not titre:
+                    continue
+                cle = re.sub(r"[^a-z0-9]", "", titre.lower())[:90]
+                if cle in vues:
+                    continue
+                vues.add(cle)
+                articles.append({
+                    "cat": "International",
+                    "titre": titre,
+                    "source": nom_media,
+                    "url": entree.get("link") or "",
+                    "temps": iso_depuis_rfc822(entree.get("published") or entree.get("updated")),
+                })
+        except Exception:
+            continue
+
+    for rubrique, requete in THEMES:
+        url = (
+            "https://news.google.com/rss/search?q=" + urllib.parse.quote(requete) +
+            "&hl=fr&gl=FR&ceid=FR:fr"
+        )
+        try:
+            flux = feedparser.parse(url)
+            for entree in flux.entries[:10]:
+                nom_media, titre = media_de(entree, "Google News")
+                if not titre:
+                    continue
+                cle = re.sub(r"[^a-z0-9]", "", titre.lower())[:90]
+                if cle in vues:
+                    continue
+                vues.add(cle)
+                articles.append({
+                    "cat": rubrique,
+                    "titre": titre,
+                    "source": nom_media,
+                    "url": entree.get("link") or "",
+                    "temps": iso_depuis_rfc822(entree.get("published") or entree.get("updated")),
+                })
+        except Exception:
+            continue
+
+    articles.sort(key=lambda a: a.get("temps") or "", reverse=True)
+    return articles[:48]
+
+
+def collecter(nom, fonction):
+    try:
+        resultat = fonction()
+        print("  " + nom + " : " + str(len(resultat)) + " entrées", flush=True)
+        return resultat
+    except Exception as erreur:
+        print("  " + nom + " : échec (" + type(erreur).__name__ + " : " + str(erreur) + ")", flush=True)
+        AVERTISSEMENTS.append(nom)
+        return []
+
+
+def principal():
+    print("Veille mondiale — collecte", flush=True)
+    evenements = []
+    evenements += collecter("USGS", seismes)
+    evenements += collecter("GDACS", catastrophes)
+    evenements += collecter("Open-Meteo", meteo)
+    articles = collecter("Actualités", actualites)
+
+    evenements.sort(key=lambda e: e.get("temps") or "", reverse=True)
+
+    dossier = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+    os.makedirs(dossier, exist_ok=True)
+    chemin = os.path.join(dossier, "events.json")
+
+    contenu = {
+        "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "events": evenements,
+        "news": articles,
+        "avertissements": AVERTISSEMENTS,
+    }
+    with open(chemin, "w", encoding="utf-8") as fichier:
+        json.dump(contenu, fichier, ensure_ascii=False, indent=1)
+    print("Écrit : " + chemin + " (" + str(len(evenements)) + " événements, " + str(len(articles)) + " titres)", flush=True)
+
+
+if __name__ == "__main__":
+    principal()
