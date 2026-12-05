@@ -1,6 +1,1042 @@
 {
-  "updated_at": null,
-  "events": [],
-  "news": [],
-  "avertissements": []
+ "updated_at": "2026-12-05T08:03:52+00:00",
+ "events": [
+  {
+   "id": "usgs-us6000ufw1",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.5",
+   "resume": "131 km au sud de Severo-Kuril’sk, Russia",
+   "lat": 49.4939,
+   "lon": 156.1021,
+   "temps": "2026-12-05T07:12:36.496000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufvn",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 6.1",
+   "resume": "southern East Pacific Rise",
+   "lat": -56.0877,
+   "lon": -124.3657,
+   "temps": "2026-12-05T05:49:35.412000+00:00",
+   "gravite": 6.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-pr71540838",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.2",
+   "resume": "36 km au nord de Cruz Bay, U.S. Virgin Islands",
+   "lat": 18.6576666666667,
+   "lon": -64.736,
+   "temps": "2026-12-05T05:38:07.210000+00:00",
+   "gravite": 3.18,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540838",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufuz",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.9",
+   "resume": "77 km au est-sud-est de Pangai, Tonga",
+   "lat": -20.1677,
+   "lon": -173.7192,
+   "temps": "2026-12-05T04:15:42.745000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yapoxo",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.2",
+   "resume": "249 km au sud-est de Chiniak, Alaska",
+   "lat": 56.081,
+   "lon": -149.293,
+   "temps": "2026-12-05T04:07:52.027000+00:00",
+   "gravite": 3.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yapoxo",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufuw",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.7",
+   "resume": "232 km au est de Lospalos, Timor Leste",
+   "lat": -8.2088,
+   "lon": 129.0866,
+   "temps": "2026-12-05T03:36:38.309000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yanntv",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.8",
+   "resume": "38 km au ouest de Adak, Alaska",
+   "lat": 51.888,
+   "lon": -177.189,
+   "temps": "2026-12-05T03:04:09.349000+00:00",
+   "gravite": 3.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yanntv",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-hv75080437",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.0",
+   "resume": "12 km au nord-nord-ouest de Wai‘ōhinu, Hawaii",
+   "lat": 19.1693325042725,
+   "lon": -155.661499023438,
+   "temps": "2026-12-05T03:02:51.850000+00:00",
+   "gravite": 2.99,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080437",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufui",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.5",
+   "resume": "77 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
+   "lat": 49.9926,
+   "lon": 155.9043,
+   "temps": "2026-12-05T02:36:30.262000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufua",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.3",
+   "resume": "92 km au nord-nord-ouest de Hirara, Japan",
+   "lat": 25.5043,
+   "lon": 124.8054,
+   "temps": "2026-12-05T01:55:25.543000+00:00",
+   "gravite": 4.3,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufua",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yalcqa",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.9",
+   "resume": "126 km au sud de Unalaska, Alaska",
+   "lat": 52.743,
+   "lon": -166.653,
+   "temps": "2026-12-05T01:51:26.974000+00:00",
+   "gravite": 3.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yalcqa",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yakrpn",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.2",
+   "resume": "281 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.725,
+   "lon": 176.882,
+   "temps": "2026-12-05T01:38:24.345000+00:00",
+   "gravite": 4.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yakrpn",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yajqdj",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.9",
+   "resume": "16 km au sud-ouest de Susitna, Alaska",
+   "lat": 61.433,
+   "lon": -150.712,
+   "temps": "2026-12-05T01:08:47.420000+00:00",
+   "gravite": 2.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajqdj",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yajldb",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.2",
+   "resume": "9 km au ouest de Anchor Point, Alaska",
+   "lat": 59.77,
+   "lon": -152.008,
+   "temps": "2026-12-05T01:01:05.770000+00:00",
+   "gravite": 3.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajldb",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-ok2026xtoy",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "6 km au est de Calumet, Oklahoma",
+   "lat": 35.61283333,
+   "lon": -98.04683333,
+   "temps": "2026-12-05T00:27:16.449000+00:00",
+   "gravite": 2.58,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xtoy",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-ci41585528",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.8",
+   "resume": "6 km au nord de Lake Henshaw, CA",
+   "lat": 33.29317,
+   "lon": -116.76334,
+   "temps": "2026-12-05T00:21:32.230000+00:00",
+   "gravite": 2.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585528",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yahult",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.7",
+   "resume": "235 km au ouest-sud-ouest de Adak, Alaska",
+   "lat": 51.478,
+   "lon": -179.977,
+   "temps": "2026-12-05T00:12:26.924000+00:00",
+   "gravite": 3.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahult",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yahiql",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "31 km au nord de Paxson, Alaska",
+   "lat": 63.367,
+   "lon": -145.533,
+   "temps": "2026-12-04T23:58:18.852000+00:00",
+   "gravite": 2.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahiql",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yahchd",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.8",
+   "resume": "36 km au sud-sud-ouest de Covenant Life, Alaska",
+   "lat": 59.095,
+   "lon": -136.173,
+   "temps": "2026-12-04T23:50:49.708000+00:00",
+   "gravite": 3.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahchd",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-hv75080372",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "4 km au sud-sud-est de Pāhala, Hawaii",
+   "lat": 19.1668338775635,
+   "lon": -155.465835571289,
+   "temps": "2026-12-04T23:44:57.660000+00:00",
+   "gravite": 2.59,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080372",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yaftsd",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.2",
+   "resume": "40 km au sud-sud-ouest de Covenant Life, Alaska",
+   "lat": 59.085,
+   "lon": -136.299,
+   "temps": "2026-12-04T23:10:55.914000+00:00",
+   "gravite": 3.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-pr71540818",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.0",
+   "resume": "22 km au nord-nord-est de Vieques, Puerto Rico",
+   "lat": 18.6205,
+   "lon": -65.7601666666667,
+   "temps": "2026-12-04T22:42:04.390000+00:00",
+   "gravite": 2.99,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540818",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufsm",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 6.4",
+   "resume": "Fiji region",
+   "lat": -21.8333,
+   "lon": -179.6413,
+   "temps": "2026-12-04T22:15:57.515000+00:00",
+   "gravite": 6.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026yadaui",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "26 km au est-sud-est de Kasilof, Alaska",
+   "lat": 60.207,
+   "lon": -150.871,
+   "temps": "2026-12-04T21:49:22.648000+00:00",
+   "gravite": 2.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yadaui",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-nc75473696",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.7",
+   "resume": "3 km au sud-est de Aromas, CA",
+   "lat": 36.8686676025391,
+   "lon": -121.619834899902,
+   "temps": "2026-12-04T19:29:29.830000+00:00",
+   "gravite": 2.73,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473696",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufq1",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.2",
+   "resume": "6 km au sud de Lampitak, Philippines",
+   "lat": 6.3753,
+   "lon": 125.0554,
+   "temps": "2026-12-04T18:54:13.277000+00:00",
+   "gravite": 4.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufq1",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufpy",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5.0",
+   "resume": "Prince Edward Islands region",
+   "lat": -43.8307,
+   "lon": 41.571,
+   "temps": "2026-12-04T18:30:30.971000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufpv",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.4",
+   "resume": "132 km au sud-est de Kuril’sk, Russia",
+   "lat": 44.5017,
+   "lon": 149.2076,
+   "temps": "2026-12-04T18:07:30.305000+00:00",
+   "gravite": 4.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpv",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xztfgl",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.9",
+   "resume": "163 km au sud-sud-est de Nikolski, Alaska",
+   "lat": 51.704,
+   "lon": -167.568,
+   "temps": "2026-12-04T16:55:27.308000+00:00",
+   "gravite": 2.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xztfgl",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzspho",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.5",
+   "resume": "139 km au sud de Unalaska, Alaska",
+   "lat": 52.624,
+   "lon": -166.581,
+   "temps": "2026-12-04T16:37:30.164000+00:00",
+   "gravite": 2.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzspho",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-av94532603",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "37 km au ouest de Adak, Alaska",
+   "lat": 51.8955,
+   "lon": -177.171666666667,
+   "temps": "2026-12-04T16:21:26.980000+00:00",
+   "gravite": 2.63,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94532603",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-nc75473631",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.5",
+   "resume": "15 km au nord de Hamilton City, CA",
+   "lat": 39.8746666666667,
+   "lon": -122.010166666667,
+   "temps": "2026-12-04T15:37:29.330000+00:00",
+   "gravite": 3.53,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473631",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-av94532418",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.0",
+   "resume": "36 km au ouest de Adak, Alaska",
+   "lat": 51.8825,
+   "lon": -177.162,
+   "temps": "2026-12-04T14:49:20.800000+00:00",
+   "gravite": 2.98,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94532418",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzobbw",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.5",
+   "resume": "229 km au sud-est de Chiniak, Alaska",
+   "lat": 56.335,
+   "lon": -149.308,
+   "temps": "2026-12-04T14:20:08.664000+00:00",
+   "gravite": 3.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzobbw",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-av94532343",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.5",
+   "resume": "37 km au ouest de Adak, Alaska",
+   "lat": 51.8935,
+   "lon": -177.171833333333,
+   "temps": "2026-12-04T14:06:50.450000+00:00",
+   "gravite": 2.53,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94532343",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-pr71540803",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.7",
+   "resume": "15 km au sud de Ponce, Puerto Rico",
+   "lat": 17.8753333333333,
+   "lon": -66.6446666666667,
+   "temps": "2026-12-04T14:01:13.280000+00:00",
+   "gravite": 2.68,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540803",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzmxud",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.4",
+   "resume": "38 km au ouest de Adak, Alaska",
+   "lat": 51.877,
+   "lon": -177.197,
+   "temps": "2026-12-04T13:46:04.163000+00:00",
+   "gravite": 3.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzmxud",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzluyc",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.9",
+   "resume": "266 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.627,
+   "lon": 176.537,
+   "temps": "2026-12-04T13:13:26.699000+00:00",
+   "gravite": 3.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzluyc",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000uflx",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5.3",
+   "resume": "113 km au ouest-nord-ouest de Lata, Solomon Islands",
+   "lat": -10.5212,
+   "lon": 164.7775,
+   "temps": "2026-12-04T12:47:24.141000+00:00",
+   "gravite": 5.3,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzkgap",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.2",
+   "resume": "116 km au sud-sud-ouest de Adak, Alaska",
+   "lat": 50.884,
+   "lon": -177.198,
+   "temps": "2026-12-04T12:25:36.430000+00:00",
+   "gravite": 4.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzkgap",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzjdhd",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "141 km au sud de Unalaska, Alaska",
+   "lat": 52.605,
+   "lon": -166.516,
+   "temps": "2026-12-04T11:53:08.108000+00:00",
+   "gravite": 2.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzjdhd",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzidpe",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.8",
+   "resume": "298 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.653,
+   "lon": 177.108,
+   "temps": "2026-12-04T11:22:50.586000+00:00",
+   "gravite": 3.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzidpe",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzidpd",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.1",
+   "resume": "97 km au sud-est de Akutan, Alaska",
+   "lat": 53.574,
+   "lon": -164.639,
+   "temps": "2026-12-04T11:22:47.797000+00:00",
+   "gravite": 3.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzidpd",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzhwsa",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.9",
+   "resume": "289 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.937,
+   "lon": 177.165,
+   "temps": "2026-12-04T11:14:53.135000+00:00",
+   "gravite": 3.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzhwsa",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufli",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5.1",
+   "resume": "west of Macquarie Island",
+   "lat": -54.2123,
+   "lon": 144.0112,
+   "temps": "2026-12-04T11:07:07.348000+00:00",
+   "gravite": 5.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzgwvz",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.5",
+   "resume": "76 km au sud-est de Akutan, Alaska",
+   "lat": 53.641,
+   "lon": -164.966,
+   "temps": "2026-12-04T10:45:17.651000+00:00",
+   "gravite": 2.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgwvz",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzgqwx",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.7",
+   "resume": "278 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.755,
+   "lon": 176.856,
+   "temps": "2026-12-04T10:38:05.986000+00:00",
+   "gravite": 3.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgqwx",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzgfec",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.5",
+   "resume": "134 km au sud de Unalaska, Alaska",
+   "lat": 52.667,
+   "lon": -166.45,
+   "temps": "2026-12-04T10:24:55.898000+00:00",
+   "gravite": 2.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgfec",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzgbyh",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.6",
+   "resume": "279 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.939,
+   "lon": 177.017,
+   "temps": "2026-12-04T10:20:57.658000+00:00",
+   "gravite": 3.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgbyh",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzfxfy",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.7",
+   "resume": "61 km au sud-sud-ouest de Nikolski, Alaska",
+   "lat": 52.462,
+   "lon": -169.317,
+   "temps": "2026-12-04T10:15:28.585000+00:00",
+   "gravite": 2.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfxfy",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzfrqs",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.6",
+   "resume": "143 km au sud de Unalaska, Alaska",
+   "lat": 52.585,
+   "lon": -166.503,
+   "temps": "2026-12-04T10:09:06.213000+00:00",
+   "gravite": 2.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfrqs",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzfmwu",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.8",
+   "resume": "129 km au sud-est de Nikolski, Alaska",
+   "lat": 52.056,
+   "lon": -167.617,
+   "temps": "2026-12-04T10:03:25.816000+00:00",
+   "gravite": 2.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfmwu",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzeudc",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.1",
+   "resume": "121 km au sud-sud-ouest de Adak, Alaska",
+   "lat": 50.821,
+   "lon": -177.085,
+   "temps": "2026-12-04T09:42:01.016000+00:00",
+   "gravite": 3.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzeudc",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzemll",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.7",
+   "resume": "140 km au sud de Unalaska, Alaska",
+   "lat": 52.616,
+   "lon": -166.569,
+   "temps": "2026-12-04T09:33:09.680000+00:00",
+   "gravite": 2.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzemll",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ufl5",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4.9",
+   "resume": "South Sandwich Islands region",
+   "lat": -59.6402,
+   "lon": -23.9314,
+   "temps": "2026-12-04T09:18:08.230000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzcejn",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.1",
+   "resume": "122 km au sud-sud-est de Old Harbor, Alaska",
+   "lat": 56.26,
+   "lon": -152.259,
+   "temps": "2026-12-04T08:23:32.935000+00:00",
+   "gravite": 3.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzcejn",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-pr2026338000",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 3.7",
+   "resume": "21 km au nord-nord-est de Miches, Dominican Republic",
+   "lat": 19.1483,
+   "lon": -68.9436,
+   "temps": "2026-12-04T08:10:12.510000+00:00",
+   "gravite": 3.67,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026338000",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-aka2026xzbpfu",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 2.5",
+   "resume": "80 km au sud de Port Graham, Alaska",
+   "lat": 58.63,
+   "lon": -151.931,
+   "temps": "2026-12-04T08:06:23.127000+00:00",
+   "gravite": 2.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzbpfu",
+   "source": "USGS"
+  }
+ ],
+ "news": [
+  {
+   "cat": "International",
+   "titre": "«Nous devons protéger notre récit»: au Liban, le combat pour sauver les archives des destructions israéliennes",
+   "source": "AP Photo/Mohammed Zaatari - Mohammed Zaatari",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261205-nous-devons-prot%C3%A9ger-notre-r%C3%A9cit-au-liban-le-combat-pour-sauver-les-archives-des-destructions-isra%C3%A9liennes",
+   "temps": "2026-12-05T08:02:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "2027: le jeu trouble de François Hollande",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261205-2027-le-jeu-trouble-de-fran%C3%A7ois-hollande",
+   "temps": "2026-12-05T07:50:35+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Forum de Doha: «Doha est peut-être le dernier médiateur crédible dans la région»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261205-forum-de-doha-doha-est-peut-%C3%AAtre-le-dernier-m%C3%A9diateur-cr%C3%A9dible-dans-la-r%C3%A9gion",
+   "temps": "2026-12-05T07:46:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Hôtels, restaurants, transport... l’IA bouleverse la préparation des voyages et les coulisses du tourisme",
+   "source": "© Thomas Bourdeau/RFI",
+   "url": "https://www.rfi.fr/fr/technologies/20261205-h%C3%B4tels-restaurants-transport-l-ia-bouleverse-la-pr%C3%A9paration-des-voyages-et-les-coulisses-du-tourisme",
+   "temps": "2026-12-05T07:41:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Allemagne, les clubs de montée d’escaliers atteignent des sommets",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/sport-en-allemagne-les-clubs-de-montee-d-escaliers-atteignent-des-sommets_287005",
+   "temps": "2026-12-05T07:41:07+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "🔴 En direct : Trump annonce le sauvetage d'un pilote américain après le crash d'un F-16 près du détroit d'Ormuz",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261205-en-direct-trump-annonce-sauvetage-pilote-am%C3%A9ricain-apres-le-crash-d-un-f16-iran-d%C3%A9troit-d-ormuz",
+   "temps": "2026-12-05T07:37:53+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "À Gaza, douze camps de déplacés inondés dans la nuit - Libnanews",
+   "source": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ea3hrRjBuYXJYOFRSbDlSX3hNM0xISDlmWU51SDZmV3NFR21nZWZUWm5uNWFockR1dHBSMEFWWkxmTjUyUWhYY0l2SW5zNHJMN0xJNXJYQnlBODcxU19iX0o3SzNPOW5jdkpTbTBhZWkzcjU0UUllVDNVbXVFWjA?oc=5",
+   "temps": "2026-12-05T07:31:54+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "\"Zwarte Piet\", une tradition historique et raciste aux Pays-Bas",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-zwarte-piet-tradition-historique-raciste-pays-bas-racisme-histoire-culture-prime",
+   "temps": "2026-12-05T07:30:30+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Dans les secrets de l’Ascension, l’île où la pluie a vaincu le désert",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/long-format/reportage-dans-les-secrets-de-l-ascension-l-ile-ou-la-pluie-a-vaincu-le-desert_284117",
+   "temps": "2026-12-05T07:26:07+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWpkWXBYeFkyclVFMkxoUk5Gc2dKMk1uU1RETnBxVVprV2FDYkV5aGFnZE5PQkI4WW1wQTNNNmVmSDJzbnR3Uzl2eGI1dkxUaEdiN3l2aHlwWVl1T19FYlpGeGwxZWYyQ0oyYWpDYU1IUTJHMms3WHIzSy00a3lrS1lsNjJvZS1jdGdydzF2b2IxV1BPcWFnYjBEWXJsWGNXUVdqWjVJYlVqRDg2ZWFaN1ExODJWdVFWaGlVckpNMDVMMENBd3hOY3hB?oc=5",
+   "temps": "2026-12-05T07:23:43+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gaza : de fortes pluies inondent 12 camps de déplacés abritant plus de 4 000 Palestiniens - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZm9GYTcybEE5U2N1emlGQm9BVExFbk05TXJDSWdNNGExS0UycWxiNnpfV0lPeXlhWE9fbGpvbFBEbDNwNHZiMlBKUzlTUXdhRml1N3N6M1VsX1p1MUJZazJZZWlWSmFsUm9YUXVoVW1mb0ltRGRXZTJGdXlIXzZTbTJZYktWVmlQRDVOYkFjRU9Na3RMM0Fxa3M1VjR3YVZ5dEJrUkpVN3VCYm5EZ1FURU1DODZLZXkzVG5yeXM2eTd6SnRTRVducUtzX0ZlM2JNbkE?oc=5",
+   "temps": "2026-12-05T07:17:36+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle en Gambie : 1,1 million d'électeurs appelés aux urnes, Barrow brigue un 3e mandat",
+   "source": "© Muhammed Lamin Badjie, AP",
+   "url": "https://www.france24.com/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-1-1-million-d-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-barrow-brigue-un-3e-mandat",
+   "temps": "2026-12-05T07:14:35+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Absences de preuves, utilisation de l’IA : Anne-Isabelle Tollet a-t-elle bidonné son livre sur son marathon en Corée du Nord - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdC1LSkxQLXFQSHg4cHpqc1FpWFdERUl6Q1ZZSWxxMXF5WlNlRW9GYWxVazhtYWI2dTZMMktVNWJHUHVOX095UTZjd3hZVjB3RWZ1SDFKeGRZZFg4N3hpcXQwYk1OSTFHR256T1dkcWdGdWFDMnE5amlUV3pLcDE5clR0TldCbDhUVEtSWEVvd0dmQ3ZoeGVrUXBDemN0end0TmxKc25kbXc4WVh5Q3JDZXRNenNYX2hOM3R1ZkZKa1VJRENILUltQzl2V2FtTHNRTWQ4RTc0bHg2TUY1c0V2LTlPSjFnalduREhhT1Vfd3U3QzhpcWJxUXViTFFEeVREcE5jc3Fwb2JIbTRNdFgyc2ZKbVNJZFBpcGRScHV3?oc=5",
+   "temps": "2026-12-05T07:03:46+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/sante-l-oncologie-de-precision-une-methode-revolutionnaire-pour-cibler-les-tumeurs_288706",
+   "temps": "2026-12-05T07:02:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Êtes-vous atteint par l’“effet Japon” ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/voyage-etes-vous-atteint-par-l-effet-japon_285501",
+   "temps": "2026-12-05T07:01:03+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Le parc mondial de robots industriels bondit de 9%, la Chine représente plus de la moitié des installations - L'Usine Nouvelle",
+   "source": "L'Usine Nouvelle",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSmg4WEVNUmRsYjJaXzR1Uzh5SmNJN21GZDZRX2ZUaV80RVBxUDV1Tk1QNzZodEJNR0Z0WGliTGxPQmpWYjJJR01BZkNTbmVMdjZ1Sjc4NHFFNmZ1Mmt4OGE0OUxwTlNSb0Fka29sZ2JGMUJBWFd6d0hqaUF3UlMwYmJVQmJDNW04Q2RMQ1FsSUpGX0kyaWtrQmtxc3JVZjdnZ1o0THdJc0pLcWEtUmI3WjFpTmdpR3ppTkR1Q09FWkVHUEprX3UzOWNvTUxDMm9QTV85bnBhNlVHMmh3eURqVnB6RmFtOWV0TjlTUTJnZndWc3JJUnNyU3dYR1lpd3lwUWdrWnh5ZHN6cHl3d2h6VndnMDZVUkEtaHJ2TW9acmNkbGdqaUU4?oc=5",
+   "temps": "2026-12-05T07:00:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "« Chaque concession de Caracas réduit sa capacité de refuser la suivante » : Luis Alejandro Avila Gomez livre son analyse du rapport de forces asymétrique entre le Venezuela et les États-Unis - L'Humanité",
+   "source": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNaUloZG9HYTc2aFg2M2xJX29uamdlbURBSmF3SHpweWF1eTAtUFg1Y3dDb2cwTFJxU1FXeHZpdTBVY2thcEptdUwzM0dNY2Nva2xoOFgtbjg3MG1NX2czVEphTlpMTUJxR2xHTHVlc3ZzOTRPVWI5ZTVCMkNBX1p2Q1ZITzFiMkdyNWdMcFMxWjJRaHMzVGhMc2RvSkNvV1pnOERFUWs5SnE3cXYyOHRSV2xBNWxoNnhSeGhqNjZsLXo4ZDBiUW1VaVVpTVZoQ0x5SXVYcy10ZXpqejVrX3VqQlczdXJLd2xMNjM0b1RjTFI4LWxjWVVFTmhYalJ5d2hVQWxvcC11ODlGRTduaHhqcTcyQ29WVWRxTy1LNGdWbFV6RV9nSlF3UlJHVQ?oc=5",
+   "temps": "2026-12-05T07:00:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Corrège, le peintre italien qui a inventé le porno soft",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/exposition-le-correge-le-peintre-italien-qui-a-invente-le-porno-soft_282252",
+   "temps": "2026-12-05T06:50:04+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Au moins deux morts et 17 blessés dans une attaque russe sur Kiev - La Libre.be",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeW83anVzV1lDcGxhMzJESjVEWWROSEdhQ2NudFRHdkoyUHltQzQyQnJ0YVBQYWY4VXBRR09iV1BfZ2tRZ3ZSazVkM3g3U3JvOWxMY1ZndFQxUHg5cVBiZ0JNR0Q0eUxEYktBNVFJcFlGOUtKMWI5S1hMR1hONkZiWHRpdEhoSkc5V0hWcDJGajlkamQ2VlNveGRsMnk3RHRsS2RhLWZ3VjNFalNtdFc1TlN2VTk1QzROR2tjOE1lZ2dPU1hHVTY2RzViVkRvRG9PMXBFQTVhUVR3VW9pdmUtWWltRzRvTVdBVVE1Q045RmFYT25SSXQ3UnZFTE9KYU0?oc=5",
+   "temps": "2026-12-05T06:49:00+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : deux morts dans une attaque russe à Kiev, vendredi soir - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMXBHdktOZ2M3RVJLWGk0S2NfbTFyaThLTGxvNGxJZm5ydGdkQzBzel9qT05yWFhQQzhQZlB3WHRLV28wSFJQOUNkdUZYVDBMemc3UW9iRUwtR29CTWNPMlNDcEdUWUZLN25XUkVHYm4tc2UxNFdVa1VGVUVLN3F0VktMOVUxRjVpNGM3dEJiN09yWlNpN0tRaFg2cWlLY05qSzg1bzFHUnNMZ1gzY2hzTU9JaHZrY0JjQWF1X2FMY3NOWFM1Rng1OERESDlUQW1tZ2NkRHgxV2RrME1Ub2FwZTFrU3VnNmVkQVJremExQmpndw?oc=5",
+   "temps": "2026-12-05T06:47:44+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Chine : au moins 26 morts après un incendie dans un tunnel autoroutier - CNews",
+   "source": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1FLYzc0NkVCaklrUFBkZWluWG9BSzBieWFPeGlJMDQ0TEtRZFVfYmwyQ3FSaHpKaUw5S1pmNWdIek12LVBWa3JQU3BvUjlMeVdDdEF2WEo3SWlYeXRUelNfcXBBQ3dWRHhoRGV6ZVE0MnV0TER2dUFsLVNxMXB3LVVyZTVtRGlpbnJfUkRORHBLVFV2VTdfTU96bHJVVjJ6Y3g2emk5Wlcxdl93ZnVZN242T24?oc=5",
+   "temps": "2026-12-05T06:35:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un mois sans écouteurs, ou comment contrer le “doomscrolling” musical",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/musique-un-mois-sans-ecouteurs-ou-comment-contrer-le-doomscrolling-musical_281494",
+   "temps": "2026-12-05T06:33:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: malgré les avancées, la maladie de Charcot reste un immense défi pour la recherche médicale",
+   "source": "© Shutterstock/MattLphotography",
+   "url": "https://www.rfi.fr/fr/science/20261205-france-la-maladie-de-charcot-un-combat-%C3%A0-mener-contre-ce-syndrome-neurod%C3%A9g%C3%A9n%C3%A9ratif-encore-incurable",
+   "temps": "2026-12-05T06:29:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Pakistan : 30 personnes, dont des étrangers, prises en otage par des sépératistes au Baloutchistan",
+   "source": "© Copyright Business Wire 2025, via AP",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261205-pakistan-30-personnes-dont-des-%C3%A9trangers-prises-en-otage-par-des-s%C3%A9p%C3%A9ratistes-au-baloutchistan",
+   "temps": "2026-12-05T06:24:49+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+   "source": "© Reuters/US Air force",
+   "url": "https://www.rfi.fr/fr/monde/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+   "temps": "2026-12-05T06:22:29+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Un pilote américain de F-16 secouru après un crash près de l'Iran - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTURjWlRjdU05YjBpRTcyWFd6OXBTY04zbEhoZjk3LTRpVXZkdlBoemhjT2NUa0Ziby1JWnFrd0dGVkNpUUFZSVhVMHN6cklyb0taOVpGbTFTTkVIM1htY3ZaZjRncUx3bEpOb1JjWnlmNWRuV2RhT0VRdUQtUkNwTzR1S3VhQzNUQjBtQktjR0c1endGR3JVdjhGRXRlbG5qVUstVHRLc0pfV1Y3d2g4SFZOejdDYU5Z?oc=5",
+   "temps": "2026-12-05T06:22:29+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "\"L'union européenne pourrait aider davantage les chrétiens d'Orient\" - La Libre.be",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2trd0lRdmZDbFR1TUlMMmVrZXVWOU8wSFRVclBpSHRIOTl0WnA1MnlEbkxDVUNqM3JkNzlsRVhnOHRqTVhOTTN6V1Rfci1OS1JMZUU1S2dhb19WU3BaOGlVWGJEV0dNU0YzYTVwamxyOGpBSVBRUUh4bnVJWTBBMFkwQXloNjNuWDJLcW5KZ1E4WW13N3NtaEpIZW9ZNnUyZkkxQmgxbXNNV2E5XzBMQzZnRy1FTEFheUF3M3BwUjE3cldCU2w3ejhQclFMRVcwODJUTG13MA?oc=5",
+   "temps": "2026-12-05T06:04:00+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie - UN News",
+   "source": "UN News",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBN0I4bmIydWpfeTB2ZnA5US1wangtTzQ4WThudEVnU3RYRExodVktQ0dLMTFZYmpFYldBLWpfazE1NEJJUmttOEhrOTFBVEdqaC1jNlZ2dw?oc=5",
+   "temps": "2026-12-05T06:00:00+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOWdGZjZiYUFJUk1OVjZnWG9LNjR3VDhobGdRc2hseU5CZUxfbnhiVTdPdzdPanNFT0U1WHVKUHE2UmF6aEdyeFhTTTJheFlQd2U2bTNyU1VtbWp3Y2oxWDgyWk5Fc1dyVFRWc3VNQXN4LUdvRE8tcUlRaEZvcjBabWtLRWxCUzZpVkhBbGJMLTUyMUI4RWM0ZHgzcTRHRzJkR2NHRUN5ekp3QTZwQVFZN3JCcHBKYVljMVlta1AyRXRxNmpUNDRCakllOU1LRXlTSUlyN3hzYVhBV0Y5Y1dGOVhSZkM0VWtET2ZoZTNrZkxhZmtNOW1ULWhTSkl4UW9JcnQwSUpMcDV0dzNEdmtkVER6LXUtbzRDMHk4cHBqdS11dll1WGo2Y25fZw?oc=5",
+   "temps": "2026-12-05T05:59:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+   "source": "© Reuters/Mohamed Azakir",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+   "temps": "2026-12-05T05:58:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un réseau irako-kurde de passeurs de migrants par la Manche démantelé",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html",
+   "temps": "2026-12-05T05:49:56+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : deux morts dans une attaque russe à Kiev, vendredi soir",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-deux-morts-apres-de-nouvelles-attaques-sur-kiev-vendredi-soir_6816226_3210.html",
+   "temps": "2026-12-05T05:35:10+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Saint-Lyphard. Sécheresse : la ville reconnue en état de catastrophe naturelle - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWVVPSWhXUTEyTVJzWTc2cDNNQ0lDcjJzY2xfRmZUMHJUdEpMNkFLRHR5eDRSVmRSREw1TmxxNFlzbmQ5T1BwOWV0VnlsNzhiN3NnUi1CbmtXd0tyOWZET0hNZ3loa0xfN0hzWXQ5eGhEclNCbFNzZVhLZ3cxZjRXQnltSFVKb3lmakdFWWhLYldUZFN5bFFJeV82OVdPZFE3cm1zTi14aDlwTTJlQXktSmNRd0tUNXdRcldIcWpmNWluc0ZPUERnWDBMV0hOYmZnbDRXd09rdDQybFBhVGZOUlQ5Vjc2MFlWc1duQkJnejJpYUJnSXF2NmNVTTgtTF9VVlFhWVZBLW4?oc=5",
+   "temps": "2026-12-05T05:31:58+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine : cinq blessés à Kyiv après de nouvelles frappes russes - Libnanews",
+   "source": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEY4cENrX212QTRqZDg2dUhIZWh0UW9MaTJvakNnbWpyT2FSVmRzWDZqU0RKcndzNFpNNjNmTGQzUWlqOGpRMVNxZkRETmljd05JZTJjVzNCbmlodnpWTEx2NV9UZkM3QTVWZDZNdUVPWG95UEZBdUc0UlNHWGRhSENmSmRrRlY5NllXcw?oc=5",
+   "temps": "2026-12-05T05:31:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html",
+   "temps": "2026-12-05T05:30:05+00:00"
+  },
+  {
+   "cat": "Conflits",
+   "titre": "En Colombie, la course contre la montre pour rendre un nom aux 200.000 disparus de la guerre - Asociación Almendrón",
+   "source": "Asociación Almendrón",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDQtT1haMmRZeWZ1VFJqelNkVXdYQWpXaGtaSDQwQzZjX3FheVFxcjRJdC1zeEI5ZXB1c3JrTkwwSVhNNXNSNGJlQW54RWdTSnpqNnpoSnhFZWM5dlpZc2VybkRGTl9tVlItQ0NSYTQzTzZ6X05Ydzg2dTI1Zm9oamFJb1NpcXNsSUVvSGo4cjhuWWU5eWVZb2JvLUlYNkFpQ1RsUkNIN19JOTgxUkdyV1BEZ29KX25nT2wzenQyVUV1ci1v?oc=5",
+   "temps": "2026-12-05T05:18:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
+   "source": "© Mandel NGAN / AFP",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+   "temps": "2026-12-05T05:17:31+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine: 16.000 Ukrainiens arrêtés dans les territoires occupés et détenus en Russie, selon une ONG - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOTFGOFlPQ2QtdHU4cklkVmpXUk83bEFlMkpjYVVvMVh5M0VuX0FtVFktWmtsQm1rdjZHbUVLa296a3BGd2dzY1V4VTdTTWpPQ3BOeUxTUUpFanpwb2FGdjNHR0lqY0hoX1hNV0pTN2xuVjRLVUxoQXg1MTRCWVdHTHhkd0luNnhDR3NtY1BBTmlqOUtDcHNrTU9xWW53UTZQY3lvMUJfLU1jU3oyMFRxVGM3bk1VTm5YWWdOX3ZxVHZLYTNQU1RzOXctTFFieEJldUxFUXJTZk1ZRmNDU3RZUWk1T2lkT3dwODU1NW1GUWwyb3paSnZxS2EzR3dobGlHZXB4T2lhcUNzbFBFYWtN?oc=5",
+   "temps": "2026-12-05T05:13:44+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Nigeria: l'opposition cherche à faire front commun en vue des élections de janvier 2027 - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDNkN1BFOFhLbTlKM2FJZ1pHYzFtYnlTcUl2eDBxUkN5R21Gb3ZEN21faUFzRHJYcGNZTm5CZk1lMUE0M2xud21GU1dPUDExQlNIX3BRSVpJNHVQTk1PeEZKcWgwMWFtT3FrU1h4bnlmSk81Z1Y3X3VxeHZEQmY1WFc1VjhpSHBHT1RZajRVNk9INWNwZ0M5MVpnTHhYdlI2WXJDbUd6R1pWaEgweDFqdklfbXVzdTJ6U1p0M3Y4VmdoWFdaZnlYUEVXTTdGYWVF?oc=5",
+   "temps": "2026-12-05T05:10:52+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Andreas Malm, John Bolton, peloton d’éxécution, tracts à Cuba : les informations de la nuit",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-andreas-malm-john-bolton-peloton-d-execution-tracts-a-cuba-les-informations-de-la-nuit_292845",
+   "temps": "2026-12-05T05:09:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cinq ans après son invasion, l’Ukraine pourchasse les Russes jusqu’en Afrique",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html",
+   "temps": "2026-12-05T05:00:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : la Russie manie la propagande pour éjecter les Européens des pourparlers de paix",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
+   "temps": "2026-12-05T05:00:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911",
+   "temps": "2026-12-05T04:50:40+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
+   "temps": "2026-12-05T04:48:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le ramen est-il une soupe ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-ramen-est-il-une-soupe_288445",
+   "temps": "2026-12-05T04:41:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "“Au revoir”, ou plutôt “adieu”, la langue française",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-revoir-ou-plutot-adieu-la-langue-francaise_289912",
+   "temps": "2026-12-05T04:36:03+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Guerre en Ukraine. Europe et Otan appellent Moscou à la négociation, frappes mortelles contre Kiev… Le point sur la nuit - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdHdNdG5Jc2hwTWJhcEhfc2lPSk5IS3lGdGZNdy1zaG1SWTI0Mlo2N0txYWZGUmtZVlJrUHJ4U3NzQlpfZmtrVUF6dmx6V3hBT2NRSGJMejhSTnpDNkR6RGxaUXlpdG9SbENocWtBM2Eyd09XUHZ1Z2dUWERTSXFneTl0Sm9jbzBuaHl1QnpwdFN6b3hZNGh5WnRTelpLc3E1ZGdoamRzX3M3SWxHdWFjcUVVOG5tOHlTRWI2RDJaT0haUm5BSWprc3Q5WTNiNGNqWmZ2LWJQay1uT1d4RzVHUllXX0ZmWnM0V25XSGtjNHprei1QaVNkTUdtQUlKQWVEUEdTUDJuR3NuX0F5U3E3TVJKYnFnTVlFdzIyalkwSUhoNWs?oc=5",
+   "temps": "2026-12-05T04:31:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Techniques ancestrales et créateurs contemporains : près de Marrakech, la petite fabrique des tapis Beni Rugs",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/m-styles/article/2026/12/05/techniques-ancestrales-et-createurs-contemporains-pres-de-marrakech-la-petite-fabrique-des-tapis-beni-rugs_6818503_4497319.html",
+   "temps": "2026-12-05T04:30:12+00:00"
+  }
+ ],
+ "avertissements": [
+  "GDACS"
+ ]
 }
