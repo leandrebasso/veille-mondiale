@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:49:38+00:00",
+ "updated_at": "2026-12-05T08:51:24+00:00",
  "events": [
   {
    "id": "politique-0",
@@ -8,7 +8,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 30.4,
    "lon": 69.3,
-   "temps": "2026-12-05T08:49:38+00:00",
+   "temps": "2026-12-05T08:51:24+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
    "source": "Le Monde"
@@ -20,7 +20,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 54.0,
    "lon": -2.0,
-   "temps": "2026-12-05T08:49:38+00:00",
+   "temps": "2026-12-05T08:51:24+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOFBQREFtZllaUXpZbS1uclViSzBZdjRzR2lGODc0ei1YT3lhQnRsZktwT3BXMExkQ2VoR3JUeHdwSk9iTlItVVN2b29RdEF5TEIzZVAtbE1WSy1KTGJ4bUhnRWc0V2tUcWYtZDk0MVRQcTRVbHRsMW42UTZtazN4d3hfdVllcG1wcE9JbUJEcTdhNXJEMjhrbkh4dFB6djhZT0VyUXc3bkpELWVjejVqX2wxWWpVUUdab0Rxcmljd3ItRWt5UXZHUkRpcnFzZjdsWXpCRTRzd3VGeWRsSW1jTzdiOGtJUXZ5bU5oRzhLbkdwaGRud2tWSDBlV1BkTW85SzZMakpzS3k?oc=5",
    "source": "Sud Ouest"
@@ -28,47 +28,35 @@
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "En Allemagne, les clubs de montée d’escaliers atteignent des sommets",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 51.2,
-   "lon": 10.4,
-   "temps": "2026-12-05T08:49:38+00:00",
-   "gravite": 1,
-   "url": "https://www.courrierinternational.com/article/sport-en-allemagne-les-clubs-de-montee-d-escaliers-atteignent-des-sommets_287005",
-   "source": "Courrier international"
-  },
-  {
-   "id": "politique-3",
-   "cat": "politique",
    "titre": "EN DIRECT, guerre en Ukraine : deux morts dans une attaque russe à Kiev, vendredi soir - Le Monde.fr",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-05T08:49:38+00:00",
+   "temps": "2026-12-05T08:51:24+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMXBHdktOZ2M3RVJLWGk0S2NfbTFyaThLTGxvNGxJZm5ydGdkQzBzel9qT05yWFhQQzhQZlB3WHRLV28wSFJQOUNkdUZYVDBMemc3UW9iRUwtR29CTWNPMlNDcEdUWUZLN25XUkVHYm4tc2UxNFdVa1VGVUVLN3F0VktMOVUxRjVpNGM3dEJiN09yWlNpN0tRaFg2cWlLY05qSzg1bzFHUnNMZ1gzY2hzTU9JaHZrY0JjQWF1X2FMY3NOWFM1Rng1OERESDlUQW1tZ2NkRHgxV2RrME1Ub2FwZTFrU3VnNmVkQVJremExQmpndw?oc=5",
    "source": "Le Monde.fr"
   },
   {
-   "id": "politique-4",
+   "id": "politique-3",
    "cat": "politique",
    "titre": "En Colombie, la course contre la montre pour rendre un nom aux 200.000 disparus de la guerre - Asociación Almendrón",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 4.6,
    "lon": -74.3,
-   "temps": "2026-12-05T08:49:38+00:00",
+   "temps": "2026-12-05T08:51:24+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDQtT1haMmRZeWZ1VFJqelNkVXdYQWpXaGtaSDQwQzZjX3FheVFxcjRJdC1zeEI5ZXB1c3JrTkwwSVhNNXNSNGJlQW54RWdTSnpqNnpoSnhFZWM5dlpZc2VybkRGTl9tVlItQ0NSYTQzTzZ6X05Ydzg2dTI1Zm9oamFJb1NpcXNsSUVvSGo4cjhuWWU5eWVZb2JvLUlYNkFpQ1RsUkNIN19JOTgxUkdyV1BEZ29KX25nT2wzenQyVUV1ci1v?oc=5",
    "source": "Asociación Almendrón"
   },
   {
-   "id": "politique-5",
+   "id": "politique-4",
    "cat": "politique",
    "titre": "Nigeria: l'opposition cherche à faire front commun en vue des élections de janvier 2027 - RFI",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 9.1,
    "lon": 8.7,
-   "temps": "2026-12-05T08:49:38+00:00",
+   "temps": "2026-12-05T08:51:24+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDNkN1BFOFhLbTlKM2FJZ1pHYzFtYnlTcUl2eDBxUkN5R21Gb3ZEN21faUFzRHJYcGNZTm5CZk1lMUE0M2xud21GU1dPUDExQlNIX3BRSVpJNHVQTk1PeEZKcWgwMWFtT3FrU1h4bnlmSk81Z1Y3X3VxeHZEQmY1WFc1VjhpSHBHT1RZajRVNk9INWNwZ0M5MVpnTHhYdlI2WXJDbUd6R1pWaEgweDFqdklfbXVzdTJ6U1p0M3Y4VmdoWFdaZnlYUEVXTTdGYWVF?oc=5",
    "source": "RFI"
@@ -252,52 +240,9 @@
    "gravite": 1,
    "url": "https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=2&eventtype=FL",
    "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104290",
-   "cat": "catastrophe",
-   "titre": "Inondation — États-Unis",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 33.8333,
-   "lon": -111.9508,
-   "temps": "2026-11-17T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104290&episodeid=7&eventtype=FL",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104292",
-   "cat": "catastrophe",
-   "titre": "Inondation — Turquie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 36.2099,
-   "lon": 35.955,
-   "temps": "2026-11-16T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104292&episodeid=4&eventtype=FL",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104253",
-   "cat": "catastrophe",
-   "titre": "Inondation — Indonésie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 0.483,
-   "lon": 121.2213,
-   "temps": "2026-10-24T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=92&eventtype=FL",
-   "source": "GDACS"
   }
  ],
  "news": [
-  {
-   "cat": "International",
-   "titre": "En images : vingt personnalités africaines qui ont façonné vingt ans d'actualité à France 24",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/afrique/20261205-en-images-vingt-personnalites-africaines-qui-ont-fa%C3%A7onne-vingt-ans-actualite-a-france-24",
-   "temps": "2026-12-05T08:39:23+00:00"
-  },
   {
    "cat": "International",
    "titre": "Au Musée de Londres, rouvert après quatre ans, balade au cœur de l’histoire de la capitale britannique",
@@ -311,13 +256,6 @@
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/environnement/20261205-%C3%A0-cause-du-changement-climatique-la-foudre-pourrait-%C3%AAtre-deux-fois-plus-fr%C3%A9quente",
    "temps": "2026-12-05T08:29:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Records en série aux Mondiaux : les raisons du succès de Léon Marchand",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
-   "temps": "2026-12-05T08:17:29+00:00"
   },
   {
    "cat": "International",
@@ -626,7 +564,23 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html",
    "temps": "2026-12-05T05:00:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : la Russie manie la propagande pour éjecter les Européens des pourparlers de paix",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
+   "temps": "2026-12-05T05:00:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911",
+   "temps": "2026-12-05T04:50:40+00:00"
   }
  ],
- "avertissements": []
+ "avertissements": [
+  "Open-Meteo"
+ ]
 }
