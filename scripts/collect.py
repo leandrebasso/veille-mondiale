@@ -173,7 +173,8 @@ def catastrophes():
         if code == "EQ":
             continue
         niveau = str(proprietes.get("alertlevel") or "").lower()
-        if niveau not in ("orange", "red"):
+        # Les incendies au niveau vert sont trop nombreux et peu significatifs.
+        if code == "WF" and niveau not in ("orange", "red"):
             continue
         libelle = TYPES_API.get(code, "Catastrophe")
         pays = (proprietes.get("country") or "").strip()
@@ -192,8 +193,13 @@ def catastrophes():
             "source": "GDACS",
         })
     sortie.sort(key=lambda e: e.get("temps") or "", reverse=True)
-    return sortie[:40]
+    return sortie[:25]
 
+
+CATEGORIES_GARDÉES = {
+    "Severe Storms", "Volcanoes", "Floods", "Wildfires",
+    "Drought", "Landslides", "Temperature Extremes",
+}
 
 CATEGORIES_EONET = {
     "Wildfires": "Incendie",
@@ -227,6 +233,10 @@ def eonet():
             continue
         categories = objet.get("categories") or []
         titre_categorie = categories[0].get("title") if categories else ""
+        if titre_categorie not in CATEGORIES_GARDÉES:
+            continue
+        if "Prescribed" in (objet.get("title") or ""):
+            continue
         libelle = CATEGORIES_EONET.get(titre_categorie, "Événement naturel")
         sortie.append({
             "id": "eonet-" + str(objet.get("id")),
