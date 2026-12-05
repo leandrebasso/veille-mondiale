@@ -3,7 +3,7 @@
 """Veille mondiale — construit data/events.json.
 
 Sources libres, sans clé d'API :
-  - USGS       : séismes de magnitude 2,5 et plus sur 24 heures
+  - USGS       : séismes de magnitude 4,5 et plus sur 24 heures
   - GDACS      : catastrophes suivies par la Commission européenne
   - Open-Meteo : alertes météo simples sur une liste de villes
   - Flux français (Le Monde, RFI, France 24, Courrier international)
@@ -87,7 +87,7 @@ def seismes():
         sortie.append({
             "id": "usgs-" + str(objet.get("id")),
             "cat": "seisme",
-            "titre": "Séisme de magnitude " + ("%.1f" % float(magnitude)),
+            "titre": "Séisme de magnitude " + ("%.1f" % float(magnitude)).replace(".", ","),
             "resume": lieu_en_francais(proprietes.get("place")),
             "lat": float(coordonnees[1]),
             "lon": float(coordonnees[0]),
@@ -254,7 +254,7 @@ def catastrophes():
             continue
         libelle = TYPES_API.get(code, "Catastrophe")
         pays = (proprietes.get("country") or "").strip()
-        pays = PAYS_FR.get(pays, pays)
+        pays = ", ".join(PAYS_FR.get(nom.strip(), nom.strip()) for nom in pays.split(",")) if pays else pays
         liens = proprietes.get("url") or {}
         adresse = liens.get("report") if isinstance(liens, dict) else ""
         sortie.append({
