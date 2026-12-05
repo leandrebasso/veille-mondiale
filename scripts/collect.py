@@ -252,6 +252,9 @@ def catastrophes():
         # Les incendies au niveau vert sont trop nombreux et peu significatifs.
         if code == "WF" and niveau not in ("orange", "red"):
             continue
+        date_debut = str(proprietes.get("fromdate") or "")
+        if date_debut and date_debut < debut.strftime("%Y-%m-%dT%H:%M:%S"):
+            continue
         libelle = TYPES_API.get(code, "Catastrophe")
         pays = (proprietes.get("country") or "").strip()
         pays = ", ".join(PAYS_FR.get(nom.strip(), nom.strip()) for nom in pays.split(",")) if pays else pays
@@ -576,10 +579,10 @@ MOTS_POLITIQUES = [
     "manifestation", "manifestants", "émeute", "coup d'état", "coup d’etat", "putsch",
     "contestation", "grève générale", "état d'urgence", "état d’urgence", "répression",
     "insurrection", "soulèvement", "attentat", "prise d'otage", "prise d’otage",
-    "offensive", "cessez-le-feu", "élection contestée", "référendum", "dissolution",
+    "offensive", "cessez-le-feu", "élection contestée", "référendum",
     "arrestation", "opposition", "guerre", "frappe", "frappes", "attaque",
-    "élection", "présidentielle", "législatives", "censure", "coalition",
-    "négociations", "sommet", "tension", "crise politique", "grève",
+    "élection", "présidentielle", "législatives", "censure", "tension",
+    "crise politique", "grève",
 ]
 
 
@@ -589,7 +592,7 @@ def politique(articles):
     maintenant = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for article in articles:
         texte = (article.get("titre") or "").lower()
-        if not any(mot in texte for mot in MOTS_POLITIQUES):
+        if not any(re.search(r"\b" + re.escape(mot) + r"\b", texte) for mot in MOTS_POLITIQUES):
             continue
         for pays, (lat, lon) in PAYS_POINTS.items():
             if pays.lower() in texte:
