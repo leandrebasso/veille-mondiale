@@ -225,7 +225,7 @@ TYPES_API = {
 def catastrophes():
     """Événements GDACS des trente derniers jours, via l'API publique."""
     fin = datetime.now(timezone.utc)
-    debut = fin - timedelta(days=30)
+    debut = fin - timedelta(days=10)
     url = (
         "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH"
         "?fromdate=" + debut.strftime("%Y-%m-%d") +
