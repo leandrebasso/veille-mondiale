@@ -1,29 +1,41 @@
 {
- "updated_at": "2026-12-05T23:26:37+00:00",
+ "updated_at": "2026-12-06T04:08:18+00:00",
  "events": [
   {
    "id": "politique-0",
+   "cat": "politique",
+   "titre": "Guerre en Ukraine : douze morts dans des frappes russes, Moscou pose ses conditions pour négocier… Le point sur la nuit - Ouest-France",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-06T04:08:18+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLWtIamZGS1RGYkRrSmVxVnpySW9rQVNPc3I2RFZQODNfX1NDZEdkVFdGU1FMSUtUSzJtQUE4cmFSQkJzQXFkUjI2U25zYkdoenpoSFBRLUFwOEw0N2hRTmtFSDBpVVZ2RVJUak5KOG8tSlM2Z0ZzUENHTThNMzhNelAyem1oTFJ0RVdvOTZ4cDZoTzBaMXM5NjJiNnhNSHhDZ190c0hxLTlUR0hFUUNaRDR2ay10a2s0TWZhVjF3S1NXckp0cEs0MjRlSUozdE5uZUlkSlNHbmppOGpxWWdMOS1JNEEwektnaU9XV05RTjhYNzFVMWxUUmdMLWM2bllsc3J4UnFmZTY2SlhiYlVMYXphNHhMX25jUF93TjZfNnQ?oc=5",
+   "source": "Ouest-France"
+  },
+  {
+   "id": "politique-1",
    "cat": "politique",
    "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-05T23:26:37+00:00",
+   "temps": "2026-12-06T04:08:18+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
    "source": "Le Monde"
   },
   {
-   "id": "politique-1",
-   "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot - Le Monde.fr",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-05T23:26:37+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSnlsVzVpY3lTWUJIZVE3amd1dkdrMm5WVlU3V093OE15cVlTWXdoZ0JsWmZQLXhacmtCVkFlMHM4clFCdkNZRGRNcmNua3NlRWN1VDJQeDlmY1VUbEtlSFV2dFVHYTMtQl9YVko1VWx5YlRiR0pOQjNjMmMzRmdldy1CVlZuTGFuQXRRUkVlNXJFUWpYZnJySDNHUXlzZGdLMHlzZnFCb2prdlBaaHRJdDBmQ0h3eG0xMVlWYmFMN0Z1dmdsQnVFd042MmozV3UtNS1nYzdybm1WTEpOZkhCVHlGMlp0dmMzZy1Qd1FNVm5yN1QteU1faFl3X3FaTXZUQ2V3LUpwRnZoMG9HdndUcjB5aUNtWjRPbTlna3JybVQ3UXRQYm1FN0JILUFsRkRQNmhJZVIzX2FCWVMyUFR0cjJkTFM5QQ?oc=5",
-   "source": "Le Monde.fr"
+   "id": "usgs-us6000ug04",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "88 km au nord-ouest de Campo Verde, Peru",
+   "lat": -8.0127,
+   "lon": -75.459,
+   "temps": "2026-12-05T21:55:39.475000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
+   "source": "USGS"
   },
   {
    "id": "usgs-us6000ufzl",
@@ -48,6 +60,18 @@
    "gravite": 4.8,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
    "source": "USGS"
+  },
+  {
+   "id": "eonet-EONET_26869",
+   "cat": "catastrophe",
+   "titre": "Tempête : Tropical Cyclone Bertrand",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": -5.2,
+   "lon": 85.5,
+   "temps": "2026-12-05T18:00:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+   "source": "NASA EONET"
   },
   {
    "id": "usgs-us6000ufxr",
@@ -182,67 +206,171 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us6000ufuw",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "232 km au est de Lospalos, Timor Leste",
-   "lat": -8.2088,
-   "lon": 129.0866,
-   "temps": "2026-12-05T03:36:38.309000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ufui",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "77 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
-   "lat": 49.9926,
-   "lon": 155.9043,
-   "temps": "2026-12-05T02:36:30.262000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-   "source": "USGS"
-  },
-  {
-   "id": "gdacs-1001354",
+   "id": "eonet-EONET_26868",
    "cat": "catastrophe",
-   "titre": "Cyclone tropical — Îles Salomon",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "titre": "Tempête : Tropical Cyclone Xavier",
+   "resume": "Événement suivi par la NASA (EONET).",
    "lat": -11.0,
    "lon": 169.0,
-   "temps": "2026-12-03T12:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
-   "source": "GDACS"
+   "temps": "2026-12-05T00:00:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+   "source": "NASA EONET"
   },
   {
-   "id": "gdacs-1001353",
+   "id": "eonet-EONET_26791",
    "cat": "catastrophe",
-   "titre": "Cyclone tropical",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.93,
-   "lon": 85.59,
-   "temps": "2026-12-03T06:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=14&eventtype=TC",
-   "source": "GDACS"
+   "titre": "Incendie : Wildfire Dugger, Cleburne, Alabama",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 33.877067,
+   "lon": -85.567703,
+   "temps": "2026-11-25T10:43:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+   "source": "NASA EONET"
   },
   {
-   "id": "gdacs-1104314",
+   "id": "eonet-EONET_26792",
    "cat": "catastrophe",
-   "titre": "Inondation — Irak",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 35.4719,
-   "lon": 44.3954,
-   "temps": "2026-12-02T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104314&episodeid=1&eventtype=FL",
-   "source": "GDACS"
+   "titre": "Incendie : Wildfire Bagley, Lafayette, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 34.478889,
+   "lon": -89.405333,
+   "temps": "2026-11-24T10:44:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26661",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Little Ridge, Highland, Virginia",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 38.313617,
+   "lon": -79.791367,
+   "temps": "2026-11-21T23:15:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26662",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire White Oak Flat, Alleghany, Virginia",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 37.8422,
+   "lon": -79.862117,
+   "temps": "2026-11-20T13:16:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26568",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 36.36301667,
+   "lon": -82.7985,
+   "temps": "2026-11-18T14:11:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26465",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Range 47, Forrest, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.099822,
+   "lon": -89.159329,
+   "temps": "2026-11-13T15:18:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26465",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26464",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire 201W, Perry, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.119783,
+   "lon": -89.079783,
+   "temps": "2026-11-13T13:31:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26464",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26331",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Red Hill, Perry, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.130069,
+   "lon": -89.063853,
+   "temps": "2026-11-12T00:22:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26331",
+   "source": "NASA EONET"
   }
  ],
  "news": [
+  {
+   "cat": "International",
+   "titre": "De saint Nicolas à Santa Claus, le Père Noël sous tous ses avatars",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/de-saint-nicolas-a-santa-claus-le-pere-noel-sous-tous-ses-avatars_6155575_3211.html",
+   "temps": "2026-12-06T04:00:20+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "« Beaucoup pensent que c’est un complot » : à Taïwan, sur les pas de Jensen Huang, idole absolue au bord du précipice après le scandale Nvidia - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQeUgwbGRVbFp6QURBdEI4OUNJbzlMenIyU0hTVHhZMnZTTGp3dkx2X3JQeENCUE9ZNEhUZndkaEpHN01iVTcyWnlvQzdHUDVJbU5zVVVRTkxuQVhad1F1TF9GTU9ycWdpTDEzQkZheG5jempoUHlLdzFxVG51RmlUOFF0QTdiNlNaejAtbkMwNmxrZkdJT2k4Y2YtOHBVeVJnS0R3aV8weGNxTDYwYy1vN0tOSHAwWTZ1WFl4eVo0NjFmdXFDNzBHZTRMQUdmUnZMd2V6TERxZlN0aGVsYmcxTDctd05qc05qS2pyWFNRNzNKS0xRUjRlQzBlZ0Zld1NFUTlZT181M2FlSzNWMmk1Vks4S3UzUGR1LVJmaVhkbElIMGV4VmhhZWFBY0RISlFTbU5tVk1fWTdKbjdEclpJaw?oc=5",
+   "temps": "2026-12-06T04:00:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261206-burkina-faso-le-gouvernement-reprend-la-main-sur-la-fili%C3%A8re-coton",
+   "temps": "2026-12-06T03:49:10+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-le-chef-de-l-%C3%A9tat-proc%C3%A8de-%C3%A0-une-r%C3%A9organisation-du-haut-commandement-des-fardc",
+   "temps": "2026-12-06T03:48:50+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : douze morts dans des frappes russes, Moscou pose ses conditions pour négocier… Le point sur la nuit - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNLWtIamZGS1RGYkRrSmVxVnpySW9rQVNPc3I2RFZQODNfX1NDZEdkVFdGU1FMSUtUSzJtQUE4cmFSQkJzQXFkUjI2U25zYkdoenpoSFBRLUFwOEw0N2hRTmtFSDBpVVZ2RVJUak5KOG8tSlM2Z0ZzUENHTThNMzhNelAyem1oTFJ0RVdvOTZ4cDZoTzBaMXM5NjJiNnhNSHhDZ190c0hxLTlUR0hFUUNaRDR2ay10a2s0TWZhVjF3S1NXckp0cEs0MjRlSUozdE5uZUlkSlNHbmppOGpxWWdMOS1JNEEwektnaU9XV05RTjhYNzFVMWxUUmdMLWM2bllsc3J4UnFmZTY2SlhiYlVMYXphNHhMX25jUF93TjZfNnQ?oc=5",
+   "temps": "2026-12-06T03:30:04+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gideon Levy aux États-Unis: «libérez Gaza de l’emprise d’Israël.» - Le Club de Mediapart",
+   "source": "Le Club de Mediapart",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWlTbzhWRE1hWXJlSDJUcmpnUGFZdVY5RF9Ob2ktM3BnRTRpVjVqVkhvQUlNQ28tQ2NpemVnVWw4YVJqZmdUdW84TzFXWWhXNFZrWFBxazBtdlhWUllfMVpBNV80ZTNZalpqczVPSmtyLXB1NEJ4MER0SC1VMXVUUkRJal9qZTg1UEl3YlA2RWJzSURTeEVmdDRIcS05Nkc4UjBOeW9fV0xDUVZBUE1TZVNR?oc=5",
+   "temps": "2026-12-06T02:52:55+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
+   "temps": "2026-12-06T01:18:23+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L'extinction de masse en cours, causée par l'humain, est la deuxième plus rapide de l'histoire de la Terre",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/environnement/20261205-l-extinction-de-masse-en-cours-caus%C3%A9e-par-l-humain-est-la-deuxi%C3%A8me-plus-rapide-de-l-histoire-de-la-terre",
+   "temps": "2026-12-05T23:52:07+00:00"
+  },
   {
    "cat": "International",
    "titre": "Italie: les personnels de santé dans la rue pour dénoncer le sous-financement du secteur",
@@ -251,25 +379,25 @@
    "temps": "2026-12-05T23:14:18+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Lignes de défense - L'impossible défense sol-air de l'Ukraine - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampvTlY2RkNXaXRIWGJ2NTQxbDR1dlJKWmdPVG1zRzFCVlZWa05RUUZ4Y1lCMk02NDlRd1owSGx0TlNEc00wSGtnNC11Y1hMWUlnMnE1QzhiU2ZncGk4YWxuYmhQVnZ0TW1PRzRCdnhOSWh1Z3hSUHZ2eVd2MlItUGJyTmNjamJveExDa1VGSk53dy1FVXNLa0VuaEo0Tl9IWFNvdmliSzdMY1N4VEE?oc=5",
-   "temps": "2026-12-05T23:00:00+00:00"
+   "cat": "International",
+   "titre": "Sénégal : Diomaye Faye au chevet des familles après le drame de Bargny",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-s%C3%A9n%C3%A9gal-diomaye-faye-au-chevet-des-familles-apr%C3%A8s-le-drame-de-bargny",
+   "temps": "2026-12-05T22:48:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Afrique : du marché au supermarché, comment évoluent nos habitudes de consommation ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-afrique-du-march%C3%A9-au-supermarch%C3%A9-comment-%C3%A9voluent-nos-habitudes-de-consommation",
+   "temps": "2026-12-05T22:17:41+00:00"
   },
   {
    "cat": "International",
    "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
-   "temps": "2026-12-05T21:51:13+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSnlsVzVpY3lTWUJIZVE3amd1dkdrMm5WVlU3V093OE15cVlTWXdoZ0JsWmZQLXhacmtCVkFlMHM4clFCdkNZRGRNcmNua3NlRWN1VDJQeDlmY1VUbEtlSFV2dFVHYTMtQl9YVko1VWx5YlRiR0pOQjNjMmMzRmdldy1CVlZuTGFuQXRRUkVlNXJFUWpYZnJySDNHUXlzZGdLMHlzZnFCb2prdlBaaHRJdDBmQ0h3eG0xMVlWYmFMN0Z1dmdsQnVFd042MmozV3UtNS1nYzdybm1WTEpOZkhCVHlGMlp0dmMzZy1Qd1FNVm5yN1QteU1faFl3X3FaTXZUQ2V3LUpwRnZoMG9HdndUcjB5aUNtWjRPbTlna3JybVQ3UXRQYm1FN0JILUFsRkRQNmhJZVIzX2FCWVMyUFR0cjJkTFM5QQ?oc=5",
-   "temps": "2026-12-05T21:49:33+00:00"
+   "temps": "2026-12-05T21:51:08+00:00"
   },
   {
    "cat": "International",
@@ -297,7 +425,7 @@
    "titre": "Al-Hassan Miqdad Ali, du Nigeria, remporte la notre Concours international de mémorisation et de récitation du Noble Coran - Grande Mosquée de Paris",
    "source": "Grande Mosquée de Paris",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDFfUFZFSGNld3FaTUlIdEhkQzZnSW5IYjRFUlU3cjc5RDhlODczaEV0cHAtUm9hYzNENXpTYnN6cVBzWVgxNjB4UWdkTnpKcFpFbllSVWNtZ19EOEdDZW9rYlFKRW1FTG5sWmdkUVJST3N5NHNfSnlKSHMtZ1EtenpvQzFJTm85WC1BakI5UXprYTZEUWhPak9KZHJuMmR5Qk4wNk1YRmtCMXpzekdsbnhYRQ?oc=5",
-   "temps": "2026-12-05T20:58:23+00:00"
+   "temps": "2026-12-05T21:00:24+00:00"
   },
   {
    "cat": "International",
@@ -349,13 +477,6 @@
    "temps": "2026-12-05T19:21:11+00:00"
   },
   {
-   "cat": "Amériques",
-   "titre": "« Impressionnant ! » : des milliers de personnes devant la base sous-marine de Saint-Nazaire pour le feu d’artifice des festivités de Noël - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOaDZiVlJiY2V0LWRvMjJZVkVrN0x6VWVwd2VQODh0NE1fdUN5TnFJcWZqZjk5Uk9VUUlDUU9KZTVtWmViUkxkeHBuamhtekpMOVRMZTVPNEFaX2MwYnpib0h2c005bW5VUEpoUGRFY213SHlaelRMWmR5TXVMbmphdWR5MHcwUVR5ZUwzNlFWampndFVkUGxuekk3WjdvUW5aN3ZTb1ZjR3QxWTRORmc3dW53NXNhM3dzQkVBZVVLVFVtWVRFemZmZXF4VWduSUVJb0JvNDJlOW5TbVJ0dkQ1RlNoc2R6eWhra19aLXhvU1VDZUxBdEtoR1hFNzFlSnJRWFFxQW9CZWlJVnJWaWlCdVNQNE5yVXI2ZnRhSlE1aXBiSVZzb21qTzBhZS04RmN3M1llLW5xcVM?oc=5",
-   "temps": "2026-12-05T19:20:25+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
    "source": "France 24",
@@ -391,13 +512,6 @@
    "temps": "2026-12-05T18:22:37+00:00"
   },
   {
-   "cat": "Asie",
-   "titre": "Drame en Chine : un semi-remorque prend feu dans un tunnel autoroutier, au moins 26 morts sont à déplorer - Centre Presse Aveyron",
-   "source": "Centre Presse Aveyron",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb2N1RHFqRS01TVVoaHo1aUFQbVFrMFVTYjVTV1JfZnFEbG9nbEpIRWRZRmpGcVVuUzdLTE93X1F5dldXeXlYdlllRjZMTW5VU0lBTlRIdjdVQUgzTE52VnJkVEZ6NnpEcGJ5c2lCR0p4N3BlRUU1cFA1Ymg4aUl0SHU2UmRvU3BuNkdNaU9DMjY0VE5ySzl3WnFydWxUSkNHTGlfNUtIaElrVk1QbG9ZYmFpQ29pM1hTQmZjN2UwcHo4a29FY2dsbHBKVUNKRlpEWHlGbURpcDFLTzJuYzJGODE2blVQeFAxZUc3M3g3dUQyakk?oc=5",
-   "temps": "2026-12-05T17:56:00+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Liban: le chef du Hezbollah hausse le ton contre le gouvernement et appelle à «un combat pour l'existence»",
    "source": "RFI",
@@ -409,7 +523,7 @@
    "titre": "Des frappes russes font au moins douze morts en Ukraine - Libération",
    "source": "Libération",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUW5fUEJiTEh0clk0cEZ3VjF5WXhFRUt4cXNLU1pxa0RITkVaU2gxcEJtdFFPcWdNYmk5bzFSdDlQMDhpTWZOZXpmYXdfYnY4RGd3NjFDUWsxX2hzVW9OcjYyWVdXb1IxOUU2U040Zlo0dGRQQ0JHVGRqZlNQSlJNV0s1NHVsQjByTzRYeWU3RTJHaVctbHpGOXE1TWI0cDVYYnhzU3RJc29SNEExVFJHRC1vV2tyal9HZFZTNC1LR19wQk5GSU5uWGpqaVB3aUNsQklsdW5n?oc=5",
-   "temps": "2026-12-05T17:41:00+00:00"
+   "temps": "2026-12-05T17:42:41+00:00"
   },
   {
    "cat": "International",
@@ -424,13 +538,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
    "temps": "2026-12-05T17:10:42+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Des frappes russes font au moins huit morts en Ukraine - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZV9ESkwyU3B5d250TmliZWgxSWdBdU9NY0QyZi1vZnItMTkydzVzWURKekFybVM0SkdqT2t0M1dRZ21MOFd5bDhUa1ZTWlFlVHh4MFpocTVyZDBsU1J1ZEJLcFpPRV85dUJ3dXZkTVIyNnhkTTZpa21HU3JXbjJKZk1lYzRad293MkJsRVNpVlBuTlljNTcybXFnNzBjQTBJNzN5dTYxX1JIbkgwWkxRcnRWMHRMaGs3czFfZ1RXamZ5YURQVXRzMVhsUmE?oc=5",
-   "temps": "2026-12-05T17:05:06+00:00"
   },
   {
    "cat": "Afrique",
@@ -452,6 +559,13 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
    "temps": "2026-12-05T16:32:54+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "\"Tout a été détruit\" : la bande de Gaza inondée, l'ONU exige la levée des obstacles à l'aide humanitaire - TF1 Info",
+   "source": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSWxGRkJxX0hBOG9Za2xSQ1NKN1k3ZHF6Z1Z4ZVVXWi12b1hTQXZZTGVURWd2OGVtTWpVMlFja3pHVXB1b0plc3FqenZ4RVlMaGp3Y3VCRnZsdlRHUGlKb2ttRExXWXZYQ2hmZ3h0MkZwRFI4ZlVJeWQ2S1VKdjB6N3o5eWJROWxhd05ZZnhvdDU3d19LTUsyTnZoTy1mLXR0VnlxT01xamxVODJQSnJYelByWUpEVnZibk1mZGtoZ09HRkVjSURTMWdCVk5taWNGNG1HWHd6bTlxaGFSSFh3OUgzSnotdTdrMFNWemZuTHA?oc=5",
+   "temps": "2026-12-05T16:30:44+00:00"
   },
   {
    "cat": "International",
@@ -480,20 +594,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-indon%C3%A9sie-papouasie-le-bilan-des-violences-monte-%C3%A0-62-morts-police",
    "temps": "2026-12-05T16:14:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël va-t-il tourner la page Netanyahu ?",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-isra%C3%ABl-va-t-il-tourner-la-page-netanyahu",
-   "temps": "2026-12-05T16:14:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Guerre en Ukraine : Moscou accentue la déstabilisation",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-guerre-en-ukraine-moscou-accentue-la-d%C3%A9stabilisation",
-   "temps": "2026-12-05T16:14:06+00:00"
   },
   {
    "cat": "International",
@@ -531,6 +631,13 @@
    "temps": "2026-12-05T15:33:34+00:00"
   },
   {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : la France va \"diviser par deux\" les visas touristiques délivrés aux Russes - TF1 Info",
+   "source": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGJKU0Q0Wk9ELXdWTTFXb3I1OWdSNHFSUE5ibDB5RnFzTHFFVGlEV3BKQVhxemNlekJhWEZETzJfMy1CZTVyRzBlR0ZHUFdETnVnZHB1VFc3UmZJNVR4YU1WeV9zQU1hY201Z2xJVVdxby1wcXpLUzRRbGlQU0YyVnhURFFtZHVINDhKNlpBcWdSOVZFbjBRdUdDTnpRdVE4anRPaG45TFQyNl9KLTdrQ0R1ZzBGamRURW1Ub3pSRHNNSWl2Vzg3NTJrZV81Y2tnWE5nczUtRQ?oc=5",
+   "temps": "2026-12-05T15:31:54+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Au Liban, le Hezbollah mobilise ses partisans et durcit le ton contre les autorités",
    "source": "Le Monde",
@@ -543,42 +650,9 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/stories/video-c-est-quoi-le-brainstacking-cette-enieme-tentative-pour-sortir-des-ecrans_292631",
    "temps": "2026-12-05T15:30:12+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Mondiaux petit bassin: Léon Marchand rafle l’or sur le 400m quatre nages avec un nouveau record du monde",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/sports/20261205-mondiaux-petit-bassin-l%C3%A9on-marchand-rafle-l-or-sur-le-400m-4-nages-avec-un-nouveau-record-du-monde",
-   "temps": "2026-12-05T15:26:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Attaque d’un projet minier au Baloutchistan : au moins cinq morts et des dizaines d’otages",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/pakistan-attaque-d-un-projet-minier-au-baloutchistan-au-moins-cinq-morts-et-des-dizaines-d-otages_292977",
-   "temps": "2026-12-05T15:17:14+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine: le nombre de visas touristiques octroyés aux Russes va être divisé par deux en France - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc0dMWmVmcFBiMDh6QWNLek1mWF9CQnE4VEJEV1EwN3VISWpuRVNGblNTNVVHbkZBa1J5aVZJM2c1WXg1dmNLRHVVTy1xVW1nMVFiWTItcmRQaDExVUpQRElZXzFWbXNJMGsxbXYzMDVNc3VycjFIWUE0d2FQc3pjVlN0bU9uS2dqNkdfbEViM3Z5bV9aeFg2aDBDYTNheThuZFdhSGFXOVBqWG1aZlYzNlhUN3JVeW1WQm1ZX2lXaEFKTzNISFE1eWZGc1R3Wnk0ZC0xUUw0TmRsMnUwRkdHYjN4bXVCWVJleWlZR2N0RXhlX3UwajRuQzNPZFRRR1M2akE?oc=5",
-   "temps": "2026-12-05T15:10:49+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Espace : la Chine teste un tir d'interception d'un missile par un satellite expérimental, ce qui inquiète Washington - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaWt0cUxINGdaVTZSVmNna3paOElLaEtBRDNXWW1ZT0swQ19ody0xNTgzSGFRNTJqWG5WR2tuYTZaeC1GOENqYVVEdTJ1MXU1Q0NUQnE5WlFPY3dyR19JM25CQmI3MF9La1pjcFNhSGh4WmRJb25kWk55N0pCdnV5VWE4NHVnZXZpaVQyRGlRQlpQalVNa1c0eU9KdGlGZDNJUXdJSHZkeVZvWUN1RzVmeXZZMXdFU2t6VjI0T0FacFEzand0ZTJIeFRDbnZiNHlzbUFMNmRfWkpsREdxMWNfcDBBMUlnQVZwai16SUVzZHdOV2RCOU1KMnB3?oc=5",
-   "temps": "2026-12-05T15:09:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html",
-   "temps": "2026-12-05T15:00:14+00:00"
   }
  ],
- "avertissements": []
+ "avertissements": [
+  "GDACS"
+ ]
 }
