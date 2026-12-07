@@ -1,41 +1,89 @@
 {
- "updated_at": "2026-12-06T21:21:22+00:00",
+ "updated_at": "2026-12-07T02:43:00+00:00",
  "events": [
   {
    "id": "politique-0",
+   "cat": "politique",
+   "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 35.1,
+   "lon": 33.2,
+   "temps": "2026-12-07T02:43:00+00:00",
+   "gravite": 1,
+   "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives",
+   "source": "France 24"
+  },
+  {
+   "id": "politique-1",
+   "cat": "politique",
+   "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-07T02:43:00+00:00",
+   "gravite": 1,
+   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
+   "source": "RFI"
+  },
+  {
+   "id": "politique-2",
    "cat": "politique",
    "titre": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-06T21:21:22+00:00",
+   "temps": "2026-12-07T02:43:00+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
    "source": "Le Monde"
   },
   {
-   "id": "politique-1",
+   "id": "politique-3",
    "cat": "politique",
    "titre": "Présidentielle 2027 : Marine Le Pen prône une alliance avec l’Italie et l’Espagne pour « une grande réforme » de l’Union européenne - Sud Ouest",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 40.2,
    "lon": -3.7,
-   "temps": "2026-12-06T21:21:22+00:00",
+   "temps": "2026-12-07T02:43:00+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYmxoS0lvaDVmTjFMcTlkR1hKZEVzNTYybU5abnYyQ2h0akdkRG12cGFzOXY5RmRXTnkzUGtnLXBhM25uWXdfWFZPQlkxdnViNE1QOEVqekM0RzZPcU1NNGFCZW51bW8wX1VmWTRHY25zVDFYdFFiNTlDUzlvS0oydG93S0F3SVVNRlNFZ2pEVVVmRWtsSVpYSlhOMzJqWXlfVktwSU8wdm14WHZPSTFSTnNsZE1kcHRXeEJaWVFJelNRWmJIdmU5eC03eC1WUjQ5dC14Z0Nsa0lMc0N0X3NkVVhrOWdITndFdFZFMGxsYklNS2wtMHJvYW02YnRPdWNIX3c?oc=5",
    "source": "Sud Ouest"
   },
   {
-   "id": "meteo-beyrouth-orages",
-   "cat": "meteo",
-   "titre": "Orages à Beyrouth",
-   "resume": "Orages violents signalés.",
-   "lat": 33.89,
-   "lon": 35.5,
-   "temps": "2026-12-06T21:21:16.154249+00:00",
-   "gravite": 2,
-   "url": "https://open-meteo.com/",
-   "source": "Open-Meteo"
+   "id": "usgs-us6000ug75",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "6 km au ouest-nord-ouest de Santa Ana Huista, Guatemala",
+   "lat": 15.697,
+   "lon": -91.8821,
+   "temps": "2026-12-07T01:08:45.021000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
+   "source": "USGS"
+  },
+  {
+   "id": "gdacs-1104310",
+   "cat": "catastrophe",
+   "titre": "Inondation — Indonésie",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": -4.5702,
+   "lon": 103.925,
+   "temps": "2026-12-07T01:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104310&episodeid=1&eventtype=FL",
+   "source": "GDACS"
+  },
+  {
+   "id": "usgs-us6000ug6b",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "120 km au nord-nord-est de Cabodiongan, Philippines",
+   "lat": 13.6002,
+   "lon": 125.613,
+   "temps": "2026-12-06T22:22:30.645000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b",
+   "source": "USGS"
   },
   {
    "id": "usgs-us6000ug5g",
@@ -76,12 +124,12 @@
   {
    "id": "usgs-us6000ug4r",
    "cat": "seisme",
-   "titre": "Séisme de magnitude 5,3",
-   "resume": "71 km au nord-ouest de Baa, Indonesia",
-   "lat": -10.248,
-   "lon": 122.6067,
-   "temps": "2026-12-06T17:33:52.141000+00:00",
-   "gravite": 5.3,
+   "titre": "Séisme de magnitude 5,2",
+   "resume": "57 km au nord-ouest de Baa, Indonesia",
+   "lat": -10.3308,
+   "lon": 122.7149,
+   "temps": "2026-12-06T17:33:57.347000+00:00",
+   "gravite": 5.2,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
    "source": "USGS"
   },
@@ -218,43 +266,180 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us6000ug08",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "92 km au sud-ouest de Modisi, Indonesia",
-   "lat": -0.0184,
-   "lon": 123.7545,
-   "temps": "2026-12-05T22:23:46.613000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug04",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "88 km au nord-ouest de Campo Verde, Peru",
-   "lat": -8.0127,
-   "lon": -75.459,
-   "temps": "2026-12-05T21:55:39.475000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001353",
    "cat": "catastrophe",
    "titre": "Cyclone tropical",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.81,
-   "lon": 83.44,
+   "lat": -4.59,
+   "lon": 83.41,
    "temps": "2026-12-03T06:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=18&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=19&eventtype=TC",
    "source": "GDACS"
   }
  ],
  "news": [
+  {
+   "cat": "International",
+   "titre": "Caraïbes : une nouvelle frappe de l’armée américaine sur un bateau tue deux personnes, présentées comme des narcotrafiquants",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/07/caraibes-une-nouvelle-frappe-de-l-armee-americaine-sur-un-bateau-tue-deux-personnes-presentees-comme-des-narcotrafiquants_6818992_3210.html",
+   "temps": "2026-12-07T02:23:39+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Nigeria : la relance des raffineries publiques avance avec les partenaires chinois - AGENCE ECOFIN",
+   "source": "AGENCE ECOFIN",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2ktbUQxLWRDZ3REY0dJZUctdDVfalp2bUlGeXgyeFdqbldSV2ZqT0FjOWtMa1dLWVpJN21TbmlQa2hFWHg5aVNsU3pXVm9jMG5ZT1BBSGkzMTZiNTNzMi1NaEZOQ3MwWVR2MkV1U0FGbWJhN01wMVpBc0NqOVVDTkkyU1JCWlVKb1BQOUE2TFplM0x0eUV6d252S1I0bzhnRUZyOWFsSUcydk1lMGJ4ZnJyOWZHWlZPQXdTbFh5SVotQXpzanNWUE92NVpiVTVmS2haOU5wYU9ydm8?oc=5",
+   "temps": "2026-12-07T02:14:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Forum de Doha: fin d'un weekend de débats marqués par l'impossible médiation entre l'Iran et les États-Unis",
+   "source": "REUTERS - Mohammed Salem",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-fin-d-un-weekend-de-d%C3%A9bats-marqu%C3%A9s-par-l-impossible-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis",
+   "temps": "2026-12-07T00:33:53+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gaza : le documentaire israélien « NAZA », controversé en Israël, disponible gratuitement en ligne - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMjEwOVNVY1Y3Ym9tQ1dYMFFUZEV3MXAzaVo0VUQ4RkxuLTNMVWdPUjU5UTR4bWVrV3ItNDhvdVhJWmdWb0NzTkRLS1lPSlBMZkxJeFBKOXVXSGtVOXJETllmb045dXBWc3Y2QndSSEJ0d0J4QjRGSnBScUpmQWEwQktRY0FjSzlhekxsaXJNeWRmOHpmMmxzV3pRWm12bTBQTEpBYVdHQ1hpeERoMU8zMFVPRVJWTmtWczZWc1ZXRjY5LTFrY2lzamx5VFJBQUY0Z0EyWHl4YmJSY2NwU25yTURvQW5qSEtvVFNiOWkxTkVDbFN3M0E1SGw0eUE?oc=5",
+   "temps": "2026-12-07T00:28:29+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le chef des démocrates au Sénat, Chuck Schumer, annonce qu’il « passera le flambeau » en 2028",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/07/le-chef-des-democrates-au-senat-chuck-schumer-annonce-qu-il-passera-le-flambeau-en-2028_6818959_3210.html",
+   "temps": "2026-12-07T00:28:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives",
+   "temps": "2026-12-07T00:27:31+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Taïwan collabore avec les États-Unis pour enquêter sur le transbordement de serveurs d'IA vers la Chine - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mYUhseHh5YURqSTNKZGROTGkwOXZKbk1OY1N1VDc2QVc3LUVhRnJqQUM5Z1pPY2YwdVpnYjh1WUhIemJjN0luaTF1ZnhjUF9CSHFiZkFoTWp0alV2RkYxblFIdlIxWlgzWVp0NjFjbGJ0QlZ3MWg0?oc=5",
+   "temps": "2026-12-06T23:23:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
+   "temps": "2026-12-06T23:21:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
+   "temps": "2026-12-06T23:19:19+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "UE: vers un passeport européen de sécurité sociale?",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261206-ue-vers-un-passeport-europ%C3%A9en-de-s%C3%A9curit%C3%A9-sociale",
+   "temps": "2026-12-06T23:17:13+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
+   "temps": "2026-12-06T23:09:23+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Le Yunnan, cette Chine que l'on ne s'attend pas à découvrir - TourMaG.com",
+   "source": "TourMaG.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUNoOHBseUo4ZTlncDBNUUtnaHdwTUxRX1lQTmNFZC1nSjJZQTUzWTdxbG43ZFEtTlJXLWpNRTQ2dTJQX2htQ0cyUFFyYVptTXFQc0N0R2x4Q043YXdMQ3R4OHlLaVJsbzJBemtOTEFoSVdNd2xiV3IyLWcySUFlTDlOQWd1NlZhNGRLcTZuSWVaakN4QXREZXZzcw?oc=5",
+   "temps": "2026-12-06T23:05:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Syrie: les espoirs déçus des révolutionnaires de 2011",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261206-syrie-les-espoirs-d%C3%A9%C3%A7us-des-r%C3%A9volutionnaires-de-2011",
+   "temps": "2026-12-06T23:00:45+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+   "temps": "2026-12-06T23:00:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: le chef des démocrates au Sénat Chuck Schumer prendra sa retraite en 2028",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-le-chef-des-d%C3%A9mocrates-au-s%C3%A9nat-chuck-schumer-prendra-sa-retraite-en-2028",
+   "temps": "2026-12-06T22:55:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Des attaques dans le centre du Nigeria font au moins 80 morts",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts",
+   "temps": "2026-12-06T22:42:42+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Des attaques dans le centre du Nigeria font au moins 80 morts - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX1FETVp4ODdzc19YYklTWGFXRkN4amVaZWJXc3RZM0NzRGJOY1ZxdkNJc25ya0ZQdEx6Q1J3ZnR3TFl3dUZaVFlpcEFHT1ZhNTBXVktxYkVuSVlzel9KbE9STDIwdzV0UFVfbmsyaTNIU3B0SVk3bmI5UE1fRVBXUDlRMk02VFBFdVNWZUhTWGZfNzliSVE?oc=5",
+   "temps": "2026-12-06T22:42:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Crash d’un F-16 près de l’Iran : l’avion de chasse a été ciblé par erreur par un autre appareil américain, annoncent les Etats-Unis",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html",
+   "temps": "2026-12-06T22:33:20+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Afrique : comment réinventer l’enseignement de l’histoire africaine ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-afrique-comment-r%C3%A9inventer-l-enseignement-de-l-histoire-africaine",
+   "temps": "2026-12-06T22:14:13+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Les inondations liées à El Niño frappent l'Équateur et le Pérou alors que les risques de déplacement s'intensifient en Amérique latine - International Organization for Migration",
+   "source": "International Organization for Migration",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNUt1WFgzZi1uQ0tLR3VGenRmVmlINUpEak1ycVNRZnUydWtqelp2cld6VVh2ZTBRYm50eGZkbEhiMnY1OHlzRlBVTTlIaVdCc3BDbmdVaUJ0eXNyUXJlVXp2ZGVKUnRBZEtOaG9PR201b2ljTHdzeVJyVXBvMFl6OFpJdUxlc21UaXZNNE45UWNJc3hyNzRuWVhiQmgxYzJVT0RRMGJSdm9Gamt4ZmZvQmdGOUZpX05IMVd0R0FPVVk5Vi1EVXpkVEtUc2tlVGtXUTdMbEFKaXQ5VUxhc2pEaXdvcVoyWXpfcXNPbWN6Yw?oc=5",
+   "temps": "2026-12-06T22:11:20+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+   "temps": "2026-12-06T21:37:51+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Le Patriarcat de Jérusalem affirme auprès de l'Union européenne l'importance de protéger la présence chrétienne et de préserver la tutelle hachémite sur les lieux saints - Orthodoxie.com",
+   "source": "Orthodoxie.com",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWEd6ZlgwcmI4eTV6eFJUMGUxemttOTI1UDU5WjVwbGltc3lPUHk2RDlBX0pyaFVTQkRHSWg3QjJnSnZ4ZGdIZ2pMay1WYzFldWF6dHNzQUpyZW40b2ZHZE8tUVRzRGUxRWZFRWJDbHRIS19zSk1lLVRvNmVmeHBNdFJDSmxIam5nNUdkOEs3RURoZDhqZ05yTFZYNi1LM192Mm1kVFlFcUE1bUZqbXF6c0VqUmJNRmVsQ3hSU0lqWHZmOThrOG5LX2c0eWlxVzdodUVXUHBkMTZJcjlnVlN5YUJaUHhOdU1Ub2dtYU9pZEZELXllSF9mN2MtUENkamhjMmQ4WUpBaUQyWHFDNm9lOHpNblhfa1BlS3c?oc=5",
+   "temps": "2026-12-06T21:25:57+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Qui est Gadi Eisenkot, l’homme qui doit succéder à Benyamin Nétanyahou en Israël ?",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/06/qui-est-gadi-eisenkot-l-homme-qui-doit-succeder-a-benyamin-netanyahou-en-israel_6808690_1669089.html",
+   "temps": "2026-12-06T21:21:20+00:00"
+  },
   {
    "cat": "International",
    "titre": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
@@ -289,13 +474,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
    "temps": "2026-12-06T20:35:18+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Le Vietnam rêve de lignes à grande vitesse, la Chine et l’Europe veulent monter à bord - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNenltbkNWZUhVa29sWHNNdHpVaUVIR0c5VTBnZ2FSaUIxaTZDeDltcWEtZTJBZGJPcWJ1UVI5emJVVnN6ejZfMWkyVzNxLVlrb3d5cU9XZm5ER1BjQ1ZXQm5DTHVHZGpSTm9IMHpzRnRxY2cyb09zM2pYaE9ydURwcGtiNHNNeXRFVGVvVFFaN2JzMzNKR0owZWlPNlcwWDdPS3AwVXdsSWowMFk0eTc3TGstN1BuR0xCYXNwMnM1cDM4U0dfRWdNQ2FRakJwX0Y2YURPUVl2UUJHV2FOa3JFVFNNY2c0aGFqLWlQUGxvaENkWjhGMzFoa3dLZUtKQlZuZnJKOElQOA?oc=5",
-   "temps": "2026-12-06T20:24:06+00:00"
   },
   {
    "cat": "International",
@@ -362,24 +540,10 @@
   },
   {
    "cat": "International",
-   "titre": "Liban: nouveaux affrontements avec le Hezbollah, le président dénonce une atteinte «à la sécurité de l’État»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261206-liban-nouveaux-affrontements-avec-le-hezbollah-le-pr%C3%A9sident-d%C3%A9nonce-une-atteinte-%C3%A0-la-s%C3%A9curit%C3%A9-de-l-%C3%A9tat",
-   "temps": "2026-12-06T19:01:01+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
    "temps": "2026-12-06T19:00:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Football: Tottenham et Arsenal dos à dos dans le derby du nord de Londres",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/sports/20261206-football-tottenham-et-arsenal-dos-%C3%A0-dos-dans-le-derby-du-nord-de-londres",
-   "temps": "2026-12-06T18:55:30+00:00"
   },
   {
    "cat": "Ukraine",
@@ -390,7 +554,7 @@
   },
   {
    "cat": "International",
-   "titre": "\"On ira jusqu'au bout\" : au meeting de Roussel, les communistes font bloc derrière leur candidat",
+   "titre": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
    "source": "France 24",
    "url": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
    "temps": "2026-12-06T18:48:34+00:00"
@@ -433,7 +597,7 @@
   {
    "cat": "International",
    "titre": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
-   "source": "RFI",
+   "source": "REUTERS - Misper Apawu",
    "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
    "temps": "2026-12-06T18:08:38+00:00"
   },
@@ -445,151 +609,11 @@
    "temps": "2026-12-06T18:04:00+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
-   "temps": "2026-12-06T17:44:21+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Au moins 72 personnes sont tuées dans des attaques simultanées au Nigeria - Yahoo Actualités",
-   "source": "Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QMGZOOTZPVmlIdjRXeXczcjkwNElBSE5DcHlWZXMtMHVIaUN5cVJFM2JEUjRGRXRfRmppWEJ4YmpMUUZ6aGFpOHFvV1lXSVY0NTh0ekE5OTRwWGJrT3g2SjZTdk05allWWVlTdUpXTEo5emc2RTI2ZUJfOExydw?oc=5",
-   "temps": "2026-12-06T17:30:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sydney : un concert commémoratif un an après l'attentat antisémite de 2025",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-sydney-un-concert-comm%C3%A9moratif-un-an-apr%C3%A8s-l-attentat-antis%C3%A9mite-de-2025",
-   "temps": "2026-12-06T17:26:55+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Hongkong, le procès du meurtre de l’influenceuse Abby Choi Tin-fung fascine et horrifie la population",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/06/a-hongkong-le-proces-du-meurtre-de-l-influenceuse-abby-choi-tin-fung-fascine-et-horrifie-la-population_6818847_3210.html",
-   "temps": "2026-12-06T17:24:33+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Madagascar : un mandat d'arrêt international émis contre l'ancien président Andry Rajoelina",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-madagascar-un-mandat-d-arr%C3%AAt-international-%C3%A9mis-contre-l-ancien-pr%C3%A9sident-andry-rajoelina",
-   "temps": "2026-12-06T17:24:32+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Frania Eisenbach Haverland, l’une des dernières rescapées de la Shoah, est morte à l’âge de 100 ans",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/disparitions/article/2026/12/06/frania-eisenbach-haverland-l-une-des-dernieres-rescapees-de-la-shoah-est-morte-a-l-age-de-100-ans_6818846_3382.html",
-   "temps": "2026-12-06T17:19:51+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : Israël annonce avoir tué le chef de la branche armée du Hamas - L'Express",
-   "source": "L'Express",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnpsVXpDMTNZRWoxbkVWMThXTVVTMUk1RzRVamFLeXliTy1nS2N1NlBwWm16OWdtNFdlUTR4dU1BSkppZmgzMEFzbFRaazljQk9IT0RKYzl6SkhuNHI0TFBkZlBnRHhkRmZyOEcwdkFpZ0wtS25NY0luZDZPMllLQ2NacHRTcDZZX1o4ZW1TQ2RFZXJrdTRBUTR3U0xWYThxaThRVTBMSVJQay1WY3VtaWdkWTBPR0FTdkRqeWNvNE1qRHZYTnp2MUtoaHA2eVMtVVJRX0ZodFlJMk9i?oc=5",
-   "temps": "2026-12-06T17:18:25+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Maire dans l'Indre, elle se bat devant la justice pour que sa commune soit reconnue en \"état de catastrophe naturelle\" - Actu.fr",
-   "source": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOVNmdko3T0FEc3RtOGczemFSWk5aN1RTRWxpbnRsRmRaQTkydWJqN3g5eDVPR08yMUpuSkdMX1VtbjdDcDhaSXpKZXMxYTVkWTc0WXYtdUVZQ2o5QWlIUFFJcVRQQ1pIRjd0T3AzUUcyRXgyMllBZzdoSFFZSC1FdnpDTE1YN2dCdURzTWFIbHFHSGlBX3IyUkQ2dXBDT1NocU9ScXNKN3BYMlZhWkdtTGh3eTVQSnNUYk95Y1A2ZEVyWl9sSWJQS0JSM3ZFWGppNDgwSkhpUVdNc2dWU1IyU0NRdWkyeG1LeFF2Y2hPMENSSXJIRlprcGh1a3ZjM3ZpaGNNdXRqUVNSc256a1FHT004dw?oc=5",
-   "temps": "2026-12-06T17:10:02+00:00"
-  },
-  {
    "cat": "Asie",
-   "titre": "Jimei x Arles en Chine : chronique d’une douzième édition charnière - Blind Magazine",
-   "source": "Blind Magazine",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdPWEl5YmMtOGoybnV2c3BPMktaZGNZcXVLWUtkRXF1RlFqdXg5LVBJN3VGY1JjTjUzT1QzQjZteW1sRER2dnBYblhhQkhqeGQ1Q3JZMzRvQTYxc2R1WDBHTE1yV0EtSUhlSlJzZllnbi1pa3dUZlQ3NDZXVW9VTGRJTEhqRlJZVkRQVGRfUVJSQXZWN3ZMcUFhTVJDNFVOSTl3aU40UQ?oc=5",
-   "temps": "2026-12-06T16:57:49+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Des chercheurs belges trouvent la formule pour des boissons sans alcool au parfait goût… d’alcool",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/sciences-des-chercheurs-belges-trouvent-la-formule-pour-des-boissons-sans-alcool-au-parfait-gout-d-alcool_293142",
-   "temps": "2026-12-06T16:54:59+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Tennis de table. Coupe du monde par équipes mixte : quatrième titre de suite pour la Chine, qui surclasse le Japon en finale, la France 6e - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbzhyYkFiYVJEUTdZckhUcHBIdW8tOVo0SnZFYnFSVk94aFEzMlJua1JnQzd1cjVHd3RNQVVhTklFYm1VYk5oemVTZUh4eFUyekpYdW80NldHRFZtVmdsdU9qWVRicFZjZG44d2JpQ05LY0pFel92anRmMVkxVXZWQlhUY2tmQ01KckhxOTRqS2ItWm9aZTFqLTU5ZXhaMEVzbFBiQ0dTVS13ZzBhWXVsSU9NalgxbXpNOHRPaVJhWkpyMjMyUHlhY1JZN3A2ZGZBN2U5VkR4dng4dEg1VmlvTFdiRTVGMV9DTlVPTkN4eTJ6eFcwc2FBSENxaUlmRmRiYkVGZXlnR2lLZFctdW5sWVlKcFZVSzg1ak5uNFRWdUZjOVpJZy1HUVNDdm5WbHVvNnVRbTVtVzNqV2FIazZjZ2FB?oc=5",
-   "temps": "2026-12-06T16:54:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Riyad, l’emblématique tour Al-Faisaliah touchée par un projectile après avoir été visée par les houthistes",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/06/a-riyad-l-emblematique-tour-al-faisaliah-visee-par-les-houthistes-et-touchee-par-un-missile_6818840_6325529.html",
-   "temps": "2026-12-06T16:49:39+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Les inondations liées à El Niño frappent l'Équateur et le Pérou alors que les risques de déplacement s'intensifient en Amérique latine - International Organization for Migration",
-   "source": "International Organization for Migration",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNUt1WFgzZi1uQ0tLR3VGenRmVmlINUpEak1ycVNRZnUydWtqelp2cld6VVh2ZTBRYm50eGZkbEhiMnY1OHlzRlBVTTlIaVdCc3BDbmdVaUJ0eXNyUXJlVXp2ZGVKUnRBZEtOaG9PR201b2ljTHdzeVJyVXBvMFl6OFpJdUxlc21UaXZNNE45UWNJc3hyNzRuWVhiQmgxYzJVT0RRMGJSdm9Gamt4ZmZvQmdGOUZpX05IMVd0R0FPVVk5Vi1EVXpkVEtUc2tlVGtXUTdMbEFKaXQ5VUxhc2pEaXdvcVoyWXpfcXNPbWN6Yw?oc=5",
-   "temps": "2026-12-06T16:42:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Protection des données: faut-il vraiment craindre les avancées de l'IA dans le domaine de la cryptographie?",
-   "source": "REUTERS - Shannon Stapleton",
-   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261206-protection-des-donn%C3%A9es-faut-il-vraiment-craindre-les-avanc%C3%A9es-de-l-ia-dans-le-domaine-de-la-cryptographie",
-   "temps": "2026-12-06T16:38:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Raphaël Glucksmann : premier meeting à Paris, près de 10 000 personnes attendues",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-rapha%C3%ABl-glucksmann-premier-meeting-%C3%A0-paris-pr%C3%A8s-de-10-000-personnes-attendues",
-   "temps": "2026-12-06T16:35:50+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n'est pas près de mettre fin à la guerre en Ukraine",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine",
-   "temps": "2026-12-06T16:35:13+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "J’ai osé emmener ma fille à mon cours de sport, et maintenant elle m’accompagnera partout",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/le-courrier-des-parents-j-ai-ose-emmener-ma-fille-a-mon-cours-de-sport-et-maintenant-elle-m-accompagnera-partout_280076",
-   "temps": "2026-12-06T16:29:58+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOVExvVm9jNWlhZkRkNWVhQjBmVEFnZWhXNXlwcmZtWEp5cExpSWR3Ym0zczVXak9rd3VpOXF5bHp5Nm5DMlZvdVg0QmQtNFJHSTBFNzNiUUtreTVVZlNnMnZvSkhMb2dxTWpvYU1BWGJnVk16YXNxNG9EOE9wZWc4UlNwT2VwV0lGU0FVcXlsazVFQndqbURtQU9lZ0E2Y3Z5T3ZsSGhsNklqTWEtQ0pxdHBhbXVRUHJGTDg0dWhydm9Fb1JKTDczYXhLdG93YWNEVzRDWFktVmxNcW45TXAxRXBRcUw2UWUzUFN3Qm1hZ3VRb2lLWC1JWlhoWTVsWGxKZVBFcnVCZzJrR3VIUW9zN2diVGpaMnVWVnlIQWNwMFl4VE82SFN1NjJqakg2dkwtaHZlVmZVcWZVZEE?oc=5",
-   "temps": "2026-12-06T16:27:27+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Nigeria : au moins 80 morts dans des attaques dans le centre du pays - Sud Ouest",
-   "source": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS19Cek02Z3kzY1drWnlJT25tUDVEOEFzSDZUeGozbmxzZXdPN2RTVERSVXNySTIxNURNM3BmZ2t2dU1ndERfZjNrTlJfNDcxSnBJZ0prZ3ZtZHRYMTU3SE5tUUxFcFFJSHBKZ1h5U1RRSEJSc3dkbGZwNzdUOFV2b1BOdUI5bTFIdmVTY1ZDczVKeEtkUWdhRHZFb0FDSlNEMTBJOUs3YUF4Y3ZyeFFsLWJ3ZENfSUNTd2tSODRaV3RjTnM?oc=5",
-   "temps": "2026-12-06T16:20:58+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "La Chine écrase le Japon et remporte la Coupe du monde par équipes mixtes, la France 6e - L'Équipe",
-   "source": "L'Équipe",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZFpMVXVIb0ViYUp5NUdTT3FwakY2SXB2NzdERU5vRm5aTTdacEdOY2VHaURIcFBsemFuVTltY05jT2lxWXRyU1ZaNnltTjFpaV94aDBKR1hQUU5iRXY1NFZhTkFsZDJWTTBsUWh1QXVuNWx5MjUzbU43SU1aUjk3bXlERklLdEgzVkxqOS1OWW9RWXhPODlPUlBFcy1LMXVjX2dsVWtiMFF1RGNWWUgwbGFDQmllR1piOUwyUGY2VWpfTjU3X2hWOHZqelVwSExQS0ZwMm1CRVRuRFhJ?oc=5",
-   "temps": "2026-12-06T16:00:38+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
-   "temps": "2026-12-06T16:00:23+00:00"
+   "titre": "Salon de Zuhai, la Chine en puissance ! - Avia news",
+   "source": "Avia news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51ZmNzY2tYbDJ2ZUM2Um5UeU5NYjByb2JyY0haOUtlajBNNHRUZUhwSVo3VjhOU04wejJPcWJ4aDllNk1xX3RUcUdtNUZvU09CSXlDQ0ozTVNPWVNmYUZrdTQ4dktkY2NvOTFyeVMwT0hqMXc?oc=5",
+   "temps": "2026-12-06T18:01:13+00:00"
   }
  ],
  "avertissements": []
