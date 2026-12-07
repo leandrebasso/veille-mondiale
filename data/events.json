@@ -1,53 +1,137 @@
 {
- "updated_at": "2026-12-07T02:43:00+00:00",
+ "updated_at": "2026-12-07T12:09:44+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
+   "titre": "EN DIRECT, guerre en Ukraine : à Londres, Volodymyr Zelensky appelle la communauté internationale à accentuer la pression sur Moscou",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 35.1,
-   "lon": 33.2,
-   "temps": "2026-12-07T02:43:00+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-07T12:09:44+00:00",
    "gravite": 1,
-   "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives",
-   "source": "France 24"
+   "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+   "titre": "Guerre en Ukraine : la France s’attend à une « escalade » de la part de la Russie, met en garde la ministre Alice Rufo - Ouest-France",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 46.6,
    "lon": 2.4,
-   "temps": "2026-12-07T02:43:00+00:00",
+   "temps": "2026-12-07T12:09:44+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
-   "source": "RFI"
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVDBVX01tU2Rrek1USElYdVh0QWptbFUycGN6TF9fOFlIXzBZejBBcnJHTFZHanhZeGVKNjBhVXNWQ0tmMjZXMTJVMGRyMkstemZ3NTRITmpZYnpqR1JPWTNUV3FPLWlDbUxjT3ZEdi03ck8zYU1fS1Q0dHJoamFOcXhZVTNEQzhaQk5MdGMyQmZ2RTVidFFOSmM0d1J4S0pUUlQwRVQ5RV85aGlfUkdybnlFUHJyaTlsYkVYMUVmak9HUENnMWhFbi1RNEw2cVY1WVhtYWJhV3h1TXVuNUd4RVNNUXRVSW9OcS1lQWZUYTh1bkpIQkc4dFBta0lDSE9kX3NmeDVHR1kybUpfMW11TG1ib21IY0w1TUE?oc=5",
+   "source": "Ouest-France"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+   "titre": "Plaidoyer accablant contre la guerre à Gaza, le documentaire israélien \"Naza\" enfin disponible",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-07T02:43:00+00:00",
+   "lat": 31.4,
+   "lon": 34.4,
+   "temps": "2026-12-07T12:09:44+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
-   "source": "Le Monde"
+   "url": "https://www.france24.com/fr/moyen-orient/20261207-plaidoyer-accablant-contre-guerre-gaza-documentaire-israel-naza-enfin-disponible",
+   "source": "France 24"
   },
   {
    "id": "politique-3",
    "cat": "politique",
-   "titre": "Présidentielle 2027 : Marine Le Pen prône une alliance avec l’Italie et l’Espagne pour « une grande réforme » de l’Union européenne - Sud Ouest",
+   "titre": "Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 40.2,
-   "lon": -3.7,
-   "temps": "2026-12-07T02:43:00+00:00",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-07T12:09:44+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYmxoS0lvaDVmTjFMcTlkR1hKZEVzNTYybU5abnYyQ2h0akdkRG12cGFzOXY5RmRXTnkzUGtnLXBhM25uWXdfWFZPQlkxdnViNE1QOEVqekM0RzZPcU1NNGFCZW51bW8wX1VmWTRHY25zVDFYdFFiNTlDUzlvS0oydG93S0F3SVVNRlNFZ2pEVVVmRWtsSVpYSlhOMzJqWXlfVktwSU8wdm14WHZPSTFSTnNsZE1kcHRXeEJaWVFJelNRWmJIdmU5eC03eC1WUjQ5dC14Z0Nsa0lMc0N0X3NkVVhrOWdITndFdFZFMGxsYklNS2wtMHJvYW02YnRPdWNIX3c?oc=5",
-   "source": "Sud Ouest"
+   "url": "https://www.lemonde.fr/international/article/2026/12/07/israel-gadi-eisenkot-soutiendrait-des-frappes-israelo-americaines-contre-l-iran-assure-son-parti_6819101_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-4",
+   "cat": "politique",
+   "titre": "Appels sur l'actualité - Guerre au Soudan: pourquoi les Émirats arabes unis quittent le «Quad»? - RFI",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2026-12-07T12:09:44+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2ZXZy1lUUxXU2xnVWI4SHFDVDdTQ1VDUUxzdmRVc3BWRU8yd2lKR0NJSm1TXzhwNWlhVjF2bWFnS2JhMjRLTU15czBWS1Z2MnpwV2JYTEt4VEYwTkF4NWctcGUzUGxxN0p3VEVhd05Hcm8teDJ1Z3VGNUFhRTcxeXpiM1hyaEYwQ0x0NG9UTXI1TVJLdnZIUGZSYmlmRHRYNFA1RGRrZ0s1Qkt2bTJpRUNwVGVucGoxenJfbUhHaGhEaDJJbmxDTmNvQV9RazN6M1pTRlZB?oc=5",
+   "source": "RFI"
+  },
+  {
+   "id": "usgs-us6000ug9d",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "180 km au nord-ouest de Port-Olry, Vanuatu",
+   "lat": -13.9821,
+   "lon": 165.8025,
+   "temps": "2026-12-07T11:08:53.405000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ug99",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "52 km au nord-est de Calama, Chile",
+   "lat": -22.1442,
+   "lon": -68.5418,
+   "temps": "2026-12-07T11:01:04.675000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ug8f",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "71 km au sud de Gorontalo, Indonesia",
+   "lat": -0.1038,
+   "lon": 123.1042,
+   "temps": "2026-12-07T07:10:25.624000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ug86",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "15 km au sud-sud-est de Nakashibetsu, Japan",
+   "lat": 43.4193,
+   "lon": 145.057,
+   "temps": "2026-12-07T05:57:10.027000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ug7p",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "108 km au sud-sud-est de Lata, Solomon Islands",
+   "lat": -11.6247,
+   "lon": 166.1964,
+   "temps": "2026-12-07T04:09:34.363000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ug7h",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "249 km au est de Levuka, Fiji",
+   "lat": -18.0182,
+   "lon": -178.3234,
+   "temps": "2026-12-07T03:00:27.556000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
+   "source": "USGS"
   },
   {
    "id": "usgs-us6000ug75",
@@ -60,18 +144,6 @@
    "gravite": 5.0,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
    "source": "USGS"
-  },
-  {
-   "id": "gdacs-1104310",
-   "cat": "catastrophe",
-   "titre": "Inondation — Indonésie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.5702,
-   "lon": 103.925,
-   "temps": "2026-12-07T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104310&episodeid=1&eventtype=FL",
-   "source": "GDACS"
   },
   {
    "id": "usgs-us6000ug6b",
@@ -120,6 +192,18 @@
    "gravite": 5.0,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
    "source": "USGS"
+  },
+  {
+   "id": "eonet-EONET_26869",
+   "cat": "catastrophe",
+   "titre": "Tempête : Tropical Cyclone Bertrand",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": -4.8,
+   "lon": 83.3,
+   "temps": "2026-12-06T18:00:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+   "source": "NASA EONET"
   },
   {
    "id": "usgs-us6000ug4r",
@@ -206,415 +290,453 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us6000ug3f",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "D'Entrecasteaux Islands region",
-   "lat": -9.7111,
-   "lon": 154.4747,
-   "temps": "2026-12-06T11:40:27.895000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug3a",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "Fiji region",
-   "lat": -21.7993,
-   "lon": -179.8082,
-   "temps": "2026-12-06T10:00:06.288000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug36",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "293 km au sud-ouest de Gizo, Solomon Islands",
-   "lat": -9.8613,
-   "lon": 154.8414,
-   "temps": "2026-12-06T09:12:24.603000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug2p",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "101 km au nord de Baukau, Timor Leste",
-   "lat": -7.5563,
-   "lon": 126.4171,
-   "temps": "2026-12-06T07:15:49.423000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug1q",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,6",
-   "resume": "108 km au nord-nord-est de Bangkalan, Indonesia",
-   "lat": -6.1264,
-   "lon": 113.084,
-   "temps": "2026-12-06T06:03:19.431000+00:00",
-   "gravite": 5.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
-   "source": "USGS"
-  },
-  {
-   "id": "gdacs-1001353",
+   "id": "eonet-EONET_26868",
    "cat": "catastrophe",
-   "titre": "Cyclone tropical",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.59,
-   "lon": 83.41,
-   "temps": "2026-12-03T06:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=19&eventtype=TC",
-   "source": "GDACS"
+   "titre": "Tempête : Tropical Cyclone Xavier",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": -11.0,
+   "lon": 169.0,
+   "temps": "2026-12-05T00:00:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26791",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Dugger, Cleburne, Alabama",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 33.877067,
+   "lon": -85.567703,
+   "temps": "2026-11-25T10:43:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26792",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Bagley, Lafayette, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 34.478889,
+   "lon": -89.405333,
+   "temps": "2026-11-24T10:44:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26661",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Little Ridge, Highland, Virginia",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 38.313617,
+   "lon": -79.791367,
+   "temps": "2026-11-21T23:15:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26662",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire White Oak Flat, Alleghany, Virginia",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 37.8422,
+   "lon": -79.862117,
+   "temps": "2026-11-20T13:16:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26568",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 36.36301667,
+   "lon": -82.7985,
+   "temps": "2026-11-18T14:11:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26465",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Range 47, Forrest, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.099822,
+   "lon": -89.159329,
+   "temps": "2026-11-13T15:18:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26465",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26464",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire 201W, Perry, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.119783,
+   "lon": -89.079783,
+   "temps": "2026-11-13T13:31:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26464",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26331",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Red Hill, Perry, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.130069,
+   "lon": -89.063853,
+   "temps": "2026-11-12T00:22:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26331",
+   "source": "NASA EONET"
   }
  ],
  "news": [
   {
    "cat": "International",
-   "titre": "Caraïbes : une nouvelle frappe de l’armée américaine sur un bateau tue deux personnes, présentées comme des narcotrafiquants",
+   "titre": "Nigeria : le gouvernement déclare le pays exempt d’Ebola, après quarante-deux jours sans nouveau cas",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/07/caraibes-une-nouvelle-frappe-de-l-armee-americaine-sur-un-bateau-tue-deux-personnes-presentees-comme-des-narcotrafiquants_6818992_3210.html",
-   "temps": "2026-12-07T02:23:39+00:00"
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html",
+   "temps": "2026-12-07T11:59:12+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Nigeria : la relance des raffineries publiques avance avec les partenaires chinois - AGENCE ECOFIN",
-   "source": "AGENCE ECOFIN",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2ktbUQxLWRDZ3REY0dJZUctdDVfalp2bUlGeXgyeFdqbldSV2ZqT0FjOWtMa1dLWVpJN21TbmlQa2hFWHg5aVNsU3pXVm9jMG5ZT1BBSGkzMTZiNTNzMi1NaEZOQ3MwWVR2MkV1U0FGbWJhN01wMVpBc0NqOVVDTkkyU1JCWlVKb1BQOUE2TFplM0x0eUV6d252S1I0bzhnRUZyOWFsSUcydk1lMGJ4ZnJyOWZHWlZPQXdTbFh5SVotQXpzanNWUE92NVpiVTVmS2haOU5wYU9ydm8?oc=5",
-   "temps": "2026-12-07T02:14:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Forum de Doha: fin d'un weekend de débats marqués par l'impossible médiation entre l'Iran et les États-Unis",
-   "source": "REUTERS - Mohammed Salem",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-fin-d-un-weekend-de-d%C3%A9bats-marqu%C3%A9s-par-l-impossible-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis",
-   "temps": "2026-12-07T00:33:53+00:00"
+   "titre": "Nigeria : le gouvernement déclare le pays exempt d’Ebola, après quarante-deux jours sans nouveau cas - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeEdpSlFScG5sLXBNcHd0N2NzOTJndGc4Qk1pcWF0bTRHYmRLZEJqdV9xV2Fuc0tjekNfOTRaV21YNF9HV2Jqb2dSaG5KbldMWmF2VkFwTXE0Q0JLYzJBSmsweEtVYUMtRXhBdG5iTW5DeTZaV1FyLWUwZ2ZMdjdfVldSUFlCM0M3cTZfRUJkcnRkX2VyOHdqcVdRRmtjdDFCZUtHM2g0NGhNdHFiQVYxNUNGYWhlOXVwYWtrb1kzM1RaWVUzX1pJSElfX0hDWnF4c1RzMkl0ZFl4TXFNcTdBZjFldi1KbW5USjVheVpGV0hPTVU2WFI1SA?oc=5",
+   "temps": "2026-12-07T11:59:12+00:00"
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "Gaza : le documentaire israélien « NAZA », controversé en Israël, disponible gratuitement en ligne - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMjEwOVNVY1Y3Ym9tQ1dYMFFUZEV3MXAzaVo0VUQ4RkxuLTNMVWdPUjU5UTR4bWVrV3ItNDhvdVhJWmdWb0NzTkRLS1lPSlBMZkxJeFBKOXVXSGtVOXJETllmb045dXBWc3Y2QndSSEJ0d0J4QjRGSnBScUpmQWEwQktRY0FjSzlhekxsaXJNeWRmOHpmMmxzV3pRWm12bTBQTEpBYVdHQ1hpeERoMU8zMFVPRVJWTmtWczZWc1ZXRjY5LTFrY2lzamx5VFJBQUY0Z0EyWHl4YmJSY2NwU25yTURvQW5qSEtvVFNiOWkxTkVDbFN3M0E1SGw0eUE?oc=5",
-   "temps": "2026-12-07T00:28:29+00:00"
+   "titre": "Gaza : le documentaire NAZA sur les civils tués par Israël accessible gratuitement dès le 7 décembre - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY3NsVWsyMkNuN2ZpcEZDbTh1dDhqOE5KcWpNdGp1ZExFQ21vZks5UmdsTFFubWVyY19BRjVnbWdKMFJpNkFTdjFxdVFvRHBiRXE1OFlZeGV3LTB1cjhfdGNGX1llVzVhbFNSRkxibWNNS2lLOHMwd1FaNjhtOWo1aWFSMjFyRFgwQW5HeXlJRU5WUml0aFdnMW1fUDZlZnBEbk5zeXpwN2NUbDhzaEVCcDl3c1lidkYyTDhqTXhSOElVLWF1LTRyN0xTNnBRRFJLVl9PSlFsOUUycGlnS05DOUd1RTBPbEVZbndENUVLc1BNaVJJUTNV?oc=5",
+   "temps": "2026-12-07T11:58:45+00:00"
   },
   {
    "cat": "International",
-   "titre": "Le chef des démocrates au Sénat, Chuck Schumer, annonce qu’il « passera le flambeau » en 2028",
+   "titre": "EN DIRECT, guerre en Ukraine : à Londres, Volodymyr Zelensky appelle la communauté internationale à accentuer la pression sur Moscou",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/07/le-chef-des-democrates-au-senat-chuck-schumer-annonce-qu-il-passera-le-flambeau-en-2028_6818959_3210.html",
-   "temps": "2026-12-07T00:28:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives",
-   "temps": "2026-12-07T00:27:31+00:00"
+   "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html",
+   "temps": "2026-12-07T11:58:06+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "Taïwan collabore avec les États-Unis pour enquêter sur le transbordement de serveurs d'IA vers la Chine - TradingView",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mYUhseHh5YURqSTNKZGROTGkwOXZKbk1OY1N1VDc2QVc3LUVhRnJqQUM5Z1pPY2YwdVpnYjh1WUhIemJjN0luaTF1ZnhjUF9CSHFiZkFoTWp0alV2RkYxblFIdlIxWlgzWVp0NjFjbGJ0QlZ3MWg0?oc=5",
-   "temps": "2026-12-06T23:23:42+00:00"
+   "titre": "La Chine crée un nouveau géant de la chimie de spécialité - Les Echos",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9jcGRwQXd1aXJESThwZzIwQzdCNDdDLXRGMndiblNVWTlyQTFOclQweGdoLUpjMkdxWTZ6NVZiaVZCUkJCVkJTTXFaaVplOW0yOVd1eFcxTFloQzY0OHIzRUZRLXlMcWNvU25iamMtbENXNHdzbmFSZlVLVVlTOE90alRUa3hzcElMTnl6bV93aGUzeGNwclQxV2liT09nNlpTazhwS21KR2VSR1d1ZHZOR1JGVUFyT0hKdFh0akxhTUk?oc=5",
+   "temps": "2026-12-07T11:52:19+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
-   "temps": "2026-12-06T23:21:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
-   "temps": "2026-12-06T23:19:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "UE: vers un passeport européen de sécurité sociale?",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261206-ue-vers-un-passeport-europ%C3%A9en-de-s%C3%A9curit%C3%A9-sociale",
-   "temps": "2026-12-06T23:17:13+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
-   "temps": "2026-12-06T23:09:23+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Le Yunnan, cette Chine que l'on ne s'attend pas à découvrir - TourMaG.com",
-   "source": "TourMaG.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUNoOHBseUo4ZTlncDBNUUtnaHdwTUxRX1lQTmNFZC1nSjJZQTUzWTdxbG43ZFEtTlJXLWpNRTQ2dTJQX2htQ0cyUFFyYVptTXFQc0N0R2x4Q043YXdMQ3R4OHlLaVJsbzJBemtOTEFoSVdNd2xiV3IyLWcySUFlTDlOQWd1NlZhNGRLcTZuSWVaakN4QXREZXZzcw?oc=5",
-   "temps": "2026-12-06T23:05:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Syrie: les espoirs déçus des révolutionnaires de 2011",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261206-syrie-les-espoirs-d%C3%A9%C3%A7us-des-r%C3%A9volutionnaires-de-2011",
-   "temps": "2026-12-06T23:00:45+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
-   "temps": "2026-12-06T23:00:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "États-Unis: le chef des démocrates au Sénat Chuck Schumer prendra sa retraite en 2028",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-le-chef-des-d%C3%A9mocrates-au-s%C3%A9nat-chuck-schumer-prendra-sa-retraite-en-2028",
-   "temps": "2026-12-06T22:55:01+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Des attaques dans le centre du Nigeria font au moins 80 morts",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts",
-   "temps": "2026-12-06T22:42:42+00:00"
+   "cat": "Ukraine",
+   "titre": "\"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme le président ukrainien Volodymyr Zelensky - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQMUZKaXFjZGtOLWNPTXJTYW9CbGdtOVlFd2c1MGhLRlpXbVo1X1lXODRNcFNVdVpjZEFWNEZLd1o5anV1V2FBMHF5ZENHVEJvZEs2UXNIcmF3Q3Vzak40d0Z4UlN1cm93WWhjZEp1THZPa1BEMzJubVJQT0hwQ29CbjdjcGZyNzhMeWJZUWxmMk5nYXRQWHZfZXJReVN4ZnRpNm0yRnlhYUxBTG1sd0FGNjE0VC0wYzBzRll5OEVyQ1hDc0FWRnJjbXgzTG1EYlRMUzdiV01Ra0JuME1kMm1uZkVCY1hsODV3TmhaWkUtd3V0RW1Eck1LVFFyS25XWjI4SEVkcEtnX0F5VnhMZWVYWl9DbHpjLWtFeTBUZVBJY1A2emxn?oc=5",
+   "temps": "2026-12-07T11:47:19+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Des attaques dans le centre du Nigeria font au moins 80 morts - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX1FETVp4ODdzc19YYklTWGFXRkN4amVaZWJXc3RZM0NzRGJOY1ZxdkNJc25ya0ZQdEx6Q1J3ZnR3TFl3dUZaVFlpcEFHT1ZhNTBXVktxYkVuSVlzel9KbE9STDIwdzV0UFVfbmsyaTNIU3B0SVk3bmI5UE1fRVBXUDlRMk02VFBFdVNWZUhTWGZfNzliSVE?oc=5",
-   "temps": "2026-12-06T22:42:42+00:00"
+   "titre": "Épidémie d’Ebola : le Nigeria officiellement déclaré exempt après 42 jours sans nouveau cas - Sud Ouest",
+   "source": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUllnbHhROWxlNkxaWTUtUXNkWXctWmZGRW5idlZZUkM1cTNHUjR6eGs2UmI2Y1EyWWgxNzU4Y2EtMGZsVjlDdlFkOURNYWFDZUx3azVySUtPZzNSVjl1dDlkSnBxU1hrSUhueGVLUmZwRkhjUFgta0M1azVsNFpxRzIyT3JJbmxRSTE0MG9lS1ZLZlg4RzFjQzh2dFpxRmJCbXBIdFc0clo1RURWTmRCSjhZR3Rwb0ZCOU5vXzQ5SWk1VldsSE5iQ2NjMHdFeTlIWEQzRg?oc=5",
+   "temps": "2026-12-07T11:45:11+00:00"
   },
   {
    "cat": "International",
-   "titre": "Crash d’un F-16 près de l’Iran : l’avion de chasse a été ciblé par erreur par un autre appareil américain, annoncent les Etats-Unis",
+   "titre": "Israël : Gadi Eisenkot annonce un \"gouvernement minoritaire\", la fin de l'ère Netanyahu ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-isra%C3%ABl-gadi-eisenkot-annonce-un-gouvernement-minoritaire-la-fin-de-l-%C3%A8re-netanyahu",
+   "temps": "2026-12-07T11:45:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle 2027 : premier meeting pour Raphaël Glucksmann",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-pr%C3%A9sidentielle-2027-premier-meeting-pour-rapha%C3%ABl-glucksmann",
+   "temps": "2026-12-07T11:36:20+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Les pluies torentielles transforment un millier de camps de déplacés à Gaza en zones sinistrées - L'Orient-Le Jour",
+   "source": "L'Orient-Le Jour",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUUt6WjhQaU1WVThZYXFBSFpoY0s0T3ptMEdlMUZUZVcwRUtQWWZqX2paSDQyRHhoWnZ2VEpURkQ3Q09GczNZM1pYc25UbnNqTGdHa1dfOUZ2WjhSTXdmbDB0MEx0U2tMNy0zSnJRSmwzYU1fUHA1eDI4Y2xXbVVLWFlldEt5dy1zdTQweFY1V0RXelNPZFZvcV9vX1pZYXlELTNYVGl0eGZoYzdKclFaYVJGeHdqeEdmX0czTmxfOE11YXdZMXYtZFJlTzFhbi0xVGJaV3JxVUFpQXJJQnU0?oc=5",
+   "temps": "2026-12-07T11:31:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Logements en France: plus des deux tiers des communes en deçà des objectifs de construction de HLM",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261207-logements-en-france-plus-des-deux-tiers-des-communes-en-de%C3%A7%C3%A0-des-objectifs-de-construction-de-hlm",
+   "temps": "2026-12-07T11:31:24+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Raphaël Glucksmann lance sa campagne avec un premier grand meeting",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-rapha%C3%ABl-glucksmann-lance-sa-campagne-avec-un-premier-grand-meeting",
+   "temps": "2026-12-07T11:19:21+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Nigeria. Aucun nouveau cas d'Ebola depuis six semaines, annonce le ministre de la Santé - africaradio.com",
+   "source": "africaradio.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmo2c09tUS1KYVZ4eTVzN2Y4QmFTZUdIcHdDeEx4VjliSkpBNVZvZ3BCNWhnNGUwMUVkLXVUTHNtaG1NMXlwUFhnUU1rSF9kMEhZU0V5XzFCOVYwa3ExV05uaVREUDIxUnQxVENjSzZNT3dvYkVWaWlvenVrVUxxWUtVNV9lN0hJLU4wNHhBQlJlYzFjT2ZFR0wwQ3hUeVJ6SlVWTnBhS1FZVWthcjdHNlYxT1BjZEROcW5wVGdyYVF6OEFzcmNHYXJR?oc=5",
+   "temps": "2026-12-07T11:16:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Procès Bolloré : \"un pacte de corruption\" au cœur de l'affaire des ports africains",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-proc%C3%A8s-bollor%C3%A9-un-pacte-de-corruption-au-c%C5%93ur-de-l-affaire-des-ports-africains",
+   "temps": "2026-12-07T11:14:28+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L’UE assouplit ses règles sur les fusions d’entreprises et espère créer des « champions mondiaux - Yahoo Actualités",
+   "source": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVp0eGl2WDU1VUR3SmNreFhEdXpmeGRaRzR3MktpWk5fcGM3enMzci1fUUxzbEx4N0ZXNUdkWGVYTFFYdDdRNklTVjNDazdyOXNoVUJrU1JmTEY4MXNZYk1DRnEtLWp0Q1Y0cWozNUlLaU9lbEp4T3ktaFNBY0JjXw?oc=5",
+   "temps": "2026-12-07T11:12:51+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Chine : à Shaoshan, ville natale de Mao Zedong, une vénération “encadrée et ordonnée”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/anniversaire-chine-a-shaoshan-ville-natale-de-mao-zedong-une-veneration-encadree-et-ordonnee_293321",
+   "temps": "2026-12-07T11:09:20+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Chine : à Shaoshan, ville natale de Mao Zedong, une vénération “encadrée et ordonnée” - Courrier international",
+   "source": "Courrier international",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDZ6bi1Kbmg0Rk5MS1VJMDVrSDVOT0oyQVd4UUU1Tkh2alp2TmtDWE40UDEwQWREZnFnUVBILXVDWDlfclJxcnlwYVpGMUo0a0ttMGtnbzdQZ2c2QWlSYlhQWmFWMTdmRjdFZURfOWpkUjZpa0s1c21yTmxFN3h3aEdXemZsLUNGZFZ3bVdXN01IVl9JTTY2dktaSExzRW5mU0UtQVF4M1dpZTBicnhFdFJyUWcxdFpmWGZXRXl5bEhRNnc4c3RNZ0ZtdkYzb3hiZGhEZ3N5QkhrZEdvU0E?oc=5",
+   "temps": "2026-12-07T11:09:20+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Notre-Dame : de nouveaux vitraux présentés par Emmanuel Macron",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-notre-dame-de-nouveaux-vitraux-pr%C3%A9sent%C3%A9s-par-emmanuel-macron",
+   "temps": "2026-12-07T11:09:03+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : la France s’attend à une « escalade » de la part de la Russie, met en garde la ministre Alice Rufo - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVDBVX01tU2Rrek1USElYdVh0QWptbFUycGN6TF9fOFlIXzBZejBBcnJHTFZHanhZeGVKNjBhVXNWQ0tmMjZXMTJVMGRyMkstemZ3NTRITmpZYnpqR1JPWTNUV3FPLWlDbUxjT3ZEdi03ck8zYU1fS1Q0dHJoamFOcXhZVTNEQzhaQk5MdGMyQmZ2RTVidFFOSmM0d1J4S0pUUlQwRVQ5RV85aGlfUkdybnlFUHJyaTlsYkVYMUVmak9HUENnMWhFbi1RNEw2cVY1WVhtYWJhV3h1TXVuNUd4RVNNUXRVSW9OcS1lQWZUYTh1bkpIQkc4dFBta0lDSE9kX3NmeDVHR1kybUpfMW11TG1ib21IY0w1TUE?oc=5",
+   "temps": "2026-12-07T11:08:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Kenya, les familles misent sur le sport pour intégrer les universités nord-américaines",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html",
-   "temps": "2026-12-06T22:33:20+00:00"
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/07/au-kenya-les-familles-misent-sur-le-sport-pour-integrer-les-universites-nord-americaines_6819106_6190330.html",
+   "temps": "2026-12-07T11:00:11+00:00"
   },
   {
    "cat": "International",
-   "titre": "Afrique : comment réinventer l’enseignement de l’histoire africaine ?",
+   "titre": "« La Cour internationale de justice reconnaît le génocide des Rohingya : pourquoi l’Europe refuse-t-elle de le nommer ? »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/07/la-cour-internationale-de-justice-reconnait-le-genocide-des-rohingya-pourquoi-l-europe-refuse-t-elle-de-le-nommer_6819104_3232.html",
+   "temps": "2026-12-07T11:00:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Plaidoyer accablant contre la guerre à Gaza, le documentaire israélien \"Naza\" enfin disponible",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-afrique-comment-r%C3%A9inventer-l-enseignement-de-l-histoire-africaine",
-   "temps": "2026-12-06T22:14:13+00:00"
+   "url": "https://www.france24.com/fr/moyen-orient/20261207-plaidoyer-accablant-contre-guerre-gaza-documentaire-israel-naza-enfin-disponible",
+   "temps": "2026-12-07T10:55:31+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Plaidoyer accablant contre la guerre à Gaza, le documentaire israélien \"Naza\" enfin disponible - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHEyR2lUNDBrWW5veVFGZFlnMUVBRmhzODhUU3N3d0tJYXR5aGdUWWZkWW5xOTREekxLTFhVQXc0LXUxV0xNeXhrOXFIdWRYYXY2UDN5RkhSNHM1VzBGWmFmd3VJY3pZV2JHdDJaUTZxUll1S2JoYjRtUWlvM1RlcUVEWW01aEVnY0NuTWwtb3Z1Z2h5YmdlaXU2QUlraERpb1JWRUxONlJDV0M0b3Y5Xy1HVW1SMFgxczVPSzNFajJaRUM5M3RFd0JR?oc=5",
+   "temps": "2026-12-07T10:55:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Données de santé contre dollars : le deal de Donald Trump avec l'Afrique",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-donn%C3%A9es-de-sant%C3%A9-contre-dollars-le-deal-de-trump-avec-l-afrique",
+   "temps": "2026-12-07T10:53:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/07/israel-gadi-eisenkot-soutiendrait-des-frappes-israelo-americaines-contre-l-iran-assure-son-parti_6819101_3210.html",
+   "temps": "2026-12-07T10:45:24+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSHJzZHl1bFVuSXJCWDZ5SGtFckt6WDBiM0ZJSHF6dlFhZTFJXzdSYnhzVGM1UklPbWtBVWFKR0dEb0x6V2pQRU13ZTRublRFcWNNVHQybXhQNzZaZXdQOUdjOXVKdkZRZGl0X19sLVNQVGx4a3lidmFvVGlYaFIwVDNHUHp0bEx6N3ZEUm91SUh4SkEyTWNIanJsY3IyLTJ4V3huRmZQLWR4T0FxbGRPckdvUDNETUJTV3ozcjBtR0NWR3hwdlltRkkzeFpGbko5SkpadXBRM2NrTW5VNjBEdHZWNm5HQk8tVHFqYnM4Tllua0dSeU40ZkIwZXg1VEU?oc=5",
+   "temps": "2026-12-07T10:45:24+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Terres rares : la Chine fourbit ses armes à un mois de la fin de la trêve commerciale - l'Opinion",
+   "source": "l'Opinion",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGVZNVRoU0g5SldYQXIzNHpka0NjblpnelBXMkdNbFF6OHpNM25aUVJ4aVJQU2s2NVh1VGdRVF9WTjlvaDRRdTh6MHRZR0wxV21KUzZIQW1LY2dMZ1lleENUY2Vyc2VFSWpfcTR4c01pTFJkYXhlbFU4WF9uQkN0dWVZeFhmaDVGNnZ4em1TWHRBODNUZnB6eFFaQzF5WS1vQkpldDFRazBYdkN3SVY4elh6QlpySmZUYmRCYVZB?oc=5",
+   "temps": "2026-12-07T10:45:00+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "« NAZA », le docu évènement sur Gaza, sort gratuitement en ligne : voici où et quand le voir - Le HuffPost",
+   "source": "Le HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSHg0cHlqeHo1UWNJcVMzRWZZRXV2dS1qS0NuSnZlMlM4NEhfTlVvQWdpQk1BeUFNMUlKaHdfWHhCUFRQMjl3Yi1NdFNMbHRGRkFRNGZqeG1lbTdNWTM5UWdfVDNsbUYzQXQ2ZWJVdVlCaS1tdDVWTGtCOTJnaEtyOXVXZnFlLTB2MGdVeS1rU2RaLXV2TjIxamJRVnlZM1hLeXM0RUdKc1R6ZTZoc1VsZk83RmtJNUxYRkNWMUpjY09YN2x0d3Y0U0FTdUdMWmJJeGptdUM2M2k2Zw?oc=5",
+   "temps": "2026-12-07T10:43:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La Malaisie relance les recherches pour retrouver les débris du vol MH370",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-la-malaisie-relance-les-recherches-pour-retrouver-les-d%C3%A9bris-du-vol-mh370",
+   "temps": "2026-12-07T10:40:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Marine Le Pen veut “normaliser” les relations avec Alger, “au nom de la rationalité”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/vu-d-algerie-marine-le-pen-veut-normaliser-les-relations-avec-alger-au-nom-de-la-rationalite_293314",
+   "temps": "2026-12-07T10:39:49+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\" - La Libre.be",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNV9DQ3k1dkVVOURrZFJpNkxDdWRzc21YaFN2UFlTZkg2MVJaRjhzU1FjSk9pTk0tbE9kNGRkaE9Nenc0OEpILW4xNk1NTEk2QXpkNmp5dF9NX0doY0J0blpYVEdUamhCdERwTTJLc3ZDeVc3QzdIUmIzQTlxZ3pNRXFJNEdMeGJMMkpNT1B5dVEtR2JVSzlpRVlpdXlhbzNTa1hNYTZSS3I0dFRGNjV6ZVFFczFYeVQ5eS1tV21SRGpaME9oSDBpYXI2SDJSbF9HODllallFdUVkUU9hY1BjakprNUFySl9xTjF4QWJ1QU4zeHgta3hudWx4bkZCY2NJMGI1NmU1MVZ6RWs1Zk1SRTk2ZC1wd2E2Y1RKWjZkYUtFTjdlejFmeGdYUWo1VXpmV1N2YW9QYVBVVzcyemFzSTV3?oc=5",
+   "temps": "2026-12-07T10:37:00+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Taïwan prépare un \"enfer de drones\" pour décourager une invasion chinoise - magazine GEO",
+   "source": "magazine GEO",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFlLOUc1LWs1TWRJci0wSXhhd3dNWHRqa1dBWEt3cVMta1k4ek9GcmdyNFV0aGJNelJDRF9ES0hUeTRzbmQyRTZINlhkMmY4bkZKZVBzTVYwYTRLNVFFaU5oUjM0ZldpOWtfZXNDSnVjalJVMnppaUdfSVcxanZzNHNrY3JXa2JtMTl6cFJaaDhieTBqWWR5UUk4c3UtU3ByRS1Da0luaFFLRGN1bzZ3?oc=5",
+   "temps": "2026-12-07T10:37:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Liban, les manifestations pro-Hezbollah se poursuivent sur fond de tensions",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-au-liban-les-manifestations-pro-hezbollah-se-poursuivent-sur-fond-de-tensions",
+   "temps": "2026-12-07T10:34:53+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "L’Iran appelle le Liban et le Hezbollah à faire front commun contre Israël - The Times of Israël",
+   "source": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV2ZOQklpam1KVjRFdjRLeVU3Z0ViZDQ4NnFIYU1sTU9HeXFPTFZZRFUyaXVzdTdoN3ZDSHdnWFdFUGxtR1dRUkdNQVhERzJDaDRaRG1nYzc3dTNmWWFEMzVfa3ZUWktaR1hkcjFfa2g4TjNDYXd5SE4tMnZDMVJmM2lZaU1tQURYcmRtVG1aV1Q0X0E2WThOX1BUOHVfUVpoSG15XzVn0gGrAUFVX3lxTE1HUXhrVE11ZDBjMG45SEpUQnF0LW1fX1VESFZuLXViS1ZIYmZBdk56eVZkX18xRlp2VHY1cmt6QmNycUtTb3djQ1d1bkVnT3BOVW03blV1UWFvV0pxQU5EajUwZDBkMUFaWGJQTjNGZ0JWMnJJeHRtSnVzNnVMUHAzbEZTQU9VNXpCOFRUOGlyV0dPSnY2VXV0WG9MWFg3cGg1THFyaHN2X3hodw?oc=5",
+   "temps": "2026-12-07T10:34:22+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Quelle résilience économique pour les pays du Sahel face aux crises ? - IRIS - Institut de relations internationales et stratégiques",
+   "source": "IRIS - Institut de relations internationales et stratégiques",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGJSYmVHMEpkTDl4Tll1NWExby1hX1lUbWE0aVVjb0hQRUtnTDY4V0lBay1TWXRKc1R4clRTeG16ck5nLXVLaHBVRUlTbHdpWnRaTUVONExNUmE1UWpGNEZOS0hadmFNN29BWkROYnVGczNWa1NjSU5XN3JuMjBwYUM5a09KZ0xDSWNwT3dxU1IwRTZsbkJUZFRJLXY?oc=5",
+   "temps": "2026-12-07T10:32:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Afrique du Sud : le sort des réfugiés en suspens",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-afrique-du-sud-le-sort-des-r%C3%A9fugi%C3%A9s-en-suspens",
+   "temps": "2026-12-07T10:30:19+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Europe-Afrique : vers une alliance économique et industrielle face aux États-Unis et à la Chine - La Tribune",
+   "source": "La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbW0tSVNHVjU1bUs1X2RoSlBhYUNTY2puRlpOcG1TUGg1bkFIdG1lT0NZbEJhS2FKU1Uzc1djal9XSHk2eW5TLXVFZ3Y5Ulg4VWNJOTBXRzNBaVpvMFhsRl9GdEtrVFpZTUdoMjk1WHpST25lM3g0MkZNLW1EUkNENGM0azQ1Um51TkdtZURrYjlCcVdjR0ZOenNfMHRTYkV5a0lLWmhmNlcyMS10OXJMeVlpbHFjWnFfRkJfekE4b01IQ2lpMVFNVmsyTHRDWTdyQjBDNmt4azhfMzdUR09EQVJ2WmZ3MGZSa0Z3enA0TUhpTFF3eVZScE5iM0R6S2xtam1SUg?oc=5",
+   "temps": "2026-12-07T10:30:01+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L'UE encourage les fusions pour faire de ses entreprises des \"champions mondiaux\" - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYWZrLTB4NzVibHV5cGlWNTdRSnlLZUFrUHVycEhpZTl1SGM2Yzc5ZGtVSkxYb3JMUHRXSDgxVzhiNTU1eXJaU2NjMzkzNnRUWXVQc1p6VXl1V3lTcTh2OV9Bb2V4d0Yyd1pUbG9oeTFJcHpLcDlLWVpBRnVmQnBtTVRHaWFpWExtVy1jWHgzT2wtWGtxc2ZtQ1g3WkUxY012ZmNoTnFLNU9id1BJN0VvYWQzQVBSR0UzcFpwdklQS2F1T1pqcGwxWWlMWFk?oc=5",
+   "temps": "2026-12-07T10:27:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’UE assouplit ses règles sur les fusions des entreprises pour faciliter l’émergence de « champions mondiaux »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html",
+   "temps": "2026-12-07T10:26:40+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "The Hunting Wives”, brulôt féministe ou “porno soft” pour hétéros ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/stories/serie-the-hunting-wives-brulot-feministe-ou-porno-soft-pour-heteros_292428",
+   "temps": "2026-12-07T10:16:07+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Notre-Dame : dévoilement des six vitraux controversés en présence d'Emmanuel Macron",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/culture/20261207-notre-dame-devoilement-vitraux-controverse-tabouret-macron-cathedrale",
+   "temps": "2026-12-07T10:14:56+00:00"
   },
   {
    "cat": "Amériques",
-   "titre": "Les inondations liées à El Niño frappent l'Équateur et le Pérou alors que les risques de déplacement s'intensifient en Amérique latine - International Organization for Migration",
-   "source": "International Organization for Migration",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNUt1WFgzZi1uQ0tLR3VGenRmVmlINUpEak1ycVNRZnUydWtqelp2cld6VVh2ZTBRYm50eGZkbEhiMnY1OHlzRlBVTTlIaVdCc3BDbmdVaUJ0eXNyUXJlVXp2ZGVKUnRBZEtOaG9PR201b2ljTHdzeVJyVXBvMFl6OFpJdUxlc21UaXZNNE45UWNJc3hyNzRuWVhiQmgxYzJVT0RRMGJSdm9Gamt4ZmZvQmdGOUZpX05IMVd0R0FPVVk5Vi1EVXpkVEtUc2tlVGtXUTdMbEFKaXQ5VUxhc2pEaXdvcVoyWXpfcXNPbWN6Yw?oc=5",
-   "temps": "2026-12-06T22:11:20+00:00"
+   "titre": "Il avait importé plusieurs centaines de kilos de cocaïne depuis l’Amérique latine jusqu’à Brest : le trafiquant condamné à 9 ans de prison - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQTXZNRFR4bGhMaFFveUhFTDloaExPaHBFcnlicVl0bkRzRUNueF90eHp5NXdRbXlwc05DTUs5bF9jWGVJT2ZYQlFVa2RZS3BuT3pMQjdSd3pxOHNMbzd4eVZnMlVad2xCVThmc0JrZWdabXdFUU9rWWYxRUlYMlBSREh0Q0R0cVY4azNhaDExSllXZTJLMktUelYyYWtvODFuLTVTVTR2b3hUTng0NVFnZnhzMHkwdEhEUnBkc2RMaFR1VmRRZlZMN1cwYURYTFVmMzlzRU5yTHFqYm1CNHVNTUdjSUNnZW8yVTJZVlZoZGdOLUp1M0dfNVowQUlhQUQ2YWFVbzQzUmlXWXY0LThadzZta0cxbXA3bEhqbmpRQzBFX25PellqeU0wT01jOUk2X20zcjVySkYtcnRfRmNybmFINmozR3JSajBlWEJWNXQ?oc=5",
+   "temps": "2026-12-07T10:14:50+00:00"
   },
   {
    "cat": "International",
-   "titre": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
-   "temps": "2026-12-06T21:37:51+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Le Patriarcat de Jérusalem affirme auprès de l'Union européenne l'importance de protéger la présence chrétienne et de préserver la tutelle hachémite sur les lieux saints - Orthodoxie.com",
-   "source": "Orthodoxie.com",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWEd6ZlgwcmI4eTV6eFJUMGUxemttOTI1UDU5WjVwbGltc3lPUHk2RDlBX0pyaFVTQkRHSWg3QjJnSnZ4ZGdIZ2pMay1WYzFldWF6dHNzQUpyZW40b2ZHZE8tUVRzRGUxRWZFRWJDbHRIS19zSk1lLVRvNmVmeHBNdFJDSmxIam5nNUdkOEs3RURoZDhqZ05yTFZYNi1LM192Mm1kVFlFcUE1bUZqbXF6c0VqUmJNRmVsQ3hSU0lqWHZmOThrOG5LX2c0eWlxVzdodUVXUHBkMTZJcjlnVlN5YUJaUHhOdU1Ub2dtYU9pZEZELXllSF9mN2MtUENkamhjMmQ4WUpBaUQyWHFDNm9lOHpNblhfa1BlS3c?oc=5",
-   "temps": "2026-12-06T21:25:57+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Qui est Gadi Eisenkot, l’homme qui doit succéder à Benyamin Nétanyahou en Israël ?",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/videos/video/2026/12/06/qui-est-gadi-eisenkot-l-homme-qui-doit-succeder-a-benyamin-netanyahou-en-israel_6808690_1669089.html",
-   "temps": "2026-12-06T21:21:20+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
-   "source": "REUTERS - Sarah Meyssonnier",
-   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-dans-son-premier-grand-meeting-rapha%C3%ABl-glucksmann-appelle-%C3%A0-%C3%A9viter-un-second-tour-suicidaire-rn-lfi",
-   "temps": "2026-12-06T21:10:44+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Vêtements : ils veulent concurrencer la Chine - TF1+",
-   "source": "TF1+",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXdxQ0pvNnlqOHg4S1NrY1ctNV83MWo3T1BhOHNNaGxlWkVmaGZSQjBuWk5YdTFpcms3UmpNT3B6MlJ0ZGlyVGNreVVxRk0wU3FZYnJDZmgySEp0cXV1c0xCQkQ5MUx5Ml9vU2l1d3g3TE5lbWtmVjlncmw4TkJZOWlTYVdQWFJlZ0lGVThhVnhHSDYyQlQ2NEZxcG9RV1UtdEtoUw?oc=5",
-   "temps": "2026-12-06T21:05:11+00:00"
+   "titre": "France: le tueur en série Francis Heaulme est mort en prison à 67 ans",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261207-france-le-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-en-prison-%C3%A0-67-ans",
+   "temps": "2026-12-07T10:11:37+00:00"
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "Crash d’un F-16 en Iran : l’avion a été ciblé par erreur par un autre aéronef américain - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMEVBSUlmLXZwcTRkNDNTZGZYNUlsc19RVmkyUldKOTR5eDdPYV9TcmprbjhHdHVxN1c4ZGFFZ0Ita0Q4S01UODk4SndpVzVxempucVF1ei16Z25mRHJZN3IwNDhFNEc4eUp2NGk3MU5IOEU4SmF2eXJLcm5jVmFqT2x1ODRlMkdJdTE4c1VPWHhIMW55cnZPTEJ0d1MzUzRydjBJNm1TdWRPZDRjQzRkeXQ4TnhlSHVacW5iR1VWVlJXWUNkOHRUUy1vUWI3OFdKeUdpdW1pdi1sYnJiN0tWMUZ0SlhKWm9hY19DN0Z4OVdQVVdmNU9FWW9OYkxzbm8?oc=5",
-   "temps": "2026-12-06T20:58:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout»",
-   "source": "REUTERS - Benoit Tessier",
-   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
-   "temps": "2026-12-06T20:41:25+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
-   "temps": "2026-12-06T20:35:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
-   "temps": "2026-12-06T20:09:56+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : pour la cinquième fois, Israël élimine le chef militaire du Hamas - TF1+",
-   "source": "TF1+",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRWFTTTEtQVdacUVzaEdBQ1hDUG8tV2I0TndRMTFjY2V0TnY4eWhpMVBXT1h0dFI1WHR5aTVhZXRtZ1plbXlXdEFMSGNlMG1JTEYycWZ6bnFrSkpsT1g1Tko3cUVGdEdKLTRpZWNLbHRlWUFYVzlKM243RXVHSVpzNFdnTnQxYVNGRzgwcmhocHJ5clpUeDRVd1NMUHlsSlpDQWk1cTdFSHRXTGZUcG9iR2tCeWMyaUVEWjdQLUFSSlltOGxRS1Jz?oc=5",
-   "temps": "2026-12-06T20:05:12+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
-   "temps": "2026-12-06T19:43:33+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël: le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu",
+   "titre": "Appels sur l'actualité - Gaza: le déploiement de 500 soldats internationaux peut-il changer la donne? - RFI",
    "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
-   "temps": "2026-12-06T19:31:08+00:00"
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWxBLUJieGpQckRvb000SElkcTd3NUhpZndEQU1IeUd1OUhaUThPSFNrSzJ0UGxHUzBDTG5panplOVhmWUJoY2x6Y3NCaFZBTld2NGt0QnRiTW9XMVgwS2Vlbkh5N1J2RWl5cmFESDRYRWM0YVBudEdaQTU3cU1YR0xyQXdDZFBLdHlCbDNtdXpITDE4Z0JMcW1CcXNuZHVFRzRaOFJzenhxMFgwWko2QnZwYktic0E2aUc2V2VTdXFReXlMVTR3ZjV3Y1I?oc=5",
+   "temps": "2026-12-07T10:10:42+00:00"
   },
   {
    "cat": "International",
-   "titre": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+   "titre": "En Israël, Gadi Eisenkot annonce un gouvernement minoritaire",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
-   "temps": "2026-12-06T19:25:32+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
-   "temps": "2026-12-06T19:24:33+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
-   "temps": "2026-12-06T19:16:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
-   "temps": "2026-12-06T19:10:32+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Le front est “stabilisé” en Ukraine, pas de raisons de faire de “concessions” à la Russie, assure le chef de l’armée - Le Nouvel Obs",
-   "source": "Le Nouvel Obs",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjM4dm1xZTd2bmhHdXYzSWxON201UHFnUHAtTnRfT29DWFh6SnpVT2F6WlEzaWRQRHNwdV9kMFZOWmRpMGVkeXZGdjRXQzJtbExoWG1XR0RtT3QxTVBtNVlzVmJaR1U5UEM5UDQ1X3FwMWN3a19ac3doYjlNdlZDTGtzclhack5Edl9ha0VmQzhZQ0s3RnNJalU0ZWd3STBpQU05TUNDY2ptc3ZwZUNJMFFMNWN3MlQtaWh0YkU5aElIQkQ5WU1ncXhGbEpuY09Pc2tCYlBrRW5QT0ZxRXZYZUV0clFHM0RzLWdJSFcxN3UyRlVlTTJlVnBn?oc=5",
-   "temps": "2026-12-06T19:05:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
-   "temps": "2026-12-06T19:00:05+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRVdXeXZjX3JxR2FVX3FTSUduRG90VjRuS0gyZnZWU1F0SW4wdk1YdFM2bmxYWW5FZVNrbVJrZWpHTlJ2NC1jdGhHSGVyc0Y2enp5VnJTa29JSFVqQkJELXVpaVhLeHFhRTBTcXhnTmxiQjlZcFo1bHJZSGY1TGhIZ1Z0T00xRWdJT3JWMUlWQm1tSlAxY1dRTzdka0lRdGVSZ0pJd09qS1VjdGFwQlA0WUFVUHJWbGNQcEkxdlZCMXlCSEhNWTJGVnpIZDJJZm1EWUJhck5yNmJFNlJkU3dRUG1tTVJYLWlCc1lRWHI0MDFkVGNCUHdjbmtEc1hvYk92X2F4ZG9JdjlQRWtUX005VA?oc=5",
-   "temps": "2026-12-06T18:52:44+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
-   "temps": "2026-12-06T18:48:34+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Le Pen rencontre Meloni alors que l'extrême droite européenne veut se renforcer - Noovo Info",
-   "source": "Noovo Info",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeDd5VXB3dUxlV2lZYk9wNE5XWjY1cUdBWGlNaG1vXy1RR28xMlpqc1VkYnFNN3VtS2llbnBMYXVDQ2Z0WXYxMksyYTZ0Tk9WQmJqcGlUWGk2ZVZKRVptMjU3X3QzM3lraHBDQm5NeU4zMzk1Y0JFWVp2cnkxNG1fam1TV2RZWkE5STF0Uy02UDA5NUZGc0RiaU1CYWFGaEJ0UkZ4Nk9UM0pPTkVNUEZPUzlQNnFodnp0U1lpOFI3UWdOc2NFemFwUWRGbnR3dmc?oc=5",
-   "temps": "2026-12-06T18:44:24+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "«Le souvenir de son lynchage nous hante»: Paris rend hommage à Malik Oussekine, victime de la violence policière il y a 40 ans",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261206-le-souvenir-de-son-lynchage-nous-hante-paris-rend-hommage-%C3%A0-malik-oussekine-victime-de-la-violence-polici%C3%A8re-il-y-a-40-ans",
-   "temps": "2026-12-06T18:33:04+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Présidentielle 2027 : Marine Le Pen prône une alliance avec l’Italie et l’Espagne pour « une grande réforme » de l’Union européenne - Sud Ouest",
-   "source": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYmxoS0lvaDVmTjFMcTlkR1hKZEVzNTYybU5abnYyQ2h0akdkRG12cGFzOXY5RmRXTnkzUGtnLXBhM25uWXdfWFZPQlkxdnViNE1QOEVqekM0RzZPcU1NNGFCZW51bW8wX1VmWTRHY25zVDFYdFFiNTlDUzlvS0oydG93S0F3SVVNRlNFZ2pEVVVmRWtsSVpYSlhOMzJqWXlfVktwSU8wdm14WHZPSTFSTnNsZE1kcHRXeEJaWVFJelNRWmJIdmU5eC03eC1WUjQ5dC14Z0Nsa0lMc0N0X3NkVVhrOWdITndFdFZFMGxsYklNS2wtMHJvYW02YnRPdWNIX3c?oc=5",
-   "temps": "2026-12-06T18:22:22+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "«Donnez-nous des visas!»: des Sénégalais réclament des procédures moins opaques pour accéder à l’UE - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbEtFZXZqZDVCeExCQnEzMFRfeE5LbzNuSWV2b2hiN3E4bFMwekZISUNYb1JkaDd0bXRRUzQ2bGp6OG01RGRMMzBYZUZTTVBYanF0THdyekl1eEc0RXlyTTEzRl9RM1lMQ1hsSUM0NVhSNlJUUmFPamRsa01IZnJKSXFlWlZyYkJScXVBX3RQTFF6cll5YzhRRThZQW1mWG1NRmJ6YjdSQnNMeEE1cVdIdjNzbDlENE1tVk56TTlkWWpFbGxlUllXUjQ4Mm5NNmhfWWJmWlhBTzYyaldNVF8yempCX3BaUlpCNENpUzFfQ0RucldINzBj?oc=5",
-   "temps": "2026-12-06T18:18:18+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "A Rome, Marine Le Pen soigne sa stature européenne - l'Opinion",
-   "source": "l'Opinion",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXYwN18tTWxzTWd1RE5SaW5Pd2l3a0QzZURlWGdRamZkeVh2TXlsQW9kZ01uRGpBeGpqb0tiUHVsYVdtV1RPcnk4bUozVkRpaVNnb1VMTXhseXlDQzVPR2xUQ3RRZnJJOEdXTnMtS3RETFFHM2xXQTNSd1UzVzJqVEZyaGtpU2ZOU2lj?oc=5",
-   "temps": "2026-12-06T18:15:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
-   "source": "REUTERS - Misper Apawu",
-   "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
-   "temps": "2026-12-06T18:08:38+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-en-isra%C3%ABl-gadi-eisenkot-annonce-un-gouvernement-minoritaire",
+   "temps": "2026-12-07T10:04:11+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Au Nigeria, les sourds se battent pour préserver des langues des signes transmises depuis des générations - magazine GEO",
-   "source": "magazine GEO",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZW5UR2drcTlQRVd0bjIzUERRUUdER0VEZnhnTmF5WFd6b3RLOC01OTVOYUNlQmtId0hjWVlUdEQwelF5VXBUd2ZzZWV1TGJGeEtiU3k2MWE5Nm9IMS0ybkVwNkpmMFc3LXQ4VlZiMjhpZjdsYzBYWEdYSXJ4aGJSY2Y4QTRQT0VIc2swdnBMX1VBbHprbzBMSk85NkN3YXN1dTFMQ0F5QTBEZUZBNk9lRGNfZjJLZ29MZlZ5dk1Ya2NUODI4dVVWMnNYeG9CbkJyNkFn?oc=5",
-   "temps": "2026-12-06T18:04:00+00:00"
+   "titre": "Appels sur l'actualité - Guerre au Soudan: pourquoi les Émirats arabes unis quittent le «Quad»? - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM2ZXZy1lUUxXU2xnVWI4SHFDVDdTQ1VDUUxzdmRVc3BWRU8yd2lKR0NJSm1TXzhwNWlhVjF2bWFnS2JhMjRLTU15czBWS1Z2MnpwV2JYTEt4VEYwTkF4NWctcGUzUGxxN0p3VEVhd05Hcm8teDJ1Z3VGNUFhRTcxeXpiM1hyaEYwQ0x0NG9UTXI1TVJLdnZIUGZSYmlmRHRYNFA1RGRrZ0s1Qkt2bTJpRUNwVGVucGoxenJfbUhHaGhEaDJJbmxDTmNvQV9RazN6M1pTRlZB?oc=5",
+   "temps": "2026-12-07T10:01:14+00:00"
   },
   {
-   "cat": "Asie",
-   "titre": "Salon de Zuhai, la Chine en puissance ! - Avia news",
-   "source": "Avia news",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51ZmNzY2tYbDJ2ZUM2Um5UeU5NYjByb2JyY0haOUtlajBNNHRUZUhwSVo3VjhOU04wejJPcWJ4aDllNk1xX3RUcUdtNUZvU09CSXlDQ0ozTVNPWVNmYUZrdTQ4dktkY2NvOTFyeVMwT0hqMXc?oc=5",
-   "temps": "2026-12-06T18:01:13+00:00"
+   "cat": "International",
+   "titre": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
+   "temps": "2026-12-07T10:00:13+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "La Confédération du Sahel à l'épreuve : pourquoi le rapprochement avec la Russie ne parvient pas à freiner l'avancée djihadiste - Atalayar",
+   "source": "Atalayar",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaWZMenNMdnVKYk43WC1zWE1EWnQweFpJdWt4S2xOSVpXTmo2MVJrMTdUVWxkTS1CNUxDQnRBa2tlWjFTYlgwVXBVdkpfaFkxSTJMMVlCT0NQS3g5RGh6VGRNOV8wdnFObFl3Z0twZUc5aTVEdWFOdWpIVnA5VUxlM21nR2J2dEQ3ZjZ3V2RkWklDWUNOTlhXSzBBRHlGM21EVXRjM3ZNV2o4Ni1OaUJOODZ5aXBYT3lhamxQamhSNmFDS25QUlVvUmtEREZsWDFDTkxKTzl2RVZlenBFM1NRaUdvaENxdFY0dGdZSkI0di1zVnhoZmtjMmFvZXE2MnBrRDVVUg?oc=5",
+   "temps": "2026-12-07T10:00:00+00:00"
   }
  ],
- "avertissements": []
+ "avertissements": [
+  "GDACS"
+ ]
 }
