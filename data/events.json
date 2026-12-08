@@ -1,41 +1,137 @@
 {
- "updated_at": "2026-12-08T01:53:29+00:00",
+ "updated_at": "2026-12-08T12:30:43+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "La Corée du Nord lance une application pour le financement participatif des navires de guerre",
+   "titre": "En Allemagne, l’extrême droite prend le contrôle du Land de Saxe-Anhalt après un vote sous haute tension",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 40.3,
-   "lon": 127.5,
-   "temps": "2026-12-08T01:53:29+00:00",
+   "lat": 51.2,
+   "lon": 10.4,
+   "temps": "2026-12-08T12:30:43+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre",
-   "source": "RFI"
+   "url": "https://www.courrierinternational.com/article/politique-en-allemagne-l-extreme-droite-prend-le-controle-du-land-de-saxe-anhalt-apres-un-vote-sous-haute-tension_293888",
+   "source": "Courrier international"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Soudan : une guerre oubliée des médias, mais toujours dramatique pour des millions de personnes - Yahoo Actualités",
+   "titre": "La guerre américaine en Iran, neuf mois d'enlisement sans issue stratégique avant l'arrivée des démocrates au pouvoir - Le Temps",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 15.5,
-   "lon": 30.2,
-   "temps": "2026-12-08T01:53:29+00:00",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-08T12:30:43+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUhjRldGQ2NUYlJYZGNocXA2Ri1nN1JONE42TnVSR08xcm1tMWVMMXozOVRjczJIazZ1OEtmbXF1ZlRKeEVBVVg1amMtOW9LZ0xKNnl1NEpLZHg0eklmOWZFQk50c0xXRWxqaE54XzgxNEs5N1I3dTZjSmpwbTZxZXpWTTN0Y29faVVNSkVDVHFEOGRsUVJFRkl3?oc=5",
-   "source": "Yahoo Actualités"
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR3hrMHZYRjk5TlVyR01lRUFZS3F0OXlGb1pvNUFUZVFud2d0YnpxWGMwVEkyaHMxNHVUMzNvcVBHOGx1MmJOOEg0Z0VlODNLeXVzeWF2TW5pUVR1YmRrcWhyanlKUFFiRGhydXlseUpKUjk4OU5jOHRpZ2otRjBublFOWmlvanQwNktGWEkzN21wYzMyZGZ3TWM0MXZiQmFrcEJqUnBrNG1PWGkwdVphOU54bnpyVDE5bVlCOE5VdS1QQnpnS0Vnc19HSWpPdHY1bGdBa2o2VTg5TnVfd0c5b19sREdHMm4ycjZqei1n?oc=5",
+   "source": "Le Temps"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
+   "titre": "Syrie : retour en images sur l’offensive éclair des rebelles, de la prise d’Alep jusqu’à l’entrée dans Damas",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 34.8,
+   "lon": 38.9,
+   "temps": "2026-12-08T12:30:43+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/video/2026/12/08/recit-video-comment-les-rebelles-ont-renverse-le-regime-de-bachar-al-assad_6438659_3211.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-3",
+   "cat": "politique",
+   "titre": "Guerre au Soudan : Human Rights Watch documente la formation et le déploiement de mercenaires colombiens par Abou Dhabi - Libération",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 4.6,
+   "lon": -74.3,
+   "temps": "2026-12-08T12:30:43+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORXJWbjZUZS0tYWF5VU1wYl9BWjBsRFJYRHB3QkpKRjR4OGZlYVViNVlhN2FUSEpPVGx0Wkd5QklFZHNXalh0bnJhS2VtTEhRbGdXWExhTjdFMGxPNzF4VnpzWk9ndTBRR0F5bXNCbnJXdjFBVnE5SldKUXd2RFdwLXl5TTE3ckI5MlhqYngtQjNveXhqQi1oQWVWVW4ycEhqVXg1X2hjOUVDS3RFaE1WQ09uZUdPd25LUHhtLUlSNGZWSlo5cDFkOGl1TWNXU1Z0ZUNZLTlRM2FvTkpIaGlsNGs4akN1R2lkRllmeWZ4VzJpUWhXRy0tRGZEWlc2bzlyTk5tbXB0cktaaUZTdnlJSlJFTGxQTWp2bF95Rk5SVFZnR1lOcEVDS0l3?oc=5",
+   "source": "Libération"
+  },
+  {
+   "id": "politique-4",
+   "cat": "politique",
+   "titre": "Guerre en Ukraine : les frappes russes touchent les infrastructures vitales de Kiev",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-08T01:53:29+00:00",
+   "temps": "2026-12-08T12:30:43+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+   "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html",
    "source": "Le Monde"
+  },
+  {
+   "id": "usgs-us6000ugyx",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "11 km au sud-ouest de Camargo, Bolivia",
+   "lat": -20.7143,
+   "lon": -65.2931,
+   "temps": "2026-12-08T11:59:43.885000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ugyu",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "17 km au sud de Neochórion, Greece",
+   "lat": 38.2558,
+   "lon": 21.2933,
+   "temps": "2026-12-08T11:07:27.257000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ugxw",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "175 km au nord-est de Lospalos, Timor Leste",
+   "lat": -7.4437,
+   "lon": 128.1716,
+   "temps": "2026-12-08T05:55:57.024000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ugxt",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "120 km au sud-sud-ouest de Kokopo, Papua New Guinea",
+   "lat": -5.2975,
+   "lon": 151.7435,
+   "temps": "2026-12-08T05:12:04.543000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ugxs",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "87 km au sud-sud-est de Hihifo, Tonga",
+   "lat": -16.6883,
+   "lon": -173.5004,
+   "temps": "2026-12-08T05:06:11.462000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us6000ugxm",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "174 km au nord-nord-ouest de Sola, Vanuatu",
+   "lat": -12.398,
+   "lon": 166.98,
+   "temps": "2026-12-08T04:18:11.701000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
+   "source": "USGS"
   },
   {
    "id": "usgs-us6000ugx6",
@@ -60,6 +156,18 @@
    "gravite": 5.0,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
    "source": "USGS"
+  },
+  {
+   "id": "eonet-EONET_26869",
+   "cat": "catastrophe",
+   "titre": "Tempête : Tropical Cyclone Bertrand",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": -5.5,
+   "lon": 82.8,
+   "temps": "2026-12-07T18:00:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+   "source": "NASA EONET"
   },
   {
    "id": "usgs-us6000ugpu",
@@ -110,463 +218,453 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us6000ug9i",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "2 km au est-sud-est de Tarragona, Philippines",
-   "lat": 7.0431,
-   "lon": 126.4695,
-   "temps": "2026-12-07T12:22:31.600000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug9g",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "100 km au est-sud-est de Madang, Papua New Guinea",
-   "lat": -5.6296,
-   "lon": 146.5922,
-   "temps": "2026-12-07T12:14:09.363000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug9d",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "180 km au nord-ouest de Port-Olry, Vanuatu",
-   "lat": -13.9821,
-   "lon": 165.8025,
-   "temps": "2026-12-07T11:08:53.405000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug99",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "52 km au nord-est de Calama, Chile",
-   "lat": -22.1442,
-   "lon": -68.5418,
-   "temps": "2026-12-07T11:01:04.675000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug8f",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "71 km au sud de Gorontalo, Indonesia",
-   "lat": -0.1038,
-   "lon": 123.1042,
-   "temps": "2026-12-07T07:10:25.624000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug86",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "15 km au sud-sud-est de Nakashibetsu, Japan",
-   "lat": 43.4193,
-   "lon": 145.057,
-   "temps": "2026-12-07T05:57:10.027000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug7p",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "108 km au sud-sud-est de Lata, Solomon Islands",
-   "lat": -11.6247,
-   "lon": 166.1964,
-   "temps": "2026-12-07T04:09:34.363000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us6000ug7h",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "249 km au est de Levuka, Fiji",
-   "lat": -18.0182,
-   "lon": -178.3234,
-   "temps": "2026-12-07T03:00:27.556000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
-   "source": "USGS"
-  },
-  {
-   "id": "gdacs-1104310",
+   "id": "eonet-EONET_26868",
    "cat": "catastrophe",
-   "titre": "Inondation — Indonésie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.5702,
-   "lon": 103.925,
-   "temps": "2026-12-07T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104310&episodeid=1&eventtype=FL",
-   "source": "GDACS"
+   "titre": "Tempête : Tropical Cyclone Xavier",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": -11.0,
+   "lon": 169.0,
+   "temps": "2026-12-05T00:00:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+   "source": "NASA EONET"
   },
   {
-   "id": "gdacs-1001353",
+   "id": "eonet-EONET_26791",
    "cat": "catastrophe",
-   "titre": "Cyclone tropical",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -6.2,
-   "lon": 82.3,
-   "temps": "2026-12-03T06:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=23&eventtype=TC",
-   "source": "GDACS"
+   "titre": "Incendie : Wildfire Dugger, Cleburne, Alabama",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 33.877067,
+   "lon": -85.567703,
+   "temps": "2026-11-25T10:43:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26792",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Bagley, Lafayette, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 34.478889,
+   "lon": -89.405333,
+   "temps": "2026-11-24T10:44:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26661",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Little Ridge, Highland, Virginia",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 38.313617,
+   "lon": -79.791367,
+   "temps": "2026-11-21T23:15:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26662",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire White Oak Flat, Alleghany, Virginia",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 37.8422,
+   "lon": -79.862117,
+   "temps": "2026-11-20T13:16:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26568",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 36.36301667,
+   "lon": -82.7985,
+   "temps": "2026-11-18T14:11:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26465",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Range 47, Forrest, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.099822,
+   "lon": -89.159329,
+   "temps": "2026-11-13T15:18:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26465",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26464",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire 201W, Perry, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.119783,
+   "lon": -89.079783,
+   "temps": "2026-11-13T13:31:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26464",
+   "source": "NASA EONET"
+  },
+  {
+   "id": "eonet-EONET_26331",
+   "cat": "catastrophe",
+   "titre": "Incendie : Wildfire Red Hill, Perry, Mississippi",
+   "resume": "Événement suivi par la NASA (EONET).",
+   "lat": 31.130069,
+   "lon": -89.063853,
+   "temps": "2026-11-12T00:22:00Z",
+   "gravite": 2,
+   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26331",
+   "source": "NASA EONET"
   }
  ],
  "news": [
   {
-   "cat": "Afrique",
-   "titre": "Deux journalistes d’enquête arrêtés à l’approche des élections au Nigéria - L’actualité",
-   "source": "L’actualité",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYU11YzhrbWtrMXItQ1JudHVYZXFaajBOa2pyVFBFVW9xVmN6R2MxSmlnZndKWGZvRkdIYUszSUlzN3E4QWhWYTE3SDZaUmJzSWJkejJSSXBvaFhCWTM2emJ2N3hENGtldWNLcGRXMFJ3N1hsd0hYLWJQRndkS2tBSmh6RmhlZzN6Y0JWQkdMd0JQX1BlUTh3anltUG1EU2I4NEtwdDgwRXJ4UQ?oc=5",
-   "temps": "2026-12-08T01:47:52+00:00"
-  },
-  {
    "cat": "International",
-   "titre": "Procès Bolloré: après un «démarrage mouvementé», la défense plaide la nullité de la procédure",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
-   "temps": "2026-12-08T01:42:23+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Sondage exclusif : les grandes tendances de l’opinion européenne dans les 27 États membres - Le Grand Continent",
-   "source": "Le Grand Continent",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0xWdjA5dk56dW5SbnplNUI4Q2VmVm84VUVzVmM3aEs3bnhOeVNxR1pjamZHYm13NGJqSURhdm41TjJEdG5xTXhsaXVud3F4bDBDalVlN1c1Y0YydnMxVkVNTEFpVTFyRnZPbEVBSHQxLUhORDRxZ3JCVy01a05TMDRLbFY2cUNaME5vRXZaOTdWSWNuYlZIV0JlVEtGLUZWYWl3TlBfNE9GWEx6SnI3TGp6Qk16ZHBUcS1ZX3lWTS13RXpuT2x3amF3?oc=5",
-   "temps": "2026-12-08T01:34:59+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-amélioration de la technologie",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html",
-   "temps": "2026-12-08T00:59:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle 2027: de l'hostilité à sa défense, les candidats répondent sur leurs relations avec la presse",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261208-pr%C3%A9sidentielle-2027-de-l-hostilit%C3%A9-%C3%A0-sa-d%C3%A9fense-les-candidats-r%C3%A9pondent-sur-leurs-relations-avec-la-presse",
-   "temps": "2026-12-08T00:36:55+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L'Allemagne va fournir des renseignements à l'Ukraine pour mieux frapper les cibles militaires en Russie",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie",
-   "temps": "2026-12-08T00:13:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
-   "temps": "2026-12-08T00:10:24+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Corée du Nord lance une application pour le financement participatif des navires de guerre",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre",
-   "temps": "2026-12-07T23:29:45+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "La Corée du Nord lance une application pour le financement participatif des navires de guerre - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQandSZE9FbHlKTGlEWkNXSERHZS1fSTBEZFVZWG9ldGZvUmF1ajExa1VnM3BTVWFsUy12bEJHbEFSaWdIMWNEX09FMkRVV1RDcV85VlVpLWhnZ2JsaEN5WlhwSkJVaFNFaTlXVU9yTERhRlJjSlBCcmNJUm1oaXd1eDRtcEZiR1MtVDlJclBydzRmLVZKUTdWYzVSY205OXlRTC1obW83eEduR1hhUkpHdmhMUjFpV25kNDhEZjBrYXhPTTlYVTBxc0xLMzlEaUh2QjNUWXZuX2xjX29Q?oc=5",
-   "temps": "2026-12-07T23:29:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "«On n'acceptera des miettes»: les étudiants mobilisés à Nanterre s'indignent face aux annonces du gouvernement",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261207-on-n-acceptera-des-miettes-les-%C3%A9tudiants-mobilis%C3%A9s-%C3%A0-nanterre-s-indignent-face-aux-annonces-du-gouvernement",
-   "temps": "2026-12-07T23:16:52+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Maisons fissurées : en Charente, des habitants réclament une reconnaissance en catastrophe naturelle - Le Populaire du Centre",
-   "source": "Le Populaire du Centre",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVVp2M3FhNFMzRTJPaVBuOG5SczJ5R3ZTNEg0eXpZMXFQWTNKY3BBcVMtN0EyZms2T0l5X0dKVm5DcS03eUdnU0FoaFVhSk00dzM3VTBHSzhvR2ZtLXBZNm5iSHpiT2VQMEYzNmdNVXJ3aS1QZmYyTFZJTWVfZWZKTlJVVV9sY1VxXzVrN2VLM0djM2V3TXhiUW5uekNaRFpXX0d6MEVBc2NJZmhOckUyZmFnRVFpd0R0ODFPdlVGWi1SdjJpa1FyLTFBNEphWWJreTlMRHo2MjNoUFdvb2ZBbHI4X2Y1TDM1cGN3aGR1ZU1KMUU?oc=5",
-   "temps": "2026-12-07T22:49:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Microsoft à nouveau accusé de permettre à Israël de surveiller massivement les Palestiniens",
-   "source": "AP - Sam Mednick",
-   "url": "https://www.rfi.fr/fr/europe/20261207-microsoft-%C3%A0-nouveau-accus%C3%A9-de-permettre-%C3%A0-isra%C3%ABl-de-surveiller-massivement-les-palestiniens",
-   "temps": "2026-12-07T22:44:09+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Soudan : une guerre oubliée des médias, mais toujours dramatique pour des millions de personnes - Yahoo Actualités",
-   "source": "Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUhjRldGQ2NUYlJYZGNocXA2Ri1nN1JONE42TnVSR08xcm1tMWVMMXozOVRjczJIazZ1OEtmbXF1ZlRKeEVBVVg1amMtOW9LZ0xKNnl1NEpLZHg0eklmOWZFQk50c0xXRWxqaE54XzgxNEs5N1I3dTZjSmpwbTZxZXpWTTN0Y29faVVNSkVDVHFEOGRsUVJFRkl3?oc=5",
-   "temps": "2026-12-07T22:00:32+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Reportage au Soudan : une guerre absente des médias européens - Euronews.com",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUVFTTJBUFRxT0YwbGZGQ0dPNkZzVjVaQ1o4bUR4OHZyWGtfZGxCODVsYWlmVjNGT0FJX2ctcnVBNG1Sbk1GejNxNXZMVDc0dFJRNktELXVleV9xV3lGQmJiemUzQ3NlMkdTNmV5dXlycW5HSEpQdDROWjFUOFlBU2l1ZkRBRC1QeXFSVUkxd29uZjRyZzc1SFpnNFlBYUNXQ2E5RF9sS1pfdlp0a182QnhjajJTOW56V2l0OHoxX2FsNGs?oc=5",
-   "temps": "2026-12-07T22:00:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
-   "temps": "2026-12-07T21:46:12+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Livre sur un marathon en Corée du Nord : le récit d’une journaliste mis en doute, son éditeur défend son authenticité - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOFFNSFllTV9CVEJ1b0ZKRFdRaWZLMkxhaWxLTlpYZ0ttRWswSGkzOE5xNXpKRHdKaGZsUU1NMHQ4THNFM1JfTU05TEw4aUhQMGV1eE4wU3dJUjRyLVY0Z3p2V1JFendZazdZdTlIRUxkNWp4c015TnUyeTdRMnM5eHM0NWo5eWVkNkRvVDVzSldWdTNYaVR4T1M4ekFvSWN3M3FkSHNDSjBqUkIxMmdaMVVTMGZTcldZemZjX2pqUE1sdUNuQld6U3R2bjBwUml4WGxRU0sxWHlBa2E5ZzluemRuNHhsZzBzczhWdG94bHEwT204OVFPaXBfdndvOFZod1FYSHBzbnNpTHQ4SEZEMzhZbDBUWHZIYVB2bHU4RFU?oc=5",
-   "temps": "2026-12-07T21:15:44+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Report du sommet Turquie-Afrique: Ankara n'a pas réussi à réunir les deux parties libyennes",
-   "source": "AP - Marco Longari",
-   "url": "https://www.rfi.fr/fr/afrique/20261207-report-du-sommet-turquie-afrique-ankara-n-a-pas-r%C3%A9ussi-%C3%A0-r%C3%A9unir-les-deux-parties-libyennes",
-   "temps": "2026-12-07T21:04:33+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
-   "temps": "2026-12-07T20:38:16+00:00"
+   "titre": "En Allemagne, l’extrême droite prend le contrôle du Land de Saxe-Anhalt après un vote sous haute tension",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/politique-en-allemagne-l-extreme-droite-prend-le-controle-du-land-de-saxe-anhalt-apres-un-vote-sous-haute-tension_293888",
+   "temps": "2026-12-08T12:22:12+00:00"
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "Un homme meurt en Iran après une intervention de la police pour interrompre une fête mêlant hommes et femmes - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMXNkOGh5MEtjV3BubXN6X0JUWHUycDNaZGMxOTEzRHVzT2p2WXFyMzdFdFJONmhuRm9NR2JERnozLWZCbHlpaWdDUlRhVHVfT1FFRTNTYm5BVnVEdG5VblBpTEhOUHJ6Rmh6cU1yZFU3TFNOeFA5al9xcUg4RWpNYzFVcG94OExnbUI1T0ZfX1RBLXFmXzZRVEpKZ0JoZG9FRy10WWR1M2lEQk52bmdMcFA0Mm1LZEJCZktxb0xyY3g2YXZySk1JczVkNkNSX0ExMlFFT3ZKLTUxVkRMNnZ0TkFLNVl0VzgtTW9GSmtkUm00NUJpcXR0aW9RcU5fUGFMdlBNREJjZEQyOHRhY3VYYw?oc=5",
-   "temps": "2026-12-07T20:12:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le couple Maduro accusé par une ONG d’avoir détourné 36 milliards de dollars",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
-   "temps": "2026-12-07T19:46:54+00:00"
+   "titre": "APPEL À CANDIDATURES CINEMA DOCUMENTAIRE - La France en Iran",
+   "source": "La France en Iran",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iQmVrNFp4dzlDcU53NlBnVExxQnJzc0JuVlpDRUpYdmJDcjU1RTlFMlRUMWRNY3JPM3l6NWkyWEFvRzNYWDh4dkRmSEcxOVVWQXRrMHRqR1BacW5GYm5hNzd2WUJRaktCRFFqYk9mMHhhekp3eDRFem14cw?oc=5",
+   "temps": "2026-12-08T12:16:29+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : les renseignements allemands pourraient transmettre à Kiev les coordonnées de cibles militaires russes - L'Humanité",
-   "source": "L'Humanité",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd0lnT1lKQ2RhWUl0VVp3eGtuOGl5bHZQRVFPcEZtbGFqemg2SkRxRV93bnY0cTA5cFhGN0hTZGkzZmZRdms4UGxPOTFnRGNzV1NvNDZMN21Na3c2MkFnZUU0LUYtOEVJZk54V2ZoZ3p5OUJYZEtqanpqOHI5azU0QXRoNzZqbnhwRXRJVEM1QmQxenFoWlhlazJuWXdHay1sZ0RGcV9sbVpvOE1WRWVDLWlrZnd6QkVWYWlLa0dwZDl1SWhjcDZMcVd0WjhzZXJxVTh0YlpiWjByOGZ6cFhjNmlZT1gtclpBN1lMTUR6aG5TQQ?oc=5",
-   "temps": "2026-12-07T19:39:19+00:00"
+   "titre": "Aider l'Ukraine à frapper des cibles militaires en Russie : ce cap que l'Allemagne serait prête à franchir - L'Express",
+   "source": "L'Express",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM0wxYkhJTUg1Y0lQSHRUWmN5bWhRcXd4bE1veThReDROYm90cWNkSGFRQWxSNWcwRE1sa1ZiZUxSYTVERDd5WXN0RF9UM2VGN1I1YkZUOG5nU2xiaElNTHhLdHByVm9SS1g4RWc1MDVMcGtfQkdPTUpEcHAtc3hiVkVwX0RGV2VIN3FaWEdTV0tCcWVEbk9YZUlWQ2dRUWxYbzF0Sl81RmJlMUxoX1N5QmFGOVU2TlZqcTRNdEMzblBtSUptcFVBOWtTX3ZPR1ZKcnBJTEpia25yRFlpNG1KX1JNVWdEck1CaURXMnY0VQ?oc=5",
+   "temps": "2026-12-08T12:11:24+00:00"
   },
   {
    "cat": "International",
-   "titre": "Au Pérou, inondations et dengue à Piura, malgré les avertissements face à l’ampleur d’El Niño",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/climat-au-perou-inondations-et-dengue-a-piura-malgre-les-avertissements-face-a-l-ampleur-d-el-nino_293334",
-   "temps": "2026-12-07T19:16:27+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "François Heisbourg : face à Trump et à la Chine, l’Europe doit cesser de subir - Regards protestants",
-   "source": "Regards protestants",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazMteXcxMXNXX3FYR0xfZXpJUk1PNm00U0h1MlcwbjBYZUlVT25QQVFnOFgwNUx0N2lGV29KeWltVktmSHNPRW9fTnY4UGFCV0dUNDZ3SXloa1lUdkJ0V2NfcUVtMGlVYVhvQ0pPNGpfNkNHem9XdU53ZEdGN2lNVHFibDRPRWp3TkJKRHc2Y0VrS1I4ZUhSaEY1aDU0RGNhWjIyNWVaN0tLdG1IRm5CVE1PNmVsbzAzV09wdTZpcHdrM2tKMjFIag?oc=5",
-   "temps": "2026-12-07T19:12:14+00:00"
+   "titre": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+   "temps": "2026-12-08T11:54:39+00:00"
   },
   {
    "cat": "International",
-   "titre": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261207-rdc-lib%C3%A9ration-de-13-des-15-fran%C3%A7ais-d%C3%A9tenus-%C3%A0-kolwezi-pour-soup%C3%A7ons-d-activit%C3%A9s-mini%C3%A8res-illicites",
-   "temps": "2026-12-07T18:57:02+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Au Nigeria, la désolation dans les villages cibles d'attaques meurtrières - France 24",
+   "titre": "Côte d’ivoire : Coup de filet contre des « brouteurs » à Abidjan",
    "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZlZ1bGh0SGtuek9hWEhwQUhJUGtsZjQzTHFzT0pUdzc0Wk9Nd1NXNjhMWlVha0Z2YWNQelJLSFdSNThUZ3dEdzVrblBrLUtKdkJydk50VG84WG9oSXdDV21CUGV1S19YbThPZjVYMUxBVVBkSnNXaXNFcU5FN0R0VGkwWUkwcDlsR25WZDhIM3VIakJhS0ZkSmhQWEwtQXNUMlV2emItLW5YRzFRQm90WTFvWnVSWGxTdExFa3U0eFJuRlhlNFI5YWFGbF9UTGVh?oc=5",
-   "temps": "2026-12-07T18:43:33+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-c%C3%B4te-d-ivoire-coup-de-filet-contre-des-brouteurs-%C3%A0-abidjan",
+   "temps": "2026-12-08T11:50:35+00:00"
   },
   {
    "cat": "International",
-   "titre": "Pour répondre à la colère étudiante, Sébastien Lecornu fait des concessions aux lycéens",
+   "titre": "La Nasa dévoile les premiers clichés de son télescope Roman",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman",
+   "temps": "2026-12-08T11:47:44+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L’Union européenne lève plus de 5,2 milliards d’euros sur les marchés obligataires - Entrevue.fr",
+   "source": "Entrevue.fr",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVBYMG1ZZHN1aFJNX0hURHJ3d0ljOGdZb040cjQ0Q01XaFNZd05ia2lGWEJGdXE1NFpERGlraDZTb0tfV2xubVpuWUdYOUFIWFRLMUotM1hTQmNuVFNMMTJNQjUxcUhBWFJvT2pzYWdET2NXWk9PT3UzSm8zeWl6NVFfS250d2JfZlBLbGx3Ny1PVjU0V2FiVXk0V3RlZndkUTRhXy0wdERNSHc?oc=5",
+   "temps": "2026-12-08T11:46:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Allemagne : la Saxe-Anhalt devient le premier Land dirigé par l'extrême droite depuis 1945",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261208-en-saxe-anhalt-l-extr%C3%AAme-droite-allemande-pour-la-premi%C3%A8re-fois-aux-portes-du-pouvoir",
+   "temps": "2026-12-08T11:44:39+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Deux ans après la chute de Bachar El-Assad, une nouvelle Syrie reste à construire",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/politique-pour-repondre-a-la-colere-etudiante-sebastien-lecornu-fait-des-concessions-aux-lyceens_293571",
-   "temps": "2026-12-07T18:41:22+00:00"
+   "url": "https://www.courrierinternational.com/une/une-du-jour-deux-ans-apres-la-chute-de-bachar-el-assad-une-nouvelle-syrie-reste-a-construire_293869",
+   "temps": "2026-12-08T11:42:23+00:00"
   },
   {
    "cat": "International",
-   "titre": "« Les diverses tentatives d’entente des partis d’extrême droite au niveau européen se sont toujours soldées par des échecs »",
+   "titre": "En France, le budget de la Sécurité sociale revient devant les députés ce mardi",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-france-le-budget-de-la-s%C3%A9curit%C3%A9-sociale-revient-devant-les-d%C3%A9put%C3%A9s-ce-mardi",
+   "temps": "2026-12-08T11:39:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Allemagne: l'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945",
+   "temps": "2026-12-08T11:39:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Liban, sept jours de mobilisation pro-Hezbollah font craindre une escalade",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-liban-sept-jours-de-mobilisation-pro-hezbollah-font-craindre-une-escalade",
+   "temps": "2026-12-08T11:36:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le constructeur automobile Renault et le gouvernement calment le jeu sur le projet « Made in Europe », mais des divergences profondes demeurent",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/07/les-diverses-tentatives-d-entente-des-partis-d-extreme-droite-au-niveau-europeen-se-sont-toujours-soldees-par-des-echecs_6819162_823448.html",
-   "temps": "2026-12-07T18:30:00+00:00"
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/le-constructeur-automobile-renault-et-le-gouvernement-calment-le-jeu-sur-le-projet-made-in-europe-mais-des-divergences-profondes-demeurent_6819467_3234.html",
+   "temps": "2026-12-08T11:28:31+00:00"
   },
   {
    "cat": "International",
-   "titre": "Est-ce vraiment la fin de l’ère Nétanyahou en Israël ?",
+   "titre": "Pourquoi les prix de l’immobilier sont en forte baisse en Australie",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/analyse-est-ce-vraiment-la-fin-de-l-ere-netanyahou-en-israel_293338",
-   "temps": "2026-12-07T18:27:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Après son “succès parisien”, tout n’est pas perdu pour Raphaël Glucksmann",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-apres-son-succes-parisien-tout-n-est-pas-perdu-pour-raphael-glucksmann_293347",
-   "temps": "2026-12-07T18:11:42+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
-   "temps": "2026-12-07T18:00:19+00:00"
+   "url": "https://www.courrierinternational.com/article/logement-pourquoi-les-prix-de-l-immobilier-sont-en-forte-baisse-en-australie_293317",
+   "temps": "2026-12-08T11:21:19+00:00"
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "A Gaza, les inondations font des ravages dans les camps de réfugiés - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRnZzLXNZbHRJU0hjYWszall6cFo5SUs0QzUxelA1bWtXNDlleHZvNUNsZTJCRUw3ZzFFX1JPWFRpc19RRTk5OUh5SUR5bG1pWTZwX2E0TGhuZzVpZ3BkWHV3SjI5dGZaTGZZeWNhSWI4VkN1Zjh5cjV6eHhZSW82US14a29QRWdJQjd4VkpvbjBET05KZFh2MVlwX2dJWlR0LU54S3JsaUk3OV90dUZnRkh2NXBTeTU0OWxIYmg0RnEwdlNsZlBaQzlpNlFWQm9YSUxWWXk4RFBmb3lHQ0d0aTNRRVZPdHdOOVJ1bQ?oc=5",
-   "temps": "2026-12-07T17:56:41+00:00"
+   "titre": "LIVE BLOG | Le rabbin Dov Lando autorise le Judaïsme unifié de la Torah à poursuivre les négociations avec Eisenkot - i24NEWS",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQX1luTWxFYnM0bklrTFJlMDF3MlFtQlpyQVFuYl91Nm9takhBUGNtekE5NkFYakF6TW8wT01Scy1Rc1FCckVMSHNwOWRBTVViemxlbHZ6RXpoTzF3YmszQll5dktfSkpxQzBPMkZWaTdMYVJ3SWV1SlVTN0FpTHdNVEZvcl9pOTNUNi1pdDBfcDZ1Ry1xX3ZsNk9rMGQ5MUNzOWdOYUJJd2hNZTZpaDFSZUJmRm9XQzN1OTZZcUFtNC1KYzV5WmZRd2xmSWdhcWx2TFhrVnRzRmZFaFJDX3RUcXVtYk45MEhDeVZWMkJjODR0dXUtOGdBRER6Q19GQ3cwbnc?oc=5",
+   "temps": "2026-12-08T11:20:02+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "La guerre américaine en Iran, neuf mois d'enlisement sans issue stratégique avant l'arrivée des démocrates au pouvoir - Le Temps",
+   "source": "Le Temps",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR3hrMHZYRjk5TlVyR01lRUFZS3F0OXlGb1pvNUFUZVFud2d0YnpxWGMwVEkyaHMxNHVUMzNvcVBHOGx1MmJOOEg0Z0VlODNLeXVzeWF2TW5pUVR1YmRrcWhyanlKUFFiRGhydXlseUpKUjk4OU5jOHRpZ2otRjBublFOWmlvanQwNktGWEkzN21wYzMyZGZ3TWM0MXZiQmFrcEJqUnBrNG1PWGkwdVphOU54bnpyVDE5bVlCOE5VdS1QQnpnS0Vnc19HSWpPdHY1bGdBa2o2VTg5TnVfd0c5b19sREdHMm4ycjZqei1n?oc=5",
+   "temps": "2026-12-08T11:15:05+00:00"
   },
   {
    "cat": "International",
-   "titre": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable",
-   "temps": "2026-12-07T17:54:26+00:00"
+   "titre": "20 ans d’actualité internationale : plongée dans les coulisses de France 24",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-20-ans-d-actualit%C3%A9-internationale-plong%C3%A9e-dans-les-coulisses-de-france-24",
+   "temps": "2026-12-08T11:10:56+00:00"
   },
   {
    "cat": "International",
-   "titre": "Slovénie : Janez Jansa essuie un revers cinglant avec le rejet d’une série de réformes par référendum",
+   "titre": "En Corée du Sud, de jeunes adultes rémunérés par leurs parents pour s’occuper de leur foyer",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/politique-slovenie-le-rejet-de-la-reforme-de-la-protection-sociale-un-camouflet-pour-janez-jansa_293506",
-   "temps": "2026-12-07T17:49:36+00:00"
+   "url": "https://www.courrierinternational.com/article/societe-en-coree-du-sud-de-jeunes-adultes-remuneres-par-leurs-parents-pour-s-occuper-de-leur-foyer_293703",
+   "temps": "2026-12-08T11:09:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’AfD échoue à prendre la tête de la Saxe-Anhalt au premier tour",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-%C3%A9choue-%C3%A0-prendre-la-t%C3%AAte-de-la-saxe-anhalt-au-premier-tour",
+   "temps": "2026-12-08T11:04:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les milliardaires, l'État et Dieu : l'ère du \"capitalisme d'influence\" ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261208-les-milliardaires-l-%C3%A9tat-et-dieu-l-%C3%A8re-du-capitalisme-d-influence",
+   "temps": "2026-12-08T11:04:10+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Nigeria : l’excédent commercial recule de 24 % à 7 milliards $ au troisième trimestre 2026 - AGENCE ECOFIN",
+   "source": "AGENCE ECOFIN",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejJlc2hGbWZJOFZVSlpsUkQwZktUQzFMY2JXbHlxYWNhUUNDZVRNQlRqWjktc0VhVXdqQjhyRWRVVm0yMlViX1dNUDM4Wmo5dko4VlZFdllSUV9FVlFUNUMyUW5WZ0o1X3g0cnBJOEZnNXNYSlBHUmVSSlRCWGlRVFNSN0laMmNYb2ZXaUxjczF3ZFB5YU90OWt1S0w1OURSVmVnZ2tsVnBlT3gwSzVNRS1JUjhfeE93Z2VLejZ4ME9oTTlEUEwxdjBabnVWSnZpUFE?oc=5",
+   "temps": "2026-12-08T11:02:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les hommes hétéros et le grand tabou de l’accolade",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/societe-les-hommes-heteros-et-le-grand-tabou-de-l-accolade_237042_1",
+   "temps": "2026-12-08T10:49:25+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "A Zhuhai, la Chine veut s’imposer comme une puissance des airs - l'Opinion",
+   "source": "l'Opinion",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXB3dU9xZGNqV2VBdHh2aDctalZpTVlDbk9xcHZUY3g3bXJBZEp5YUVhRzZvSU5USkd5QXdYbFpKY2dOSWZHeGd2bkluQnd0RUliV2FETUdTVl9QY0xSSzN3WXRrMF9BWWF1Vm9sRGNqanVHUjg4blFMVXBYTEdES09YQWZfTUloSVZncVVvRlcxa2pOYURMNzlyRWZFOEk?oc=5",
+   "temps": "2026-12-08T10:45:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Europe : un sondage révèle que 74% des Européens croit en l'Union",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-europe-un-sondage-r%C3%A9v%C3%A8le-que-74-des-europ%C3%A9ens-croit-en-l-union",
+   "temps": "2026-12-08T10:35:17+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Syrie : retour en images sur l’offensive éclair des rebelles, de la prise d’Alep jusqu’à l’entrée dans Damas",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/video/2026/12/08/recit-video-comment-les-rebelles-ont-renverse-le-regime-de-bachar-al-assad_6438659_3211.html",
+   "temps": "2026-12-08T10:33:35+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La Syrie d'Ahmed al-Charaa face au défi de l'unité et de la pauvreté",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-la-syrie-d-ahmed-al-charaa-face-au-d%C3%A9fi-de-l-unit%C3%A9-et-de-la-pauvret%C3%A9",
+   "temps": "2026-12-08T10:30:57+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Corée du Sud, des entreprises \"ressuscitent\" les morts grâce à l'IA",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261208-en-cor%C3%A9e-du-sud-des-entreprises-ressuscitent-les-morts-gr%C3%A2ce-%C3%A0-l-ia",
+   "temps": "2026-12-08T10:30:32+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Focus - En Corée du Sud, des entreprises \"ressuscitent\" les morts grâce à l'IA - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVU3QUdmSnRqTTl2MTFYRHREZVo3T1dIN2JHaGViX0FFU2Fzd0ZoSTF0dHp3dE1qNHItNGs3bnhmZkRybnhHdjJ5NC1yd2JJa0lRU0FKUlFlbmpHdGVvSm9EUVFqXzRWZHNmNHpiM2JVYk1OS195TTNhcnBkOFRpTE5CcVlGd1NxVUEtRVhzRk5KVlRGQVBEUTN6MlBwTUItTjFXcG94S2VKbHNfVm1pa0tDeFlFekVtMl9zNnp6TEtLbkptdGhtZTdwem9LTDc4VDBQSkRWUQ?oc=5",
+   "temps": "2026-12-08T10:30:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La Nasa dévoile des images inédites prises à 1,5 million de kilomètres de la Terre",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-la-nasa-d%C3%A9voile-des-images-in%C3%A9dites-prises-%C3%A0-1-5-million-de-kilom%C3%A8tres-de-la-terre",
+   "temps": "2026-12-08T10:25:57+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html",
+   "temps": "2026-12-08T10:21:54+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "« L’augmentation des dépenses militaires en Europe, encouragée par Donald Trump, profite avant tout aux entreprises du continent, ce qui n’était pas le but recherché par la Maison Blanche »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/l-augmentation-des-depenses-militaires-en-europe-encouragee-par-donald-trump-profite-avant-tout-aux-entreprises-du-continent-ce-qui-n-etait-pas-le-but-recherche-par-la-maison-blanche_6819454_3234.html",
+   "temps": "2026-12-08T10:03:29+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Services de cloud : l’Union européenne impose des obligations renforcées à Amazon et Microsoft pour éviter des abus",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/08/services-de-cloud-l-union-europeenne-impose-des-obligations-renforcees-a-amazon-et-microsoft-pour-eviter-des-abus_6819453_4408996.html",
+   "temps": "2026-12-08T10:02:44+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "La Fédération allemande de l’industrie mécanique (VDMA) appelle l’Union européenne (UE) à renforcer les restrictions visant les fournisseurs éoliens « à haut risque - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRDZ6OFRZa1RfTGh6elZpN09NM1l6c3gxZ3BVTmZkbEdFbmlPeGg0Mkp0ZVlCT3NaTzlkbU1Fc0NScmt5YjE0U3FFN21IbDFlMjBINUliYlVmZTRrdWE2SWw5RU96WWtzUWtUMWw2TklPVlV3a0xlcU5BX0FGZzdXOV81QzhkUDRzTm1ab2E0b1JXTHZxVkhHdlFWX09Ka0puYjNPcVVrZ2dHWDNXeFBBd2JVRnotRG14WW9PZWdySDFkYlBabTJsVU0yLVM2ZTNjbmxsS1FhM21WelkxTFZOWV83dXJXVW9qNWc?oc=5",
+   "temps": "2026-12-08T10:01:51+00:00"
+  },
+  {
+   "cat": "Conflits",
+   "titre": "Pour la première fois, les Nations Unies ont adopté une résolution protégeant les installations médicales en période de conflit armé. - Vietnam.vn",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVpKbXdPeENtSmlZMm1NcS1CenBURWpORVVxTVl0Zk5Yc0luVGFiQmFmMnRKT3haMmdmR3FLYXJZVGE5elQ4M2ZwYmFkc2s4RkZjYXhLd251ZVZIazBHZVhKX0tGUzNtdFhQWllhQmVHb19jOGZoWDJ0MXFmdk9Lb0J4NFRaSjlYeWUwRE9iQUNPWDVZeWRJWHgySnJCZGdJNk9nTVljLTNJa0l5NF9v?oc=5",
+   "temps": "2026-12-08T09:38:23+00:00"
   },
   {
    "cat": "Amériques",
-   "titre": "Mama Shelter fait ses premiers pas en Amérique latine et prépare son arrivée au lac de Côme - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOWtLbjlDVEgwenJ6NXliZ1gxOVhKZmlLay0xc3lsNl9kaVBvdW1JTEY4T2Q4N21ySDkwdzJvRk1OQzlGMGtJOGhETXNsUFFNeGVXM1Y0WERxbTBHaDk0SEZRbGtaUTM1QVhZMklWNDd5SWlrN2RuWHZnbmJFejlYZ1otNkI0UkhCNXhYTWtMUVA3SmN5dmdEU21KVjhON0RwR3FLbUlrWVhZUklDcWpfdXJHTHlrc2xEOW84ZjhVRVNxZDJ6RFFkX1l2MDNqTEI0MURHVUdn?oc=5",
-   "temps": "2026-12-07T17:43:35+00:00"
+   "titre": "BTP : cap sur l'Amérique du Sud pour les géants européens - Les Echos",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmhHVS1icDlNX1hIQnJUT1luZzRZcV9oTk4wYmtLSTRtNHJoSzFNMjlZTk5YdWZUdUM3WkxsOXVSRWsyUkZoOG5MSXRBcGhnWGgzZk1NTllSdzUxSHdaQUtwOE1TTGpoOFB5RDQ3SGhwZl9aOG0zaF9OQkRVOHd4bDNVUTdCZ3p4N3IteUtQM3E2dVl3YmpocW1sWkpLbXFLT0pmYTlGZFRqVnJ3VDI3SUwzNUtBQ0E4aTFvbA?oc=5",
+   "temps": "2026-12-08T09:30:09+00:00"
   },
   {
    "cat": "International",
-   "titre": "Opération Baleine : l’Ukraine annonce avoir gagné du terrain avec sa nouvelle contre-offensive",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/guerre-operation-baleine-l-ukraine-annonce-avoir-gagne-du-terrain-avec-sa-nouvelle-contre-offensive_293538",
-   "temps": "2026-12-07T17:32:19+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Royaume-Uni : ces députés qui s’opposent à un rapprochement avec l’Union européenne - l'Opinion",
-   "source": "l'Opinion",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGZnTktTU3NuTmtHNEtWRTltWHNtSVRHZ1MtTV9VLUFMcmRPLXUySWotRGg2dGhrZkc0WFRRWVZ2OWRDUXhSUmM1ejFMdks2dURPd1UxbDZVLTBvMERTRXhuYmdNOEZZUmxxNHNJencxRG1NTkFMTkVaNE1wanpjTnRMY0laOUttUmpINWpKMnpKYVFmSVgxR19NVU9jWlp1c3VlVVBkaTYyWjZpVUZWSEc1TjFpbVlz?oc=5",
-   "temps": "2026-12-07T17:30:00+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Élections générales au Nigéria: «La tâche de préparation est énorme et les appréhensions perdurent» - RFI",
+   "titre": "La Chine veut prévenir les risques de dépendance émotionnelle aux robots de compagnie",
    "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPa2lYQWZOMmctLXNBaUxiMmtydGdYYjd3cm1yVktUQmxJZVlFR294Wk53VnJCYVpRaFF4SVlCZE4zWEo4djZQMDlfM0s2MnVvZXhjekVmU0lSTENsWkhJekt0VEpaUWQtWEZ1OUdWazBlU1BGM000Y1kzZEFMQmJLQnpSaHM0QjVmZWxMQklTYng5ejgyZkctbW16TE5DZ2tuVG5LeXd6SHVBQ3YxTGV1TW9MQzNQQTdIVzU4WF9zM0lnZ0h1Z2hMdGcwQllqRWtIQWJXVDFPeEcwLUltZUVlYjc5R0FkOVpjRXdCU0FJQnNqTU5SWTFYX24zODhQa2E4eVFaR0RZZTlLQ1RGd2lDeng0NjdGUnZxczJsdzI0aUtaWnROM25pZQ?oc=5",
-   "temps": "2026-12-07T17:11:35+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Sécheresse : 17 communes de la Meuse reconnues en état de catastrophe naturelle, voici lesquelles - Actu.fr",
-   "source": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRC1ieWFKVV9IcjRncXFHM2ViZlYzZ0UzVC1FUkdadjdHV2xpR2JaOUVNRlF3MWJ2dm1IU2ZLZEdSYlF5VWF6X0JaMmZTYUdRZGZRUVVaTmRFazBGal80cC1uai10UjJ2YkY0d0hibU56UXBlNldicE9meU5qNEIwWEFtRGx1aktXUlhPdVVuQnFwekxyWldJakVBSXdTWlNidGZQV0c4VnA3MmxoWlBGRVFFWFJ4OTNFOTZ5QnI1TUphTGdRdEx2ZTVfUm4?oc=5",
-   "temps": "2026-12-07T17:05:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Mouvement lycéen en France: le gouvernement annonce 60 000 nouvelles places d'étudiants et 100 000 nouveaux boursiers",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261207-mouvement-lyc%C3%A9en-en-france-le-gouvernement-annonce-60-000-nouvelles-places-d-%C3%A9tudiants-et-100-000-nouveaux-boursiers",
-   "temps": "2026-12-07T16:56:46+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Israël, le gouvernement Eisenkot à l’épreuve avant même son investiture",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-de-tel-aviv-en-israel-le-gouvernement-eisenkot-a-l-epreuve-avant-meme-son-investiture_293357",
-   "temps": "2026-12-07T16:52:39+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Commission européenne change les règles de fusions et acquisitions pour favoriser l’émergence de « champions mondiaux »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/la-commission-europeenne-change-les-regles-de-fusions-et-acquisitions-pour-favoriser-l-emergence-de-champions-mondiaux_6819143_3234.html",
-   "temps": "2026-12-07T16:48:57+00:00"
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261208-la-chine-veut-pr%C3%A9venir-les-risques-de-d%C3%A9pendance-%C3%A9motionnelle-aux-robots-de-compagnie",
+   "temps": "2026-12-08T09:26:42+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "Comment la découverte de neuf dents fossilisées en Chine bouleverse nos connaissances sur Homo erectus - L'Humanité",
-   "source": "L'Humanité",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUmFuM0dfZmtjV1Q1NlpNcVZtVEV2QXlpOVRyRHF3ams5cTJGNzJ0OFpvaGlFQ29EOWh5X2NjOG5UNVlYY3dVelVYeDdNY1ZiZUhDN1ZjRFZZeEQzbnU5MUxFeFdxS0poN0Nlb0tsYk1uZzM3cWluNjBnTG0yRmUxU3ZmeGJnX19tdHVhaWZyWFk0N1UxSWlCRVVpZFBUN0tyNDVoUEt4dnk2SGZVbVlSRHVQOGU0d29sbVFsdHUtSnRWdC1rX0xrZVIzZ3FKVEVXcTV6RkpfRGFGSG50aWUtcw?oc=5",
-   "temps": "2026-12-07T16:39:52+00:00"
+   "titre": "La Chine veut prévenir les risques de dépendance émotionnelle aux robots de compagnie - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR2N5YkpObzU0cktuZGlzSGU0X1ZoYkZ0VXBCOXFvLVNNODNPR3BwbXBXQ2pTZlRWelVhYXJKbDZtTXdaQWk4Y3IxbGZCZ3NLX3F1alRLaTEzZHptY0dQeFZyenhfMy11M1dKYVZxRl9LWVZzNnducnA4Wno5SVNMYXJQWVNxa1JqSVR1XzNGZFNFREphUWhnVkZENU8yUDVseG8xNU1HSm1faWxhb2pGYnp4RUhkVjdSTzZsNGxZS25qSm1hOFlpOWRaekRjRGZSTUlKMzUxYmJsLVJPdUlJ?oc=5",
+   "temps": "2026-12-08T09:26:42+00:00"
   },
   {
    "cat": "International",
-   "titre": "Une décision “inédite” : au Japon, la justice reconnaît un mariage homosexuel célébré en France",
+   "titre": "L’astrologie 2.0 fait fureur en Inde : “Ces applications nous rendent accros”",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/societe-une-decision-inedite-au-japon-la-justice-reconnait-un-mariage-homosexuel-celebre-en-france_293345",
-   "temps": "2026-12-07T16:36:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Notre-Dame de Paris dévoile ses nouveaux vitraux “aussi vibrants que vivants”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/patrimoine-notre-dame-de-paris-devoile-ses-nouveaux-vitraux-aussi-vibrants-que-vivants_293439",
-   "temps": "2026-12-07T16:30:04+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/07/en-ethiopie-l-echec-de-l-offensive-rebelle-renforce-le-pouvoir-du-premier-ministre-abiy-ahmed_6819141_3212.html",
-   "temps": "2026-12-07T16:30:00+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Un milliard de dollars malgré les sanctions : comment l’Iran passe entre les mailles du blocus américain - Le Point",
-   "source": "Le Point",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV25Fc3lrUGY0M1ZoNFN6T09PbFpxMjR4Rlhwa1UwZTdQMjdBQ25oTUpRWGQ4b2tQQ3pVUWpPQVdSSWhQa3hKWWpRb2ZiQWdGVDFEaDRYXzZQcXZUVmxIM0Zfb0dJalhnR0haRmxFc3ExdG1tZ0hVcFVLZFBSeEZXMlVrcEMzWWdYOTl1cUs2UnZvWG1SbVotSjhSR2xPa1ItcG43YjhoYWVnX1lIM2VqT1BDaHVXSFdfdXpTbmV0RXdLdGZSRTl1d25CZ3ItOEE2MUotWG1mV29VOUhDTHFxdVhB?oc=5",
-   "temps": "2026-12-07T16:30:00+00:00"
+   "url": "https://www.courrierinternational.com/article/societe-l-astrologie-2-0-fait-fureur-en-inde-ces-applications-nous-rendent-accros_293274",
+   "temps": "2026-12-08T09:26:19+00:00"
   },
   {
    "cat": "Europe",
-   "titre": "Muse, l'assistant IA de Meta, arrive dans l'Union européenne - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWZlbHAtRjRUeEhULVlXSTRaQlJWa2o4c2RrQzRiYnlWaXdjbXRYRXBMbkxIdk5NMzc4dU51TDNpckkteUlxTTJRZkdhT29tcW1seVdTRml3VUdXTTRKcEQxUFluYkgtZGF3TTAyRnNaX2FCdEZ5OXI5TkpjeTJQMWRvbWhrcU1Dam41Vk9zSlZnVnJBSXFCZ2pQLVZERDE1OHNGYzBXaEhZbUxURm1iT0g0Uk9nMVU?oc=5",
-   "temps": "2026-12-07T16:25:32+00:00"
+   "titre": "Meta lance Muse dans l’Union européenne via WhatsApp - Brief IA",
+   "source": "Brief IA",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOEU2YVBENGgxeE9RZVRIVTJKM1dNdlRXTG1rRUlndXJvcHF4YTlCM1Rfa2ZabDlLMk5uTkVlV2hZcW5ZV2ZwRGtVV2tpNUMtWnFfenZiaUVEcGtHNWRtdFRVWXkyajc4YTA1OVBwVFlvRmxndGdRTmJfZXExUEdWQUxZSU1QVk5ORHFN?oc=5",
+   "temps": "2026-12-08T09:05:05+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Guerre au Soudan : Human Rights Watch documente la formation et le déploiement de mercenaires colombiens par Abou Dhabi - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORXJWbjZUZS0tYWF5VU1wYl9BWjBsRFJYRHB3QkpKRjR4OGZlYVViNVlhN2FUSEpPVGx0Wkd5QklFZHNXalh0bnJhS2VtTEhRbGdXWExhTjdFMGxPNzF4VnpzWk9ndTBRR0F5bXNCbnJXdjFBVnE5SldKUXd2RFdwLXl5TTE3ckI5MlhqYngtQjNveXhqQi1oQWVWVW4ycEhqVXg1X2hjOUVDS3RFaE1WQ09uZUdPd25LUHhtLUlSNGZWSlo5cDFkOGl1TWNXU1Z0ZUNZLTlRM2FvTkpIaGlsNGs4akN1R2lkRllmeWZ4VzJpUWhXRy0tRGZEWlc2bzlyTk5tbXB0cktaaUZTdnlJSlJFTGxQTWp2bF95Rk5SVFZnR1lOcEVDS0l3?oc=5",
+   "temps": "2026-12-08T09:04:33+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Doué-en-Anjou. L’état de catastrophe naturelle reconnu après les mouvements de terrain de mars 2024 - Saumur Kiosque",
+   "source": "Saumur Kiosque",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMEtEZnY0Q3NubDJZc2RGbjBETS0tOHlzWFR1SWpfT3YySjdmM0R4cUFBdkJvYmh4QXFpLWdta3RmTXNtRmQtQTlQY2pqa0xTd040bmFTa25Ra0FGNm9lb0FEcFVWQ0luY215Mm9jZTlZNDl6Wm9vQW1CWEdVMUxseldEd0hLUnNtU3QyRG52aXJUUGZIYS10MjJoMTJCY01RWkVwRFM4cldVdkI2bFlUc3dmWWNyRFpkMWN3TEJOVTBTNEVmTXE5UFhGd3hxb0w3ZlVVeW5QRHpJV0FLanVBMTQtMFA?oc=5",
+   "temps": "2026-12-08T09:01:26+00:00"
   },
   {
    "cat": "International",
-   "titre": "Des humains ont transporté des wallabys d’île en île il y a 42 000 ans",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/une/une-du-jour-des-humains-ont-transporte-des-wallabys-d-ile-en-ile-il-y-a-42-000-ans_293337",
-   "temps": "2026-12-07T16:23:06+00:00"
+   "titre": "Neuf mois de prison avec sursis requis pour « apologie du terrorisme » contre Omar Alsoumi, cofondateur et porte-parole d’Urgence Palestine",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/08/neuf-mois-de-prison-avec-sursis-requis-pour-apologie-du-terrorisme-contre-omar-alsoumi-cofondateur-et-porte-parole-d-urgence-palestine_6819445_3224.html",
+   "temps": "2026-12-08T09:00:39+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Des cinéastes d’Asie du Sud-Est confrontent leurs « fantômes », issus des traumas de l’histoire, dans une rétrospective à Paris",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/08/des-cineastes-d-asie-du-sud-est-confrontent-leurs-fantomes-issus-des-traumas-de-l-histoire-dans-une-retrospective-a-paris_6819444_3246.html",
+   "temps": "2026-12-08T09:00:16+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "« L’Amérique fait le deuil de Warren Buffett comme la France célébrerait le père Grandet, le personnage de Balzac »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-amerique-fait-le-deuil-de-warren-buffett-comme-la-france-celebrerait-le-pere-grandet-le-personnage-de-balzac_6819443_3232.html",
+   "temps": "2026-12-08T09:00:14+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : les frappes russes touchent les infrastructures vitales de Kiev",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html",
+   "temps": "2026-12-08T09:00:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : une coalition de pays européens promet 100 millions d’euros d’aide à l’Ukraine pour sa protection civile",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-volodymyr-zelensky-en-visite-en-finlande-londres-confirme-une-nouvelle-livraison-de-missiles-storm-shadow_6818765_3210.html",
+   "temps": "2026-12-08T08:56:55+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Anthropic est prêt à ralentir le développement si la Chine joue le même jeu: Pékin se dit favorable à un cadre de gouvernance mondiale pour que \"l'IA demeure sûre, fiable et sous contrôle\" - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPcFN5STZTeGRsUjZ0eFBPdmZ5UWkwSDRrdDJGUllyX2FWQUdyeEkxV0RfWjdQTnVESFhieWhWeVIzSHJvdlpNMjJSZ2MzQS1udmRCMWdxREpXQnVrTGRiWm15eGd0YW5sVjdnbzh4MWtLR1RiOEIxS253ZGZYakpJVDcyVlI5YWQyUGtxVEtzeTNfN1UtcDJ6TkZIXzdaLVgzOXNYN3IyWDY0RDdzME5zc01RT3R2Wk91dWxXVEJmcml1VzN2d2RUSTFUbkFneTdNZFgxMUVYRDJSakhTdkJJdVlEUkRnOWxRb01aZk03Um5zcTJabXJnY1VCTVZMdk8zNWZfVXV6al9mOE9LU2lFdVdpRlVPOTRoV1gtUXlOVGswSWlMV1FtNHl3T0RXRndYVnd3S3pUb0MtSWxjZ0JrWTRyekZoS1dqOHJJSE5uZkNTNi12NHozWmpGbUJDdVA1bDV4b1BMcjB4WXNuT1VoVkl3VjQ?oc=5",
+   "temps": "2026-12-08T08:56:51+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "La Chine appelle à un cadre mondial de régulation pour la sécurité de l’IA - Yahoo Actualités",
+   "source": "Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXVtUnFCdWczUGxHRmM2VXF2Ym82Uk4wSU5KbmhWd1oxMWtNM3JGZ1VhZFNIOVhWRXNBdDluRU9EeWZuNGNTeF92dGprWFVaaGpoX3ZyNGhPOUJhUlpTdVAzWEd3bWxUeTFxTV9zeW9udTZCNERSc1QyUGU2VzhRZA?oc=5",
+   "temps": "2026-12-08T08:31:53+00:00"
   }
  ],
- "avertissements": []
+ "avertissements": [
+  "GDACS"
+ ]
 }
