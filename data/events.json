@@ -1,53 +1,209 @@
 {
- "updated_at": "2026-12-14T06:47:34+00:00",
+ "updated_at": "2026-12-15T02:51:01+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Présidentielle en France: en meeting en Martinique, Jean-Luc Mélenchon charge son rival David Lisnard",
+   "titre": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-14T06:47:34+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-15T02:51:01+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-en-meeting-en-martinique-jean-luc-m%C3%A9lenchon-charge-son-rival-david-lisnard",
-   "source": "RFI"
+   "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Gaza : sept morts dans de nouvelles frappes israéliennes, huit pays à majorité musulmane condamnent - Le Figaro",
+   "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.4,
-   "lon": 34.4,
-   "temps": "2026-12-14T06:47:34+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-15T02:51:01+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcjMwWDUtQkJnQ0hwQ2dROGZGMG5KeUtLbWMxOUdhSEhlUXUydXFvM1BCb3FtU3NwQ0lsN3dtNmVqdl92anlhLWp5RVZJSzl5OWQ5YmVHMzhqQUp2bnlqTXdaQUVzSjhuOVZnc2M3bFNudkxZQy1GQlc1Zk9nTjQyRC1LMEQ2SGQyMXVYa2Z1SzJwRWlBZEo3TEZUY1dEQVNuamJHUktxMnB4N0IwWC04TWRNVnpGN251cW5aaThSNE54ZUFZcDNrcHVzcDNVNW0wRk5ia0luVFY4M00?oc=5",
-   "source": "Le Figaro"
+   "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+   "source": "RFI"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Guerre en Ukraine : « en 2026, se réunir autour d’un arbre de Noël est devenu dangereux »",
+   "titre": "\"Une perte de temps\": la guerre en Iran n’a pas affaibli son programme nucléaire, affirme le chef de l’AIEA - magazine GEO",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-14T06:47:34+00:00",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-15T02:51:01+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/article/2026/12/14/guerre-en-ukraine-en-2026-se-reunir-autour-d-un-arbre-de-noel-est-devenu-dangereux_6821522_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3ZxSmwtTzZ2MDV0LXBTOTJDYjJYOXNxZmRReEFudGw1QWdhRGF5bTIxMElEMWw5V3FHZTc2Y2pwaFBHUUprTmRUVE9vNXRscVBaNWY0ZnhYeTd0SEU0VEpndm11NlBfTGN2YmdXQ09UMHJkTHdPNG02b0VtSnlFT2dlOWtSYVEzVGlrdEQ1eUcxbDhRWHpNMHBfVVRsTkdQdnJvRkFPSGhtN0lLYXY1ajVXV2twcXUtRmFPUXppV1ozRjNjLW5oaVRSZ0VCWUlGaUVzcG5yQQ?oc=5",
+   "source": "magazine GEO"
   },
   {
-   "id": "politique-3",
-   "cat": "politique",
-   "titre": "Poutine au G20, séisme en Chine, présidentielle 2027, mort de l’acteur Lee Majors : les informations de la nuit - Courrier international",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 35.9,
-   "lon": 104.2,
-   "temps": "2026-12-14T06:47:34+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcVJHV1AwMlFScFd3aThqYTg3cnVKelpUTDRvR3Fwb0tZYXFXRlNwUzhpNWJiM3dMMUJ0WkgtTTJjby1mbXdVSUNiZHlMb0VFXzB0eWpjSThBcjJfRTRfWmVRSjFER0pvbm9CRjdXUFJ6cU5VSVgxYWNvNURpT3dfcHJtaFZud3BmOC1aVDFkbFhRNHBMWnFjSTRxOXhmQmFPUXVoR2RYNkpadE1VSDZmcDNaRXRhbHRXWEZKQ05ONW14WWJXX01XYnFWUFJxeHVRQ0NUVEsydXlreEhPbElrZm1DRDFQVi1vakhWODFFdWlJWVpiS3dXdURHalk1TkprNVJBSGYxSV9wWElLdWk1SU9R?oc=5",
-   "source": "Courrier international"
+   "id": "usgs-us7000u694",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "14 km au ouest de Sarangani, Philippines",
+   "lat": 5.4061,
+   "lon": 125.3333,
+   "temps": "2026-12-15T02:25:40.376000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u693",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "161 km au est-sud-est de Taira, Japan",
+   "lat": 26.1751,
+   "lon": 129.6835,
+   "temps": "2026-12-15T02:19:59.892000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u67d",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "271 km au est-sud-est de Attu Station, Alaska",
+   "lat": 51.6492,
+   "lon": 176.6571,
+   "temps": "2026-12-14T21:54:24.490000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67d",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u66z",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "Mid-Indian Ridge",
+   "lat": -28.6303,
+   "lon": 74.1408,
+   "temps": "2026-12-14T21:03:25.171000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u66t",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "east of the Kuril Islands",
+   "lat": 44.1877,
+   "lon": 152.7548,
+   "temps": "2026-12-14T20:42:22.966000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u64m",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "Mariana Islands region",
+   "lat": 19.6776,
+   "lon": 146.1037,
+   "temps": "2026-12-14T16:20:51.525000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u64g",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,2",
+   "resume": "103 km au sud-est de Vilyuchinsk, Russia",
+   "lat": 52.29,
+   "lon": 159.5108,
+   "temps": "2026-12-14T14:53:24.640000+00:00",
+   "gravite": 5.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u642",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "31 km au nord-nord-ouest de Bima, Indonesia",
+   "lat": -8.2103,
+   "lon": 118.5908,
+   "temps": "2026-12-14T11:06:45.530000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u63y",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,7",
+   "resume": "46 km au est-nord-est de Ossora, Russia",
+   "lat": 59.4069,
+   "lon": 163.8266,
+   "temps": "2026-12-14T10:08:23.499000+00:00",
+   "gravite": 5.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u63t",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "Carlsberg Ridge",
+   "lat": 0.3862,
+   "lon": 67.2315,
+   "temps": "2026-12-14T09:00:38.951000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u63r",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "211 km au sud-sud-est de Tateyama, Japan",
+   "lat": 33.2576,
+   "lon": 140.8369,
+   "temps": "2026-12-14T08:56:37.070000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u63p",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "45 km au ouest de San Agustín de Valle Fértil, Argentina",
+   "lat": -30.6321,
+   "lon": -67.9471,
+   "temps": "2026-12-14T08:49:49.409000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u63h",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "98 km au nord-ouest de Amagi, Japan",
+   "lat": 28.3407,
+   "lon": 128.0916,
+   "temps": "2026-12-14T07:01:52.067000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u63f",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "236 km au est de Inhambane, Mozambique",
+   "lat": -23.9656,
+   "lon": 37.7045,
+   "temps": "2026-12-14T06:41:29.746000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u639",
@@ -74,534 +230,354 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u62m",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,2",
-   "resume": "77 km au est-nord-est de Hihifo, Tonga",
-   "lat": -15.6923,
-   "lon": -173.1255,
-   "temps": "2026-12-14T02:09:23.581000+00:00",
-   "gravite": 5.2,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u61z",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,2",
-   "resume": "5 km au est-sud-est de Santa Catarina Roatina, Mexico",
-   "lat": 16.2543,
-   "lon": -96.4709,
-   "temps": "2026-12-13T22:09:50.202000+00:00",
-   "gravite": 5.2,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u61x",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "21 km au est-nord-est de Bagacay, Philippines",
-   "lat": 13.0392,
-   "lon": 124.3263,
-   "temps": "2026-12-13T22:03:37.115000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u61t",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,4",
-   "resume": "73 km au est-nord-est de Dingxi, China",
-   "lat": 35.8443,
-   "lon": 105.3684,
-   "temps": "2026-12-13T21:13:20.947000+00:00",
-   "gravite": 5.4,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u61d",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,4",
-   "resume": "266 km au est-sud-est de Attu Station, Alaska",
-   "lat": 51.7446,
-   "lon": 176.6626,
-   "temps": "2026-12-13T19:45:44.514000+00:00",
-   "gravite": 5.4,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u616",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,1",
-   "resume": "144 km au est-sud-est de Kimbe, Papua New Guinea",
-   "lat": -6.1878,
-   "lon": 151.2795,
-   "temps": "2026-12-13T18:15:12.991000+00:00",
-   "gravite": 5.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u612",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "150 km au ouest de Houma, Tonga",
-   "lat": -21.2741,
-   "lon": -176.7433,
-   "temps": "2026-12-13T17:13:02.362000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u611",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "19 km au ouest-nord-ouest de Ōtsuchi, Japan",
-   "lat": 39.4607,
-   "lon": 141.7133,
-   "temps": "2026-12-13T16:53:55.190000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u60k",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "43 km au nord-nord-ouest de Malfa, Italy",
-   "lat": 38.9154,
-   "lon": 14.5833,
-   "temps": "2026-12-13T13:27:12.235000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u60h",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "253 km au nord-nord-est de Lospalos, Timor Leste",
-   "lat": -6.5506,
-   "lon": 128.169,
-   "temps": "2026-12-13T13:06:26.617000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u609",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "24 km au ouest-sud-ouest de Ovalle, Chile",
-   "lat": -30.6675,
-   "lon": -71.4399,
-   "temps": "2026-12-13T12:41:11.745000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u5zs",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "110 km au sud-ouest de Brisas Barra de Suchiate, Mexico",
-   "lat": 13.8559,
-   "lon": -92.98,
-   "temps": "2026-12-13T10:34:46.535000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zs",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u5zg",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,0",
-   "resume": "212 km au est-sud-est de Yigo Village, Guam",
-   "lat": 13.0897,
-   "lon": 146.7936,
-   "temps": "2026-12-13T08:55:31.659000+00:00",
-   "gravite": 5.0,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u5za",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,1",
-   "resume": "15 km au sud-ouest de Lata, Solomon Islands",
-   "lat": -10.8235,
-   "lon": 165.6932,
-   "temps": "2026-12-13T08:39:06.191000+00:00",
-   "gravite": 5.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u5z8",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "64 km au sud-ouest de Merizo Village, Guam",
-   "lat": 12.8571,
-   "lon": 144.2507,
-   "temps": "2026-12-13T07:52:48.654000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001356",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Cook Islands",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -10.1,
-   "lon": -165.8,
+   "lat": -10.9,
+   "lon": -165.5,
    "temps": "2026-12-11T18:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=5&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=7&eventtype=TC",
    "source": "GDACS"
   }
  ],
  "news": [
   {
    "cat": "International",
-   "titre": "Présidentielle en France: en meeting en Martinique, Jean-Luc Mélenchon charge son rival David Lisnard",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-en-meeting-en-martinique-jean-luc-m%C3%A9lenchon-charge-son-rival-david-lisnard",
-   "temps": "2026-12-14T06:38:39+00:00"
+   "titre": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html",
+   "temps": "2026-12-15T02:36:19+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "« Les relations entre la Chine et l’Europe se trouvent à un moment crucial » : Xi met la pression sur l’UE lors d’un échange avec Macron - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQaS1JS1hpbVBTam93bE1pRXllLTEtLTY4SV9WRFlLZGZ4VjU3N0tPaE9tRENVX1VCVWtlMzM2d096ZTFvZ1NZNm1MeUstbGlMY2tKNGl5QldvSEJyMkpJc0JIVGpKa1BKTUliWHlzclhMRkt5T1ZYb0Q2UEtvNTc4Q3RuVGlYVjMyeVdlRVFVRXhSeUZSUE1WSHQ2b3lHN1JDNDlwbFNReU4xTnhmMDVoUko2ME9WSXJXUWkydW41cGZaWmtnUFpZVkZGVUFQdXNKYW5EOUJqLVc3bnpQSmswa1docWhsNjRpVi12WFhEZkNxb0JGWXRVU2lwS3NQMlZvX2tTaDJxY21YOEthZTdadEFpUkFON29JWVF1WVNpWDY4QjI1cXpJWXRERTB2QXVoVFg4?oc=5",
+   "temps": "2026-12-15T02:08:15+00:00"
   },
   {
    "cat": "International",
-   "titre": "Pasqual Maragall, ancien président de la Catalogne et maire de Barcelone lors des JO de 1992, est mort",
+   "titre": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+   "temps": "2026-12-15T02:05:07+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYzhDd3NXR2xFVTdvUUNuY01DRUlSVXk2bVY3MUJYMHhTSmx2NkVDZ3JIcXJRS2hMbzJfTkZ1Y2swNmRZdFRUbnhSd3ZnWmxNTTUwc1hySTBfVkVjc1ZPVnFscV9GQzduX0FqamwxOTVSMXVQeTJMc3NzdVBZV1dic1I3ZkpZUUFfMEFKQmk3OWpwWVA0aEd5MEVteXBUVkVaQzd3bTVhYnpLV24tRXdURno4WEcwREtQZnpHZ25KZ1EybHFFVTdKWXBERWxkTl9ESUdxbmN1MFFvNDRpTU02U25PR2VoRm91NW1r?oc=5",
+   "temps": "2026-12-15T02:01:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Birmanie, le « vénérable W » et les prêcheurs de haine sont de retour",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/14/pasqual-maragall-ancien-president-de-la-catalogne-et-maire-de-barcelone-lors-des-jo-de-1992-est-mort_6821524_3210.html",
-   "temps": "2026-12-14T06:37:26+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "ANALYSE – Chrétiens massacrés au Nigeria à l’approche de Noël : Le jihadisme prospère, l’Occident regarde ailleurs - Le Diplomate",
-   "source": "Le Diplomate",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlJPT2Y0R2xqZ2xXUEVqUGJiVEREWFBFVzlPczBvdlpzYmJBbk5KaXQ5dTZsQ0N3RnVoMHNzdTE0WUtNenFzdV9YNlNEWU53ejUtOEZSdzFJQ1ctYWlId3p0MGFuMWozOEdOZUVrVlhqQ29LaVBRUUR1alF3Y0JfX0xZcks?oc=5",
-   "temps": "2026-12-14T06:31:47+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Le Royaume-Uni est-il en voie de revenir dans l’Union Européenne ? - Le Taurillon",
-   "source": "Le Taurillon",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOXE2Q2k0UFJ0TnA4Q0tSY09ZX1RWYklUckliX2hVVjI3RkV5Ni05VnNJNHJLZ0FDaktpdG93NjVKdFlzcFBOWVY1NGZPOE4tSTBGZ0V6SUVXYzJEUGVJTGhIcHFFUVBCQ1k3TVZFWmhJU0U4bzByUHFkM3ZUejQybzJWVng2NEdFTEp6aG85SFhvU0JF?oc=5",
-   "temps": "2026-12-14T06:30:00+00:00"
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/en-birmanie-le-venerable-w-et-les-precheurs-de-haine-sont-de-retour_6821666_3210.html",
+   "temps": "2026-12-15T02:00:08+00:00"
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "Gaza : sept morts dans de nouvelles frappes israéliennes, huit pays à majorité musulmane condamnent - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcjMwWDUtQkJnQ0hwQ2dROGZGMG5KeUtLbWMxOUdhSEhlUXUydXFvM1BCb3FtU3NwQ0lsN3dtNmVqdl92anlhLWp5RVZJSzl5OWQ5YmVHMzhqQUp2bnlqTXdaQUVzSjhuOVZnc2M3bFNudkxZQy1GQlc1Zk9nTjQyRC1LMEQ2SGQyMXVYa2Z1SzJwRWlBZEo3TEZUY1dEQVNuamJHUktxMnB4N0IwWC04TWRNVnpGN251cW5aaThSNE54ZUFZcDNrcHVzcDNVNW0wRk5ia0luVFY4M00?oc=5",
-   "temps": "2026-12-14T06:29:29+00:00"
+   "titre": "Gaza, quatre jours de gouvernement Eisenkot: 31 Palestiniens tués, 88 blessés - Le Club de Mediapart",
+   "source": "Le Club de Mediapart",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcUl3WVpqN3A5NGE2RFJJV1JHM1N6YU1pMGVYSVZxc0w0N3FyRXFia2poWHNvLWplRHVsYWFTSFJDX0taOFh3U2lUWFhyeURNLTd5N2Y5R001b1pPZklMT3RublFzSHhRMnJzalBlNUJkX1kxV1ZycXpiYjJJYTFORm0wT0pCRDFQdm5WXzMybFFXZHZxTFRJRWM1WjBWdk5zN3U5MDBQOGFQSXZFcV9lWXBzTHFxSEx0bFdOVkhscHdxaWM?oc=5",
+   "temps": "2026-12-15T01:24:50+00:00"
   },
   {
    "cat": "International",
-   "titre": "Groupe Bolloré en Afrique: «L'empire médiatique, c'est vraiment le cœur aujourd'hui»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261214-groupe-bollor%C3%A9-en-afrique-l-empire-m%C3%A9diatique-c-est-vraiment-le-c%C5%93ur-aujourd-hui",
-   "temps": "2026-12-14T06:28:30+00:00"
+   "titre": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+   "temps": "2026-12-15T01:22:06+00:00"
   },
   {
    "cat": "International",
-   "titre": "Ligue 1 : Marseille domine Lyon et consolide sa deuxième place",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/sports/20261214-ligue-1-marseille-domine-lyon-consolide-deuxi%C3%A8me-place",
-   "temps": "2026-12-14T06:27:01+00:00"
+   "titre": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html",
+   "temps": "2026-12-15T00:58:21+00:00"
   },
   {
    "cat": "International",
-   "titre": "Un séisme de magnitude 5,8 fait au moins 61 morts dans le nord-ouest de la Chine",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu",
-   "temps": "2026-12-14T06:15:12+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Kenya: une enquête révèle l'ampleur d'une campagne de désinformation russe visant le Royaume-Uni",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261214-kenya-une-enqu%C3%AAte-r%C3%A9v%C3%A8le-l-ampleur-d-une-campagne-de-d%C3%A9sinformation-russe-visant-le-royaume-uni",
-   "temps": "2026-12-14T06:11:16+00:00"
+   "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
+   "temps": "2026-12-15T00:18:20+00:00"
   },
   {
    "cat": "Amériques",
-   "titre": "Sachets de nicotine : en Amérique latine, l'industrie du tabac installe un nouveau marché de l'addiction - Génération sans tabac",
-   "source": "Génération sans tabac",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS2dhM3RNaGlfMjVsV3ktcE1mVDNhblNaS09mT3VxYndMcWN5eHl6QzJSbU56SzZMVE50RzRUcUVzUUpRaDRQVm9TSExSU043MlVFaXl1X1RuYng2aXhibmg5YXFXdk9XQUNScE9xV1MxLUJZZnd1Z21rbUQydnQ1X3RGSy04TEs4dmZ0M2lYYkE3UGRCd1VYbS1nQWM4SlF5VGgwM1k0WEw2Q2E5LWpNejJQUnF0U3BMci03SnFNOFlTSVpwR2lnUzAzeTZvbUtLUGR1WUdCdUtxd2JJM3ZjVUs3V2s?oc=5",
-   "temps": "2026-12-14T06:09:29+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Séisme en Chine : au moins 61 morts et 120 blessés après un tremblement de terre de magnitude 5,8 - RTL",
-   "source": "RTL",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOWlnSUJrbFgzam9Cd05LcDVNSGZ4djBWRm1LT3VEdkU3eGtyU1NCQ00zaHVveUFrUUZmRFVGMEloZFpHUjlRdXZLZm1NekliNnltRVVXVVhyY0RwTjNZZmdSbDdkQ3NVOU5oaG1sYk14RFRMQ1BRUTlWbXJwVC1WbU5hOFBaeHFGVENoN1ktTEFveG4wUEM5UlJsY0dYZVRCR1kxX1ZsTm5EaGlGNUpRTWI3Q3hDRkJmUldzRHBqZHFjdTNxMXVZblFlV0JER1BYMHF0ZGI0MjYxb0pJ?oc=5",
-   "temps": "2026-12-14T06:01:45+00:00"
+   "titre": "Amérique latine Caraïbes : des taux d’homicides d’enfants trois fois supérieurs à la moyenne - UNICEF",
+   "source": "UNICEF",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVFaNlI2dzEtaC1XOGpDZjRrODBGQy1yeWdqcG1veW13M29FV1ZKbVR2QkVBUHNDdjEtb0sxUkotc1I1a01Cc3p5N3BlLXNORmZGQ0JYX1RaMnc3NWVvVFk3ejM2X0tNUXJNZW9hd0doU21XMkwyeXk2d2hzb2RYbXNrUDMyLXM1NjdzZi1kNmNkMzBBd2pGN1lqc2lfSGd2a0c1NGo2NFJYRVFfcENuUUxlTFB4Mjd6em00?oc=5",
+   "temps": "2026-12-15T00:02:32+00:00"
   },
   {
    "cat": "International",
-   "titre": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
-   "temps": "2026-12-14T06:00:23+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/le-maroc-et-la-tunisie-victimes-collaterales-de-la-loi-sur-le-made-in-europe-dans-le-secteur-automobile_6821521_3212.html",
-   "temps": "2026-12-14T06:00:15+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Guerre en Ukraine : « en 2026, se réunir autour d’un arbre de Noël est devenu dangereux »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/14/guerre-en-ukraine-en-2026-se-reunir-autour-d-un-arbre-de-noel-est-devenu-dangereux_6821522_3210.html",
-   "temps": "2026-12-14T06:00:08+00:00"
+   "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
+   "temps": "2026-12-14T23:30:34+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "Un séisme fait 61 morts dans le nord-ouest de la Chine - Europe 1",
-   "source": "Europe 1",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZDFENXFJdTRSNFJxUVN2UF83TF9rejl3QmVmWVBfSHV5Z1Z0Nzc1YjFiaFZYOEdKMXBuM1Y4cmRtMnhPQ1NZTjFpdkpRcHgyajNnNy1sZjJ1bUdNQ1FxLVFGOTNwZWdFTFRrbU5BMW1MN3BNVHQ5TmJBR3NnQzVtTmZGYm9jRGhaOG1xRERYNFVWeXBxclNZUXViYXdQanlP?oc=5",
-   "temps": "2026-12-14T06:00:05+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Chine: au-delà de la correction des marchés - allnews.ch",
-   "source": "allnews.ch",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnhwUmFocE9PQmlTZWluaXphSUhKNG15R2syMEk0MVR1bnQ3TmxyeE9sQngyU1ppeXNNekppeW5paVV2ZldBSDFLWU92a2dCbUVTalJhUHpsaWoyRnFEanlTNndFelI3RlpSOHVLeF90ajl2UzZ1clVVYy1VQnZfSkNyeXRyOFRrYUNkZnpvZXY?oc=5",
-   "temps": "2026-12-14T06:00:00+00:00"
+   "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdGRCeTd6ZHhpcXJoSm0zY2hmT1Fpb1o4ZXR4aEZDZUpZTkd3ODVITGxRcVpnWkNUMFBjTjBRaEE5cjBfQzRxUl9kRThITGIwWVJJazNUZEpHSG9yOVlVcmVxYURaZ3hlUTgtdThVVXRfLWJGOERTSTZDZ0tDeWNKdVJiRWVTQWNXbUhRVmZrRnFYaHN4YUJqd3JzdHVmZzZWR2xRYTdRdXNFTGVHVUpsM29PaEppck1tX2loYXBFRmtKd0VfUFJ1TEN5bnBIUQ?oc=5",
+   "temps": "2026-12-14T23:30:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-apporter-a-kiev-avant-le-sommet-du-g20_6821338_3210.html",
-   "temps": "2026-12-14T05:43:10+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "La Chine inaugure la première centrale au monde de stockage d’électricité par air comprimé - magazine GEO",
-   "source": "magazine GEO",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDN4OFltQVYtdXE2YkpfajFHQVB6MWNJd1R6VTZJWnRvLU55WTJqOWdKVGJka1JjSnBXdWp4Z3FvZTZXb01iOUNMTWloZzJ1cWx3bUNLeW5naDEyTmlSNFZuRzcyck0tUTBXZUNZb1hJSnBhdUlZWnRLV3JUSzctU21mNDlHSW1TNVRhU2o1WFlZS1E1dEMzS2NOOFEzcjVlNUVPZFRkdUhicTlWQ2tWdll5dk9nMlAyb1d4Tk5tdzcwQQ?oc=5",
-   "temps": "2026-12-14T05:43:00+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Chine : au moins 61 morts dans un séisme de magnitude 5,8 au Gansu, dans le nord-ouest du pays - Euronews.com",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU94TnlfaDFkTGRFN0VOVkZnZHNrWktPOXlNazk4Qzl6ZnlxZlluek5CQjFmRlpPdmJPbnJ1RUZfRm95MWhJcUJJdDYtUEFzUWxla3Z5dHA5U3lXUmFfSHctdnJlS3BWY2xBZUh6d1dpWW1HVFB3cENFVjZGd21xMEhablItdTU2Q3FCVWRTWHZzYTJhR09LTFB6N2FWbGZiNGI5SGwzR0VfQ1VlM2NNVGI2d0pNZzdIbEhmeFJwMkV1N1k?oc=5",
-   "temps": "2026-12-14T05:38:41+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "« Ça m’a coûté mon mariage » : 51 maisons fissurées dans cette ville et toujours aucune reconnaissance de catastrophe naturelle - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPMHBsSk5CTzRNVzFwVUZ2Y05HZjB0WnlGMWZBSUZTeGhSeFROOFdpZ2NfU1Vka3RuZFBwRlByUWVST254VE5ZTDd5RGFxT0dSY1F6RnIwQ0VUdjMwZWVrdXNsRnhXTmdISlFMNUJyeTB4Vmp2SnI4bHIta3RBaFREb09KYW9pOEV2bzFVcHYtTjVReEY0dTZvUnllcnNMbGZBT0dPOGVjajk2V0lLN2NlNldRNy12SGNuaVlaQ0xYRGZCUkM3V2J4Q19mUGdXUG5MQU1jeHg1cXUxQ0czMV9xWllnbl91OVI3YWowZWgwTC1PdWQ2MHg3SXl3VHZ1V3EyRnVuaThkRlFROUhKbkdJMzRpUjNiejc5ek1rX0FvNlhsZU1INmZOUGVR?oc=5",
-   "temps": "2026-12-14T05:34:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Retour annoncé de Sheikh Hasina: «L'ex-Première ministre se voit un peu en Jeanne d'Arc du Bangladesh»",
+   "titre": "«On n'a pas beaucoup de droits»: les travailleurs en situation de handicap de l'Esat Bastille en grève",
    "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261214-retour-annonc%C3%A9-de-sheikh-hasina-l-ex-premi%C3%A8re-ministre-se-voit-un-peu-en-jeanne-d-arc-du-bangladesh",
-   "temps": "2026-12-14T05:27:30+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Face aux tensions commerciales, Xi dit que la Chine \"n'est pas la source des problèmes\" de l'UE, et prône \"le dialogue\" - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNnBWSmpwTjQxaFZXX0hBbU1EV3drU19hck9saHd3VnVocjdnSUVVM082TzhLWHNsR1o4azdNMFl0b3dlS1dLYzZLbnpkQ0RQcGVQQXpTdDJrWjhhS0dBamhtM3pBbjltX3QyVGZnSVZjZ05Oa3B2RVVNZ2M2MGdRTjFTenV2WkcwN3g5QUpuX1JFVTRtdGpyOUlsdG9id1lkOWwtcXZCc0d1R2ZibG5qcTZBdDFhZXI4VHZ6UHVpemplMGxwOVFtZVB0RjhnbS1qWW05Ml9Hc3h0TVliNUNaVW5qUzJaWEQzVE0weTlSS3cxZ1JoTGs5d2pqSHFIeHNLTTMtcURmdDVqWVE?oc=5",
-   "temps": "2026-12-14T05:23:39+00:00"
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261214-on-n-a-pas-beaucoup-de-droits-les-travailleurs-en-situation-de-handicap-de-l-esat-bastille-en-gr%C3%A8ve",
+   "temps": "2026-12-14T23:22:05+00:00"
   },
   {
    "cat": "International",
-   "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+   "titre": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+   "temps": "2026-12-14T23:13:51+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
+   "temps": "2026-12-14T23:10:15+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "G20 : Donald Trump peut-il changer les règles du jeu ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261214-g20-donald-trump-peut-il-changer-les-r%C3%A8gles-du-jeu",
+   "temps": "2026-12-14T23:06:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le réalisateur Denis Villeneuve clôt sa trilogie «Dune»: «J'ai dû plus m'investir dans ce film que dans les autres»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261214-le-r%C3%A9alisateur-denis-villeneuve-cl%C3%B4t-sa-trilogie-dune-j-ai-d%C3%BB-plus-m-investir-dans-ce-film-que-dans-les-autres",
+   "temps": "2026-12-14T23:04:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les États-Unis, leaders mondiaux incontestés de la pistache",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261214-les-%C3%A9tats-unis-leaders-mondiaux-incontest%C3%A9s-de-la-pistache",
+   "temps": "2026-12-14T23:02:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "G20 : face à l'intransigeance de Vladimir Poutine sur l'Ukraine, les Européens font front",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+   "temps": "2026-12-14T22:51:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html",
-   "temps": "2026-12-14T05:15:08+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Un séisme de magnitude 5,8 fait 61 morts dans le nord-ouest de la Chine - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYU1SanhDVUFRVnZrelBzVDlBTGtaTldqVXViR2p0VmJwZXg5X2t4cHpubk9qMjFoTXRNOVlESTQ2by1QVzgxZWl1aTBUX0N0TFRTSE9jdG1tUzhiZEJXRnpXc0FQN1hZd2RnRGxiY0hyUDVRdmhiTldXQm5NZmFxbkluUUR3UlVMTVlha0dEVjBrRVZkNUs3aGllSWg5ZURFZk13bjhUZFFrS2pZdy1RVF91bWRNdDFmTnVBOXZxWFNKV2t5a0pFWnpGX0tpUmpwc0tzaWs0aWgtRXhmVTh0MFNGWEhWR1l2LUE?oc=5",
-   "temps": "2026-12-14T05:14:39+00:00"
+   "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
+   "temps": "2026-12-14T21:43:20+00:00"
   },
   {
    "cat": "International",
-   "titre": "Le nouveau ministre des Affaires étrangères veut mettre fin à “l’isolement diplomatique” de l’État hébreu",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/israel-le-nouveau-ministre-des-affaires-etrangeres-veut-mettre-fin-a-l-isolement-diplomatique-de-l-etat-hebreu_295320",
-   "temps": "2026-12-14T05:13:20+00:00"
+   "titre": "Sénégal: le député du Pastef Cheikh Bara Ndiaye libéré, à la demande de l'Assemblée nationale",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261214-s%C3%A9n%C3%A9gal-le-d%C3%A9put%C3%A9-du-pastef-cheikh-bara-ndiaye-lib%C3%A9r%C3%A9-%C3%A0-la-demande-de-l-assembl%C3%A9e-nationale",
+   "temps": "2026-12-14T21:38:03+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Guadeloupe/Panama : la nouvelle ligne d’Air France ouvre la porte de l’Amérique latine - Outre-mer La 1ère",
+   "source": "Outre-mer La 1ère",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORzh5ZlBCeldnTVBldTRrWEd2TVZMNV8yVG5CVHBQRnB5aFNrSWtudE9EcHhSUTI0VGtJNFpzb2Exb0QtQ2dfSkpwYjR2cnpzS3pCQkVDZ2dzbmVtQWlJSWk0Z0d5bGxIVDhSX2FiRmFPeHFGTXFCNGhuMVZweTEzWVJtZElCZDY5WnNKR0t5dU9vcWRTZ2tUTnhfX1lJTThiRlViOUVaT2IwYTlxMVc4RkV2b1BRckhMcU92ZDR6d2FDazhmMlM1MWMzRXRtOWZvdDJJ?oc=5",
+   "temps": "2026-12-14T21:15:02+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le sujet du climat absent du G20 de Miami",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-le-sujet-du-climat-absent-du-g20-de-miami",
+   "temps": "2026-12-14T21:13:52+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Sénégal, Bassirou Diomaye Faye adopte le budget 2027 par décret pour débloquer l'aide du FMI",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261214-au-s%C3%A9n%C3%A9gal-bassirou-diamoye-faye-adopte-le-budget-2027-par-d%C3%A9cret-pour-d%C3%A9bloquer-l-aide-du-fmi",
+   "temps": "2026-12-14T21:13:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: dans son discours à la nation, Félix Tshisekedi dénonce le FRN et tend la main à l'opposition",
+   "source": "Russia-Africa Summit, Economic a - Yuri Kochetkov",
+   "url": "https://www.rfi.fr/fr/afrique/20261214-rdc-dans-son-discours-%C3%A0-la-nation-f%C3%A9lix-tshisekedi-d%C3%A9nonce-le-frn-et-tend-la-main-%C3%A0-l-opposition",
+   "temps": "2026-12-14T21:11:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un serpent dans la bouche de la Vierge Marie ? L'IA et Moscou derrière ces théories complotistes",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261214-un-serpent-dans-la-bouche-de-la-vierge-marie-l-ia-et-moscou-derri%C3%A8re-ces-th%C3%A9ories-complotistes",
+   "temps": "2026-12-14T21:04:12+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Marchés des changes et Bourses d'Amérique latine en recul avant des décisions clés de politique monétaire ; les obligations vénézuéliennes chutent - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NOE96SXRGN0ZKSGxoSXY4XzFqdTRtMkIwT2ozYXN0R0tnNzZlZ2p1cV9mZjBlM01mZFQ2QVJaQURfUlJybzQ0QjJHVWh6MWV5a2ZYZ1ZCbG12R0tsdVJQZXllcGNmamxCZmJZb1VkWUhkRUZvRlc0?oc=5",
+   "temps": "2026-12-14T21:02:58+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "MARCHÉS ÉMERGENTS-Marchés des changes et Bourses d'Amérique latine en recul avant des décisions clés de politi - Boursorama",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQM1lqUllobDkwRnYycUZVaElUbks2blluT3V6Y0Z1UkhBSC04Z2tXTVBHUWN2NWppbmhvSlR5X3c4andGU0VQSUYtZG1udlFwdWhOcXRLZHQ5cFhLbXpUM2xUd25SVXkyWkc2OUJ2YVg1N0dOOFN2WWpId0xSTmhSV0NIc1U0dV9fVDdJVDFWRVBEM3NycjNSb1pMNEFVMlNDZWtHbDJPbHJOektyM0paMldfMWxYbTl4aXhpRDdMeTVvdG9Cd2xtcmpBMTVQaGtPQ3ExZDZMOW5jb1djaGpDcGRSOXNCTE9DTUVFV3czanRUbUJNLWdMRnpSWWlxRTdiYlA4akZoNnpWOURIWmZCVUNaV0tJejdlWlNOemk3TmNRbENRX1J4Z28tTFRnNUFzNXQ4ZWZ5SEllZ2c4b05TcHNJb1pZT2w0eHAwc21JUlJDNmF3d1pXRWk5M2vSAeICQVVfeXFMT0N3c2tOQm9qR212ckdPeWxwRmFIU1UwSzFpUnU3V2p2RkpxdVlTRzRFanN5UmZBOHhkdGd0Q21Ic1F5WTFfYnVsRmZSa2hxLW5XZ1hlMkdkZmtLYW5WNHpFVTJKWEZLcEJYWnlVRk5lMmluUmkwaXpMZ1Uya3psY2xUa2dQRFdZY3NNWU9sQVY3NS1EYWQxa1ZsOXFmNXl5RS1INjBjX1RRV3RDa2QzeTgyUi1HVmd2bFFHOE85U09xZW8tSkpKWXFZUFBVZklpRC1KR3NuaUpNT1UtQ2NzRVdJUXhiMThnVGxjNzdBNy16S0g2dzRYclhPYXlTeGNIcF9MU2VyTnE2NHV6TGF6WkxYcmVQaGZmWl9uQXEwbU90ZVA4OE5vY2RtUjJkbTN0NnNySjZqSVA0dHo4S2dGT2VBWWNxdjhUVUpQbk9QODJKcHoyblZqRy1ETzZDX0NwYWF3?oc=5",
+   "temps": "2026-12-14T21:02:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Raoni: la mort du gardien de l'Amazonie",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
+   "temps": "2026-12-14T20:53:25+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "« Il avait le pouvoir de vie ou de mort, d’ouvrir ou de fermer la barrière » : Madjaliwa Safari condamné à dix-huit années de prison par la justice française pour son rôle dans le génocide des Tutsi au Rwanda",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/il-avait-le-pouvoir-de-vie-ou-de-mort-d-ouvrir-ou-de-fermer-la-barriere-madjaliwa-safari-condamne-a-dix-huit-annees-de-prison-par-la-justice-francaise-pour-son-role-dans-le-genocide-des-tutsi-au-rwanda_6821629_3212.html",
+   "temps": "2026-12-14T20:30:01+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : Macron espère le « soutien » de Trump, Zelensky déplore la présence russe au G20… le point sur la nuit - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQW9VR29lSFViSWI0WXBiS2hMMUt1ckc3MzZvanh3N0pmVkg0NE83eV9yUVlrYkIwOUJacExXVm01VjVXcU9QYjFNcmEzSXZZRGg0WElJQjZkUXpiNHlkQWFPUlJXaTRvR1BOOG5UM2JyQzVwc2pIS3V1RkxnQ2hndm5USV80bE9ucHphN29TZUEtd0tqbXljZXdIM3Yzbmc2NGhIczZ4OVlOVm5Ea1NCclM3ZjNEOWRGRjdWemFDVnZldWpya3pQbjA4ejIxeG9Yb21qTmp4LU45S2ljMlp6SVQ0Z3Zza2FJSXZWVVNBakFzYjVLa1JReDJpN0w3VGJ1TTExNGNNT1ltZHplcHVaOUJyUWJSdXBVb1E?oc=5",
-   "temps": "2026-12-14T05:06:14+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQcTZYOUxoOWdudFBGWGVESjhYSmNTWC02djNzZGJMQVpJQTJTZy1abUxTQm5kcmtGcUdMclRhQ3lXMjd4emE2RTRQNDFZQjlEVGRqMGtWaHoyZTZGc0dkUFdYekExY3diMy1HZ01tdUQwYWliQWNKYmF6aFl2d0NvNUZLUlp4TEFFSTVPUmV6RU5Ob2IyVFU4Z0NGaWlJaUNBTHB0cHlIVGxUbnJkTmZ2YzdFUG5vU3pibmdwSldhbEJoWTlJbGJRS1ltemF5MHZpV3hEcjdyQnBDYm9HM3Q0eGJ1cW13TUIzZDQxWWxmOUJIeG44dlZXb21oeDVJbF9rTVUxaWV5UzJSZFp3eFhBWDNneEdsZjBjX291WEFGYTcwOE1GVzRENkUwdndIT25GTE84?oc=5",
-   "temps": "2026-12-14T05:04:16+00:00"
+   "titre": "Faites de la trêve un armistice”: Macron met Poutine face à ses responsabilités - 7sur7.be",
+   "source": "7sur7.be",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV25Za0RTYnJuWTNFanJVZ01yXzVNTENrQUhTdE1kVFo5ZWt2VzlFeW5EbU1BQ1B3VVpNZWoyalBxVW5GOGVsV2R5Yk1LU0tETnZNenNzcjR4ZVFlZWVQdTFzRDl2anZtcTFyNkRtT0w2c2lDY1NZdC02LVprQU5ZT1VwOF90TllJN19PMDYtU1hSX0NqVGFRWjIyTEVoOU1uOUM4d3AzM3pxQThMY0lGRk1mVjQ?oc=5",
+   "temps": "2026-12-14T20:23:11+00:00"
   },
   {
    "cat": "International",
-   "titre": "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/14/stephane-audoin-rouzeau-historien-face-a-ce-qui-pourrait-se-jouer-entre-l-otan-et-la-russie-nous-demeurons-dans-une-inconscience-dangereuse_6821514_3232.html",
-   "temps": "2026-12-14T05:00:30+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Quotas de pêche pour 2027 : voici ce qu’il faut savoir à propos du Conseil de l’Union européenne qui s’ouvre ce lundi - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQUVmOGhVMGJjTllKckNTVDJHVzlBdWxDQUo1VDF4b0M2MEhCcXVSZ3pNUVA4RDN4OEUzd1JtdnNBZ2p1MU9XZmllRVJxUUdPR3duQ3YzUzdVTG9WNmMzMUxrRHBCVXpqVlN3LXRFZWZTNWltUnppUVRWSmd5NW9kdmpGNEF3Rm9OdlFZUnlCMG01STRrOVFWOExfcXF2MDA5Q3dWNkV2QmxiMkdNQUM4NVRWN1ZmNWtycTV2dlpsYmk5alI0dzR0bGUtSjR0bVg2Q01PMDZ3YkVwdGFVUFVhZjRhWWhqRVlzaDFaUzVjQ1BMc1pzSXhwYnJ1VXd2VVZ6VV9kd3JxU3NaWUZyOWVnaTRZUXZkQQ?oc=5",
-   "temps": "2026-12-14T05:00:15+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Guerre au Moyen-Orient : sept morts à Gaza, le nouveau gouvernement israélien parle de « tragédie humaine » sur place… le point sur la nuit - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNMHBLWUhlN0Q5V3NGWUUxZklZdm9KNVViVFVoWkxXa01XMlRvM1QtNWM5UEFYUzFIcUd1X1JQcFN1V3Iwem9wcTkwZFotOGQ1NjVjRDk0NHYwNW5xREhYZERhdDd1a05OYk1RcUhfUXVPV093eUdIYUZwN0c0YnJkM2N4Ylp3cVJOREFUb3p0SG5obU9MY05VWlctOHpCU3k0UjZiclp0bWhEZDlBeHZQLVoxcDg3alkwdVhtOVEyWktyaVowRGZqWm9ZWnkyODBrUWZrZ0NTNWY5MkJQdlBDUTNnNmpLc05la1lrM0xvMTFOMEE1T0lmaWFIV0FuX3NYeXBhNVBPRlBwX2lDV1Q2VWhCTjg5SEFfU3pMTGt2UHgtcWxDZFAwbWUwWW9sMXI4dmFLaHFuSzlGcnd2b1E?oc=5",
-   "temps": "2026-12-14T04:51:14+00:00"
+   "titre": "Procès Bolloré: le milliardaire s'explique sur le recrutement du demi-frère de Faure Gnassingbé",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261214-proc%C3%A8s-bollor%C3%A9-le-milliardaire-s-explique-sur-le-recrutement-du-demi-fr%C3%A8re-de-faure-gnassingb%C3%A9",
+   "temps": "2026-12-14T20:16:51+00:00"
   },
   {
    "cat": "International",
-   "titre": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
-   "temps": "2026-12-14T04:30:46+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Pologne, les fanfares minières s’efforcent de survivre aux fermetures des houillères",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/14/en-pologne-les-fanfares-minieres-s-efforcent-de-survivre-aux-fermetures-des-houilleres_6821506_4500055.html",
-   "temps": "2026-12-14T04:30:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En direct : l'Iran dit avoir ciblé au Koweït un centre de contrôle de drones américains",
+   "titre": "Le Maroc nomme Zineb Bentahila ambassadrice du Maroc en Israël, une première",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel",
-   "temps": "2026-12-14T04:24:06+00:00"
+   "url": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
+   "temps": "2026-12-14T20:07:47+00:00"
   },
   {
    "cat": "International",
-   "titre": "Dans les lycées français encore bloqués, le temps file et l’angoisse monte",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-d-allemagne-dans-les-lycees-francais-encore-bloques-le-temps-file-et-l-angoisse-monte_294165",
-   "temps": "2026-12-14T04:17:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Un séisme de magnitude 5,8 fait des dizaines de morts dans le nord-ouest de la Chine",
+   "titre": "Le Maroc nomme Zineb Bentahila ambassadrice en Israël, une première",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu",
-   "temps": "2026-12-14T04:09:12+00:00"
+   "url": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
+   "temps": "2026-12-14T20:07:01+00:00"
   },
   {
    "cat": "International",
-   "titre": "Regagner l’enclave assiégée : le difficile retour des Palestiniens à Gaza",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/reportage-regagner-l-enclave-assiegee-le-difficile-retour-des-palestiniens-a-gaza_289868",
-   "temps": "2026-12-14T04:08:09+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Regagner l’enclave assiégée : le difficile retour des Palestiniens à Gaza - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1xSkNWNG1CbnhYR3RnMEZtSTBjSlA3a3JnRGZRdElPQ1oweE9WVlVubnd0ekhqRkFIb3drcG94NEV0WGx4TXBoY2VZcklKeTVWbXY3SkkyUG83c0ZMbl9LTnFjeWVtLW9MVXlhdy03d1pOY1pxaDJjM09tUXlsd0YtWE5yTHp0ejlvQmx1VzUxRlBBQmZFOXkyS1ZCVnRxX2h3RlJSdTFEYjd0WUhIZ1FtQ3UzN2R3cVNyNTNtLWdlSVRfMmpxRFlYV05DRUU?oc=5",
-   "temps": "2026-12-14T04:08:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "«Einsenkot ou Netanyahu, la politique contre nous reste la même»: à Gaza sous les bombes, les Palestiniens résignés",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261214-einsenkot-ou-netanyahu-la-politique-contre-nous-reste-la-m%C3%AAme-%C3%A0-gaza-sous-les-bombes-les-palestiniens-r%C3%A9sign%C3%A9s",
-   "temps": "2026-12-14T04:03:40+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "«Einsenkot ou Netanyahu, la politique contre nous reste la même»: à Gaza sous les bombes, les Palestiniens résignés - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLVRibnZmaU5kMjR5a2VOU2RyYlh1SGhWa01MZFg0dlFWRDBpTkhCRG5JVzN6czFxM09hTXJoeUpsbHRBYVpKRDVnbGcxZ3JXOGR6dVFPZElTSmwxZUpaUjg1MEliN2VzTGJER1lkc0hHMVh3S28zWmJNcnlYbk8xbVMyZV9GM2VnRTVzOWl6VlpJOEVoaVAtTUF4Zkk1Q2lEbEs4dEd6ZGdidVVvUy0tYnBmQWNVUkRmUUsyNnNkRllaNjFoV0FhZHVNN0ptb1B4b1ZrVUE3a042MTF1M091bnNVS1FsbjMxY1dSOERUcW1YUHRRTlU3LWg2TG1JZ28xZHJ5RQ?oc=5",
-   "temps": "2026-12-14T04:03:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le PAM, la FAO et la Croix-Rouge internationale s'inquiètent d'un risque de famine en Afrique de l'Est",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261214-le-pam-la-fao-et-la-croix-rouge-internationale-s-inqui%C3%A8tent-d-un-risque-de-famine-en-afrique-de-l-est",
-   "temps": "2026-12-14T04:03:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Madagascar: l'ex-président Andry Rajoelina conteste les poursuites engagées à son encontre",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261214-madagascar-l-ex-pr%C3%A9sident-andry-rajoelina-conteste-les-poursuites-engag%C3%A9es-%C3%A0-son-encontre",
-   "temps": "2026-12-14T04:02:43+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sommet du G20 aux États-Unis: Donald Trump accueille chez lui les grandes puissances et leur impose ses règles",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-accueille-chez-lui-les-grandes-puissances-et-leur-impose-ses-r%C3%A8gles",
-   "temps": "2026-12-14T04:02:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Amérique latine, la tronçonneuse de Milei fait des émules",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/austerite-en-amerique-latine-la-tronconneuse-de-milei-fait-des-emules_292283",
-   "temps": "2026-12-14T04:01:11+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "En Amérique latine, la tronçonneuse de Milei fait des émules - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3ExUkUtUmQtV2ROWkVDUUJ1NU9zdHFNR0dFLU5QbVdXTXdJNkRJNHJJLVRUdlZjLUc2NFlReHN1VlQtM1FxQlNCSGU2bWlEZ25TcFkyYmN5MUpmWjVwSzU5SEkwT054a1ZmTzdsUmN5bjBuRWc1SzQ1SVFRTUtuaWhXMTRIRXBUVXV1T1dqV0t2M0Q5SlpiNVhiXzRpYkhTTTdvcWRzS0RyNG83cDZZS0NIclU4LWs5MHJSeWZvRQ?oc=5",
-   "temps": "2026-12-14T04:01:11+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Poutine au G20, séisme en Chine, présidentielle 2027, mort de l’acteur Lee Majors : les informations de la nuit - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcVJHV1AwMlFScFd3aThqYTg3cnVKelpUTDRvR3Fwb0tZYXFXRlNwUzhpNWJiM3dMMUJ0WkgtTTJjby1mbXdVSUNiZHlMb0VFXzB0eWpjSThBcjJfRTRfWmVRSjFER0pvbm9CRjdXUFJ6cU5VSVgxYWNvNURpT3dfcHJtaFZud3BmOC1aVDFkbFhRNHBMWnFjSTRxOXhmQmFPUXVoR2RYNkpadE1VSDZmcDNaRXRhbHRXWEZKQ05ONW14WWJXX01XYnFWUFJxeHVRQ0NUVEsydXlreEhPbElrZm1DRDFQVi1vakhWODFFdWlJWVpiS3dXdURHalk1TkprNVJBSGYxSV9wWElLdWk1SU9R?oc=5",
-   "temps": "2026-12-14T04:00:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Poutine au G20, séisme en Chine, présidentielle 2027, mort de l’acteur Lee Majors : les informations de la nuit",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-poutine-au-g20-seisme-en-chine-presidentielle-2027-mort-de-l-acteur-lee-majors-les-informations-de-la-nuit_295287",
-   "temps": "2026-12-14T04:00:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « c’était comme une tempête orange avec des objets volants dans les airs »",
+   "titre": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
-   "temps": "2026-12-14T04:00:04+00:00"
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html",
+   "temps": "2026-12-14T19:50:10+00:00"
   },
   {
    "cat": "International",
-   "titre": "Comme de nombreux Britanniques, j’ai été victime d’un bug embarrassant aux frontières de Schengen",
+   "titre": "Mort de Raoni, célèbre cacique défenseur des peuples d’Amazonie",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/temoignage-comme-de-nombreux-britanniques-j-ai-ete-victime-d-un-bug-embarrassant-aux-frontieres-de-schengen_290651",
-   "temps": "2026-12-14T03:50:06+00:00"
+   "url": "https://www.courrierinternational.com/article/bresil-mort-de-raoni-celebre-cacique-defenseur-des-peuples-d-amazonie_295452",
+   "temps": "2026-12-14T19:32:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
+   "temps": "2026-12-14T19:05:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/l-arrivee-au-pouvoir-de-la-droite-et-de-l-extreme-droite-en-espagne-bloque-plusieurs-reformes-en-europe_6821624_3210.html",
+   "temps": "2026-12-14T19:00:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au G20, les Européens laissent Vladimir Poutine dérouler un discours tapageur",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/diplomatie-au-g20-les-europeens-laissent-vladimir-poutine-derouler-un-discours-tapageur_295422",
+   "temps": "2026-12-14T18:48:15+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+   "temps": "2026-12-14T18:47:17+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : l’ONU appelle de nouveau la Russie à « immédiatement cesser le recours à la force armée » et « les attaques contre des infrastructures civiles essentielles » - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQ2N6Y2F4dFY4NGdiOW1KR2RlN0k2NWpPMHlYQloxSkFWTlJUeGtKaVB5TTlWY3l1SGowZmdfOG1fUzUweVRZNVZxZ09kM0k0YnpXcUhlZG5tanpSZnFsdnBaZG9rZW05TDJZemNlS3k2LURFVzkyZjJmVFJFVUc4Q2R4VjByQ09BTlhhYWhkRFJ1cGx3S0VMLUdPQmFBVzU2dHpqTHhqVTdEeUhvZzh1TzI1Nk9rbWNiMURUakd5SUlHOGxCQmwtTS1NOFFxR1hBVXZMUFhXMG41elpmVURYVTEwdVRYNW03NjBBSl9zZ0x1V3MxOGlLNkpOLTJ6WnZad1VVTEI0eDVlWmNmdnpYZXpWWFh5WTRkdUJZNHVJSkZRZGN6LTNveUpB?oc=5",
+   "temps": "2026-12-14T18:43:24+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "\"Une perte de temps\": la guerre en Iran n’a pas affaibli son programme nucléaire, affirme le chef de l’AIEA - magazine GEO",
+   "source": "magazine GEO",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3ZxSmwtTzZ2MDV0LXBTOTJDYjJYOXNxZmRReEFudGw1QWdhRGF5bTIxMElEMWw5V3FHZTc2Y2pwaFBHUUprTmRUVE9vNXRscVBaNWY0ZnhYeTd0SEU0VEpndm11NlBfTGN2YmdXQ09UMHJkTHdPNG02b0VtSnlFT2dlOWtSYVEzVGlrdEQ1eUcxbDhRWHpNMHBfVVRsTkdQdnJvRkFPSGhtN0lLYXY1ajVXV2twcXUtRmFPUXppV1ozRjNjLW5oaVRSZ0VCWUlGaUVzcG5yQQ?oc=5",
+   "temps": "2026-12-14T18:43:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+   "temps": "2026-12-14T18:35:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
+   "temps": "2026-12-14T18:30:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l'Amazonie",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+   "temps": "2026-12-14T18:29:10+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "VIDÉO. Soudan: des familles meurtries, des victimes qui s'accumulent, des vies brisées - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTY3UFlDTTJZWkYtZFAzQXM5aWZwNFlyVHVUdnk4dXUyVDFmOTlRdGNNczNKLTBHcXdqZm1jSXVDVU1BblNxOHp1MVNOVDJuZXFBa2dDaXdWY2R3UTlValVBSW5CYWx5UTRlWGMzWkpTRFZMbkdiUFBhNzZlY2NUcks4UFVWNG83U3VDT1ZidVdKd2NuZU9RMENPYkU4YkJVNG5RbklpQ3AxWjBFdFFrSElvR0RJb0tLcWNIc21QcmhnMFp4cFlITFdB?oc=5",
+   "temps": "2026-12-14T18:18:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Nous, les arnaqueurs”, la série Netflix qui plonge dans le Brésil de l’escroquerie",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/action-nous-les-arnaqueurs-la-serie-netflix-qui-plonge-dans-le-bresil-de-l-escroquerie_295401",
+   "temps": "2026-12-14T18:02:19+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Après la canicule, 17 communes de l'Eure reconnue en état de catastrophe naturelle - Actu.fr",
+   "source": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXVjWnBHVWRrYmpQRVR5Yld3YnN2VXMxMllYcVBMZzIxV2xJdTh4VE12Rzh2V00tUlVZNGsxbTBUTUhnZU05eEpvNjBYeE1ILWNsZ1Q3MFZGbkZIUldTV1E4NnpGZHpvRGZxS0hpOTh2bC1uUk5DMkF5SEppbVkteldMQ1Y3VExVMFc4MmdURzE3cnpCZndTdVRiU1B6TWN2MUJ6SERlSWpaVnJwV05QQmd4N0xJdWx6RkE?oc=5",
+   "temps": "2026-12-14T17:40:02+00:00"
   }
  ],
  "avertissements": []
