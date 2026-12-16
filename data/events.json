@@ -1,53 +1,125 @@
 {
- "updated_at": "2026-12-16T09:52:59+00:00",
+ "updated_at": "2026-12-16T19:42:40+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : « Freyja », le projet de système anti-missile, sera au centre des discussions de la « coalition antibalistique » entre Emmanuel Macron et Volodymyr Zelensky",
+   "titre": "Le débat - Guerre hybride : l'arme de Moscou ? - France 24",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-16T09:52:59+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-16T19:42:40+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-a-l-occasion-d-un-echange-de-prisonniers-entre-moscou-et-kiev_6821338_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTNKazhiU3F5QVFIeDZiTFVrbGlQejlCY3lEM0lsS3VHOWdpakcwN19iQ2pZUF9MTExUdEd5S2NXUEdqODFONk9rUzBQOVVKZV9Rc2M1UlAwXzJjRjRveHJ6OTdjWUtmNGF0eUtDUEdsdlE2eEc1NUdldU9yNEptaVYtaHo2WjFXRnBzdWx3ZThYQ3Vkbzc1MmhnZTI3UQ?oc=5",
+   "source": "France 24"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "À Grenoble, la guerre à Gaza a eu raison d’un jumelage vieux de plus de 40 ans - Le HuffPost",
+   "titre": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.4,
-   "lon": 34.4,
-   "temps": "2026-12-16T09:52:59+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-16T19:42:40+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeU1DUExnVGJkVk9QN0xyRVZXNFpLa0Z5WDJsTUxzaXNpRmZzMDZzQW1JNlhiaUZSN1A2QUxzbWF1SkRHZlFhT1RfamNvQ2UtN0x4a0xTeFFYb2Q4eVJCXzIwUkNhN3lrdzlTWWc5RnJRRS1heU4wTnVUUTJVU2ZRTlN2Y3JBaXpfaTdHQ3VtUmVIMnppcHpKVjB3QU1qMzlIS0k5X1NuVE93eUcxZ3FYb1FGLUs0azVnQ3diR0plZno0NjBlZ1dWaXlMc19xN3oxdVdj?oc=5",
-   "source": "Le HuffPost"
+   "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse - Franceinfo",
+   "titre": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-16T09:52:59+00:00",
+   "lat": 1.4,
+   "lon": 32.3,
+   "temps": "2026-12-16T19:42:40+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWXpSXy0yRWtWdG4zZ2s5QW14dXoySy1iVGJRZUwxTWhpRFZJTjlraUp3azgzWVJXVXBEcmdkWmwwOVlpcnlmVnE0ZGp3Z0NILXo4OGNXU2VyeU1ObWgzeWM4cG5kZTJGekp3ZWtQVkk2YVZVRldHUGJnOE9XOTNCSzFiT1dfcXo2ZkpHRTV3ai1RMFhTeEdVaUZjNS0tR0huUEZuUktxdE5nWHpYaXB5bDNlSjlIdDFjdlVSTDd3RHFiWmxWRXdhN3dCVkNlOGZfdzNPNFZ6bkRTMGpvZHlsX21kT3h5MkE?oc=5",
-   "source": "Franceinfo"
+   "url": "https://www.rfi.fr/fr/afrique/20261216-ouganda-l-arrestation-de-mugisha-muntu-suscite-une-vague-de-condamnations",
+   "source": "REUTERS - Abubaker Lubowa"
   },
   {
    "id": "politique-3",
    "cat": "politique",
-   "titre": "Hartmut Rosa : « Le rêve européen reste le meilleur antidote contre la guerre, même si l’Allemagne semble ne pas toujours le comprendre »",
+   "titre": "Soudan : frappes près de la frontière éthiopienne imputées aux paramilitaires - tv5monde",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 51.2,
-   "lon": 10.4,
-   "temps": "2026-12-16T09:52:59+00:00",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2026-12-16T19:42:40+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalZCSFhJMjg2Tlo2Y0hDX2RRcTlMNzdBWVB6Q19vNVFZRXFqcjRhSlQyUmttT2ItdXF6Sk40XzllX3lEbFZna3BSYVM2bzRmazdCMWp6MnZ5T2p2c0JMaVoxQ2d3UTNyLWhvbzQyUklWNmhhZ3VPdHYwZHdiVW45VU5LZ0pidjZVXzJaTEtjRVN1eFRFVVFpVDhOaWFBNi1fb3lsb210VG1PRk9yd0VONHNNRDNJSHg5dm40cVFCUVRmUQ?oc=5",
+   "source": "tv5monde"
+  },
+  {
+   "id": "usgs-us7000u6k3",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "268 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
+   "lat": 48.4266,
+   "lon": 154.79,
+   "temps": "2026-12-16T17:27:26.219000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u6iq",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "27 km au est de Marihatag, Philippines",
+   "lat": 8.7919,
+   "lon": 126.5443,
+   "temps": "2026-12-16T11:51:36.872000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u6ik",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,2",
+   "resume": "southeast of Easter Island",
+   "lat": -35.9789,
+   "lon": -100.7414,
+   "temps": "2026-12-16T10:53:59.428000+00:00",
+   "gravite": 5.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u6ij",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "22 km au nord-nord-est de Sincik, Turkey",
+   "lat": 38.2096,
+   "lon": 38.7375,
+   "temps": "2026-12-16T10:45:38.117000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u6ih",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "198 km au sud-sud-ouest de Panguna, Papua New Guinea",
+   "lat": -7.9496,
+   "lon": 154.7383,
+   "temps": "2026-12-16T10:30:51.788000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u6ia",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "277 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
+   "lat": 48.4697,
+   "lon": 154.3261,
+   "temps": "2026-12-16T09:47:06.959000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u6hu",
@@ -146,126 +218,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u6e5",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "140 km au nord-ouest de Tobelo, Indonesia",
-   "lat": 2.6408,
-   "lon": 127.1355,
-   "temps": "2026-12-15T19:23:08.421000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6e1",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,3",
-   "resume": "24 km au nord-ouest de Norsup, Vanuatu",
-   "lat": -15.9244,
-   "lon": 167.218,
-   "temps": "2026-12-15T19:12:27.705000+00:00",
-   "gravite": 5.3,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6dw",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "92 km au sud-est de Gul’cha, Kyrgyzstan",
-   "lat": 39.6885,
-   "lon": 74.1655,
-   "temps": "2026-12-15T18:54:11.818000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6dl",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "Bonin Islands, Japan region",
-   "lat": 28.5992,
-   "lon": 142.6265,
-   "temps": "2026-12-15T17:52:06.042000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6dj",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "48 km au sud-est de Boyuibe, Bolivia",
-   "lat": -20.7411,
-   "lon": -62.9573,
-   "temps": "2026-12-15T17:50:56.766000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6ca",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "40 km au ouest de Palaióchora, Greece",
-   "lat": 35.2901,
-   "lon": 23.2459,
-   "temps": "2026-12-15T15:26:45.436000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6bw",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,2",
-   "resume": "South Sandwich Islands region",
-   "lat": -60.2123,
-   "lon": -27.3185,
-   "temps": "2026-12-15T14:11:57.501000+00:00",
-   "gravite": 5.2,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6bu",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "271 km au sud-sud-ouest de Pagar Alam, Indonesia",
-   "lat": -6.2893,
-   "lon": 102.2964,
-   "temps": "2026-12-15T14:05:26.654000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6br",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "3 km au ouest-nord-ouest de Nuing, Philippines",
-   "lat": 5.6486,
-   "lon": 125.4073,
-   "temps": "2026-12-15T13:11:51.274000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6bq",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "6 km au nord-ouest de Sarangani, Philippines",
-   "lat": 5.446,
-   "lon": 125.4266,
-   "temps": "2026-12-15T13:01:21.038000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001356",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Cook Islands",
@@ -280,340 +232,340 @@
  ],
  "news": [
   {
-   "cat": "International",
-   "titre": "L’Union européenne conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
-   "temps": "2026-12-16T09:46:08+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Pétrole : au Nigéria, le régulateur table sur 1,91million de barils par jour en 2027, porté par les acteurs locaux - La Tribune",
-   "source": "La Tribune",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNUFKYzhqbzlBWExjY2NKdTF1el93T05UanAxWEhhZ2VQNzF2dWpzSlVHbGV5MkY1WlBOTjRwbU9nbkh0Y285WWRiamJVSGlPYkx2dmdQaHN2OWFDYVNDQ1RPazdjTDRtREZ4TlNrTVBPTGxqQ0hnQXBqQndFTUpQUXNpRlVLanVUeTFtVjVQbjB4TTcwOHVOVWJtdXExTVlnU1NGdkR2OEM1eUtOSUlTektGM1IySk0wZTQ4X3ZaTGNfVXVMOE1OZG5KMjFvcllVRllyTFVrd1h5cnRBT0lhUEk4amxaM3lzc1I4QmFPbkRJWF9GZHVkUFp3?oc=5",
-   "temps": "2026-12-16T09:35:01+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "La Corée du Nord tire plusieurs projectiles, dont des missiles balistiques, indique l’armée sud-coréenne - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODJvZk9FeG1fQlluUDRZUC1zUkpuWFFvandQVkFfc2VWN0RsNnp0dUpjcDFxWHBnRF8wZTkxTUN5R0xmdmhBeU9KbElHSkhBSDBGUzQybnBsN3VLeEtaMk91aDdnUUZtbXltb0dhRHZidWZ6bEVRMkxwdWdvWW01d1VxUmR1aS11WTV5cFRsRDFGSkdZVVk4NktSSXc0V2pGS1RfUFhQRFAwSlJXUWp3S1FEU3g0V253c0x3TkZPSk9UZWVRLXloU3pzaWVKRm5TY1E?oc=5",
-   "temps": "2026-12-16T09:31:24+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française, est morte",
+   "cat": "Conflits",
+   "titre": "Le débat - Guerre hybride : l'arme de Moscou ? - France 24",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261216-lise-graf-deces-derniere-resistante-medaille-seconde-guerre-mondiale",
-   "temps": "2026-12-16T09:29:02+00:00"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTNKazhiU3F5QVFIeDZiTFVrbGlQejlCY3lEM0lsS3VHOWdpakcwN19iQ2pZUF9MTExUdEd5S2NXUEdqODFONk9rUzBQOVVKZV9Rc2M1UlAwXzJjRjRveHJ6OTdjWUtmNGF0eUtDUEdsdlE2eEc1NUdldU9yNEptaVYtaHo2WjFXRnBzdWx3ZThYQ3Vkbzc1MmhnZTI3UQ?oc=5",
+   "temps": "2026-12-16T19:34:50+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "En pleine affaire Nvidia, la Chine annonce que Xi Jinping et Donald Trump sont parvenus à un accord pour établir \"une coopération dans le secteur des puces électroniques\" - BFM",
+   "titre": "Les derniers pandas de France regagnent la Chine, en attendant un nouveau couple - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnF0YXc3TEpadDMyQ1FQNDd5a29zWEEzbU9mNjU4Sm55WVgzN0lqdU9jVXRfYUMwZldOd3NXUFlBQ1pZRDZUVWhBU1VpMEdCWEdDWGxodW5PeTFyR05OLW9BZ3lZNENTMzBWV0QwRklkMUZJcTBmZHVwUnM5YThISHdvNERFRldOc3JKUUhYTWlWLXFlQmdxdU90WXlsY0tLZ2RoQWJSTXRWdzV0bWlhRy1mYkIyQjJCZGw5NWU1aWc?oc=5",
+   "temps": "2026-12-16T19:23:23+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Les enfants d’Amérique latine et des Caraïbes trois fois plus exposés aux homicides que la moyenne mondiale - guadeloupe.franceantilles.fr",
+   "source": "guadeloupe.franceantilles.fr",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObk9wVEdhSFJ5VkRyOWJhNndFZFQ4S0tUc3hGaWpVT2JoZ3Q2WU9KUWlLYTZLVzk5M0duYWFRbkZBX1BRaFBmdFVja0dJWVdkdkFYOWYwZkRBdGdzamxpclEwZFRVT1NCanRxSkpDZ0ZPTHBoM0huamV2SENPcE9mNGRRQUIyeU1wSkxUMnZtY3lUZWEzNllrUkJyTGNwTzJHME0zalJINGdZSHVJcUpIUDlRNHV2Q3RpV08wM0xYNWp1bVpMVWxPM2xieVhfTk1Wa0t3Wlg1WmFvd2tSenhqbG12bmlCLW1HcGRrNkFYcWNhRVVKOTRoRXRBRnFCZ3AxNmg3TXZocFFZNllqdmI4?oc=5",
+   "temps": "2026-12-16T19:10:41+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Semaine du 17 au 23 décembre 2026",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/horoscope/semaine-du-17-au-23-decembre-2026_293309",
+   "temps": "2026-12-16T19:01:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/salut-si-vous-lisez-ces-lignes-je-ne-suis-plus-en-ukraine-des-militaires-redigent-des-lettres-posthumes-pour-dire-adieu-a-leurs-proches_6822267_3210.html",
+   "temps": "2026-12-16T19:00:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire",
+   "temps": "2026-12-16T18:55:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html",
+   "temps": "2026-12-16T18:53:32+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Rencontre avec l'ambassadeur de Chine : Félix Lebrun soigne les relations diplomatiques de la ville de Montpellier - ici.fr",
+   "source": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWnhNT0RkeWlVRDJRWXlxajItYWxrQ2tRd3MzdXRrclZYc3c0LXpOTF82RHZUQUdMRHI4Nm9uVTY1QTNXdWZEUjJaZ21DZVJxbTRjcjU0LUpYb3Zma3lQQ3JqQ0VWNzZNM3ZYT0U4N0tzNXprRWctcWVmanRBVGpESVZhZTNIUWtndWtab2hQQjdRcG4xcldrZlBDeWsyc3BwbXkxczBLSjBzOW1Hdmlfc3l5MzI5VzJYam5ZeVFFNC03Y3hZekhleVJQa0V2Y3RsZnVWNlVrVTNLUExxa0o3amRtZzFsMWpscDBoMEJUZE5UME9jOTRYcW4zS3M3NFo5N1E?oc=5",
+   "temps": "2026-12-16T18:44:14+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Royaume-Uni, tous les foyers paieront une taxe pour financer la BBC",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
+   "temps": "2026-12-16T18:30:02+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "La « remarque » de Trump à Xi qui inquiète Taïwan - Le Point",
+   "source": "Le Point",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOai12aVd1LTdnQU1ZT2RSa2NoX2ZTblRjSlRWcU1yR2x1X2lLZ0QydEZ6UkNDemZuLUtPNks5NVF4MDdSel9tQl9sU2FtZHM2OG9QTlNEeWRpczdpamxrVmNnNnN5V2tTUG9hNGVzM0IwWld4amN0RTA0OFpHek9mdGx5TExXVmhnWUw4cTM5cGV2NUJKS2VfdmJkVlh2R2huR2RtYw?oc=5",
+   "temps": "2026-12-16T18:05:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Foot : le PSG remporte sa deuxième Coupe intercontinentale en battant les Mamelodi Sundowns (2-0)",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre",
+   "temps": "2026-12-16T18:00:41+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "A l’occasion des 25 ans de la disparition de Léopold Sédar Senghor, retour sur les multiples facettes d’un poète",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/livres/article/2026/12/16/a-l-occasion-des-25-ans-de-la-disparition-de-leopold-sedar-senghor-retour-sur-les-multiples-facettes-d-un-poete_6822259_3260.html",
+   "temps": "2026-12-16T18:00:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Allemagne, l’extrême droite va résilier les accords sur l’audiovisuel public dans le Land de Saxe-Anhalt",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/en-allemagne-l-extreme-droite-va-resilier-les-accords-sur-l-audiovisuel-public-dans-le-land-de-saxe-anhalt_6822256_3210.html",
+   "temps": "2026-12-16T18:00:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Coupe intercontinentale : le PSG domine sans forcer les Mamelodi Sundowns et remporte le titre",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre",
+   "temps": "2026-12-16T18:00:00+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : au moins trois morts et plus de vingt blessés dans une série de bombardements russes sur Kharkiv - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYi1TcWZZOHlCN0VwaVoydHg5dnYzRTlTcThEcm5MWmwwWk1kc2xnNFVXMTc4Vy1MTktvMTVjNV9lNzZvdFhwd1Bfdm9iUzJnUDZiMUNhNGc4b21GTjlpWHdqWTRkUkxEMWJ3TGtzQWJ5OUVneW84S1pvUlRZMG9PakllR3Z6T1JrdGZVTjUza29tNFZWSGVDZkVnSldKQldwcDVWYm1jTXc2dGZIY2FLMDJVZXlSMFNqQ2xUMm04c29VMnlVMVZTaDlsMVhqUDNxNEdrV0plZGJPZmhqZi00MEdKZWNKc21Ib3FwSnF0RnJSNFFiVFpVRkd1NExWM1hxMUhsdTA1YlpBblhkMGFNR2EzWkc4NWVvUFZsMmoxZks?oc=5",
+   "temps": "2026-12-16T17:59:50+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
+   "source": "REUTERS - Abubaker Lubowa",
+   "url": "https://www.rfi.fr/fr/afrique/20261216-ouganda-l-arrestation-de-mugisha-muntu-suscite-une-vague-de-condamnations",
+   "temps": "2026-12-16T17:59:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "«Il y a eu une baisse drastique du prix de la cocaïne en France pour toucher au maximum la population»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261216-il-y-a-eu-une-baisse-drastique-du-prix-de-la-coca%C3%AFne-en-france-pour-toucher-au-maximum-la-population",
+   "temps": "2026-12-16T17:59:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/sports/20261216-face-aux-sud-africains-du-mamelodi-sundowns-le-psg-s-offre-la-coupe-intercontinentale",
+   "temps": "2026-12-16T17:56:17+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Volodymyr Zelensky, président ukrainien, invité exceptionnel de BFMTV - BFM",
    "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQTFZQXdaWFRoNTIzVWFndDJWZW40VkpsYmplV0EtRXg2Si1ibFFDbk9qNmtOd2cxOHdGX3kxX25wNU1vZmU0RkE1NjRLcEpad3ZoZGlGNHFQQ2VLMnRENmVBZGNKZmtTUXVRaE1iblM5cHdBUGs3STJRZzV2TEdLZGF4V3lYLVVqbF9hV2owYUVpclc4b1lYLTRORGlvcldTMU84M3VUUFQ2VHR6UmN0QUVVT19OMnYwTXFkQmgwdkpTUUVWanNXRk5PdUNMUmh3ci1OQ2t5aFpmUVY1cDRDb0JWMUFlY09ObVZVN1FIajFjaElyTHY5X2lETFNVZ19NN2NkVUtOazRReENLRzRHXzNPQ3Z2UlpWTGlTSEtpeWZuS3N6RDFOUk5JRWFaaUdxVzFDbjNhaEZ3MTVVLVgwdjNHLTNPaFUxSVE?oc=5",
-   "temps": "2026-12-16T09:28:08+00:00"
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbzc1cWxvc1lza255Slh4cnVsdHNKekJpY2ZKSHRlVnpxYnh3VU83TGNNUlZGZzd4OWxGNjI4QUFwRENTVDd3NEd4b2VMTEtxVzlUeUduRWowX3UyenhJVGN6OWs5b3VmR2RhM1dhTzA2QXBaVFhoWlhOVzdseE04M0VBN2F6bGxOd3Mtam9GZ1hseUNlb1dqN2p5WVFtbE9raVZrclRQcmpNRjdhZU1aXzcyN0hISU01Y1Awc0lDYjNpU0p3bC01REpuQ2wxUHR0dm1CX2sxNHJZQQ?oc=5",
+   "temps": "2026-12-16T17:54:44+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Qu’est-ce que le projet « Freyja » ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261216-qu-est-ce-que-le-projet-freyja",
+   "temps": "2026-12-16T17:54:41+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Fès : plus de 39 MDH pour réaménager le parc d’Amérique latine - Yabiladi.com",
+   "source": "Yabiladi.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkMtcXA3UHdFejZrYmhhYmZBemxnZUxJcWJ3MHpUSDZhN1J6TGFSaldmQ3JOX1NoeWR6b3RfZUhvcTZYVkkzZWpYS24wWE04V3F2WS1oMFdBdkVIV2J3U29qbjQyZGwwdVhrM2RLWnpLeEZCcmNrTXJ5dTBzdV9GYUJjTEhPVVAwSkNOV2xJN0IzSjJO?oc=5",
+   "temps": "2026-12-16T17:54:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Rwanda, la nomination d’une ministre des mines, pied de nez à l’Union européenne",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/au-rwanda-la-nomination-d-une-ministre-des-mines-pied-de-nez-a-l-union-europeenne_6822254_3210.html",
+   "temps": "2026-12-16T17:51:52+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Malawi : la mine de Kangankunde débute sa production",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-malawi-la-mine-de-kangankunde-d%C3%A9bute-sa-production",
+   "temps": "2026-12-16T17:46:27+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’Union européenne célèbre son « accord du siècle » avec l’Inde",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html",
+   "temps": "2026-12-16T17:43:49+00:00"
   },
   {
    "cat": "Europe",
-   "titre": "Renforcement de la coopération entre le Tchad et l’Union européenne - EEAS",
-   "source": "EEAS",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXpmTlB0N1VQVXc3bnRuZTMxbnVEMTRiLTdvSUJmNFpxd3A0d3Y1dEhMMzhJZ2JROXFickNZT2dwUmdhRlBRQV9PSC0tMjl0YTBLbV9tdzNlTHhfSWNyeVpzU255ZG81ZVc2ZFppWGdTNHZZNGY4bWY0Z2lIRlJ2VmtSRjZmYUstMVA3dnBBQi1YU1hTRGdjaUNXX251Ry1Dd1ctLXdoYlpVRXU5eDFiTWpmWFA4WFRsUlE?oc=5",
-   "temps": "2026-12-16T09:27:46+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine - Le Monde.fr",
+   "titre": "L’Union européenne célèbre son « accord du siècle » avec l’Inde - Le Monde.fr",
    "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk9oWmNmQm1lYzJ1aW9hRHV1Yl9KclZWRlkzal9BM1YzdERrVHhzQ2ZrYjdtM2NBV2RKZm9sT2RWZmdOY0dTODNNRzhOVGQta0ZxTF9WVjJSWlpRR1lfUmVrclhvdFB2TF9Fc3VRR0l5SFVhMlNVWTdnYTZXakllZzdSTjdNT0xfWTZsR0pDZVI5UG1oRFJuWUVDdWFKVm9DQWdrRnp5YTAxbjVVRGVBYmdIVWVIcHNWZFljcWtyazBuUkhOZWxtcDRtYUJqX2xtMTdjT3owVkhKc0hKbWNxTWpB?oc=5",
-   "temps": "2026-12-16T09:12:22+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Attaques \"hybrides\" russes en Europe : une menace réelle pour quels objectifs ?",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261216-attaques-hybrides-russes-europe-menace-r%C3%A9elle-pour-quels-objectifs",
-   "temps": "2026-12-16T09:09:22+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le PDG de Nvidia reconnaît d'autres liaisons avec des femmes étrangères, selon le «New York Times»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-le-pdg-de-nvidia-jensen-huang-reconna%C3%AEt-d-autres-liaisons-avec-des-femmes-%C3%A9trang%C3%A8res-selon-le-new-york-times",
-   "temps": "2026-12-16T09:04:49+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
-   "temps": "2026-12-16T09:02:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Alex Karp, le fondateur de Palentir qui méprise l’Europe pour mieux s’y réfugier",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html",
-   "temps": "2026-12-16T09:00:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "\"La solitude des professeurs est infinie\", Yannick Haenel met des mots sur le malaise enseignant",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-la-solitude-des-professeurs-est-infinie-yannick-haenel-met-des-mots-sur-le-malaise-enseignant",
-   "temps": "2026-12-16T08:59:22+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Un « Watergate grec » met le premier ministre conservateur sous pression à quelques mois des élections",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/16/un-watergate-grec-met-le-premier-ministre-conservateur-sous-pression-a-quelques-mois-des-elections_6822167_3210.html",
-   "temps": "2026-12-16T08:58:26+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : « Freyja », le projet de système anti-missile, sera au centre des discussions de la « coalition antibalistique » entre Emmanuel Macron et Volodymyr Zelensky",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-a-l-occasion-d-un-echange-de-prisonniers-entre-moscou-et-kiev_6821338_3210.html",
-   "temps": "2026-12-16T08:57:45+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Tensions en Asie : La Corée du Nord tire un projectile non identifié vers la mer Jaune, au lendemain de l'annonce d'une révision de sa doctrine nucléaire - L'Indépendant",
-   "source": "L'Indépendant",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMXQyVVZMQlBhUC1iM29ZakJwM1V5TVdwT2kxaEROTHd6U0tyVVBIcXJoeVNDZ21lYU1Vei1OSENycU52NTVmc1FWdTJfdl83NVpFMTgxY1Q3VDBPVXFrYXM1TXA3TVpQcW1uSGYtTXFKQ3pLZEIyS3BFd3Z6T0dhc0JIS1hYUzhyYkh5dDhONHRJTTdkamtzTGdCZ3c5eUN5MHVzeGh1R3Q4T0pWX2NrQW5QUmlKVm1aWmFXcHkwQ0tXWDI1Nm1Xd3JZcnU1NzB1Q2R0cE5RaFNSUTV4elhHb2ZCeFlobkZHdTY0RnhiTmpFSFlhSVpsVjB1VHZEN0twRG9MXzZoN2lrVzVfY0sxTW5SbkRjOV8zcmJ3Zm9CTDJwcVdrajdN?oc=5",
-   "temps": "2026-12-16T08:54:00+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "L’Iran Affirme Avoir Lancé Des Opérations Pour Briser Le Blocus Naval Américain - i24NEWS",
-   "source": "i24NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdkhLVy1HZnBVRlM4TW9xOFoxd0I1YWpRWmlYV0ltNmZGNGJBaWVKZnZ1SWRCS0dDTS1JdC1RcjYzZml4US1Pc1d4QVVXX0t3WnlVQXYwa3pwUEp6aVpteVg2YnhkNWFDRWVia3dqWGtQQ0RpTHJIM3lSaF9ybHdQNjgwX0IwTVo2NElnZThIcXRMTk5HTHg1a3YybDBsbmZ4a0J5WFc4TnN1dHpFdGE1YzdlNjdyS21GMkNlOUZiMVFMT2ZrYUtVTUk0bmhCX2p4ekJxSlpuWG9kQQ?oc=5",
-   "temps": "2026-12-16T08:43:04+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Avengers. Doomsday” : la lente ascension des super-héroïnes Marvel",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/stories/cinema-avengers-doomsday-la-lente-ascension-des-super-heroines-marvel_295405",
-   "temps": "2026-12-16T08:42:48+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Kyiv sous les missiles russes, l'Ukraine frappe une importante usine militaire en Russie - Euronews.com",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmdyUnlOSDRpTHM2bXJ0eXNJa2pFTExKWURWR09HNmEta3lvX0o5eHM5Q3RXUk9aMW1tQWExekFqWkhFcHJIUExfNmhTSWlidVAtTzVlZGFtYWpud3JBTHVBWVpHa2Rpam80RDBmQmIxdzNoYzZ6TU5DN2xNbEJjdEMxem5POTlPdVFhSG5Rd3o3YmlEWDF0N2FtbEhxZkYwUG04clNwd0NuS2lfRFNlY3R6UENJSkpjQ3JRUFV3?oc=5",
-   "temps": "2026-12-16T08:39:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Nvidia : Jensen Huang a admis d'autres liaisons avec des étrangères, selon le New York Times",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-nvidia-jensen-huang-admis-autres-liaisons-avec-%C3%A9trang%C3%A8res-selon-new-york-times",
-   "temps": "2026-12-16T08:35:45+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Le baril regagne du terrain, l'Iran dit vendre son pétrole - Prix du baril",
-   "source": "Prix du baril",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbG00LU13eGpYRm83UFZLSzUxNzNtZWdUZ0NZSVpzT1dTUE91YUFHOFJqVS0tWnNjQUxVNGZheXRLaVRXd0JPUWFvejFfX0dEd2tFeHYtdjFqcFo0VnNSQjJIYXJxelBmLTNjSjJoNy1ZbWxVWWU3WjNvQXlNMUREa2hfbHNpYXYxZ3E2TmNValM3SUxSdzNFOGItRVJoVm5ycnZnSHpIWUs?oc=5",
-   "temps": "2026-12-16T08:30:01+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "À Grenoble, la guerre à Gaza a eu raison d’un jumelage vieux de plus de 40 ans - Le HuffPost",
-   "source": "Le HuffPost",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeU1DUExnVGJkVk9QN0xyRVZXNFpLa0Z5WDJsTUxzaXNpRmZzMDZzQW1JNlhiaUZSN1A2QUxzbWF1SkRHZlFhT1RfamNvQ2UtN0x4a0xTeFFYb2Q4eVJCXzIwUkNhN3lrdzlTWWc5RnJRRS1heU4wTnVUUTJVU2ZRTlN2Y3JBaXpfaTdHQ3VtUmVIMnppcHpKVjB3QU1qMzlIS0k5X1NuVE93eUcxZ3FYb1FGLUs0azVnQ3diR0plZno0NjBlZ1dWaXlMc19xN3oxdVdj?oc=5",
-   "temps": "2026-12-16T08:24:19+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Corée du Nord : l’armée sud-coréenne dénonce un tir de projectile non identifié vers la mer Jaune - Sud Ouest",
-   "source": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNExnYzd6aElRelMyR3dJbGpxODl0MXhFb3RjMlU5b0lIUXZZS2w2WXo0SVQ3TFJ4Um9FZTdtcVNQdFZxUnB6WHh6Y05OdVBxQ0hraTczdWJ4SU90dVdBcHpEQ0RnN1dmcVlYNjJHSmJYSDlxOGNSQXlzVFV0Q0h4RHpQT25USzI4ZG8wMWVxczdXNTRCY3JSTTFudk10SWtROXFWR2U4VzcwajhhTExEeDdzNmtQMFV0SWFCYXhYcmROWmNrNEpXVG5xUGpvZllUNnltVmJZM0VNenY0SVhoVVRKMWdGU25OdDJoNW9EdTZhRmZST0oyMw?oc=5",
-   "temps": "2026-12-16T08:21:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Royaume-Uni : Andy Burnham tente de se frayer une place sur la scène internationale",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/16/royaume-uni-andy-burnham-tente-de-se-frayer-une-place-sur-la-scene-internationale_6822163_3210.html",
-   "temps": "2026-12-16T08:11:06+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Au G20, Trump a offert un tremplin à la propagande Russe et mis la pression à l’Ukraine - Le Nouvel Obs",
-   "source": "Le Nouvel Obs",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnhKM21PREhpeXRwNmh5T1ZmLTRqVzIyQ0NZc2JSemQyNXkzZ2l4TU5ESjAxVXV2UkJCeWlJdVYzWkFxMURfNFVaMnVqbzVfOHpnUU83UlA3b1hqeW53QzE1TVp5X0VrcTRlcFZwdG9nUzNuZ3IyR1o2YS00d2JESjMwOW4tVHRYeXUyeFNHQlBiNHRLbldVNlRZaXhZaGJEdHRxTGU0VjRoVGpkaUxRclM1ZFNJVDRfTHdSOTdJdUpjMy14NHFVVVlrOE9ySjZHWEJRTERKakVIZw?oc=5",
-   "temps": "2026-12-16T08:09:25+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
-   "temps": "2026-12-16T07:55:42+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Une crise quasi-résolue ? Le Real a multiplié les voyages en Chine pour régler l'affaire Mbappé - Eurosport",
-   "source": "Eurosport",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWWI1dU54Vm5FVGx5aVI5cThyUzZkaWVqNnVIXzEtMEpZZURBblAycTRDaFFwZVRpeGQ3N3dWczRIakFraUUtWHRUNDFsNWthNU1tblB4aERUWi1haExwLXBHZW1uRXhTYUtPWnJBTk1WRGI1RmFEWk9odW81Y1B4SVBZQ3luREs5Sks2eUlxeVJBNndUYVZwNE1yUEY5a1lZVHhtSVo0MGt0U29fZ3hLMngwTm5wQWc3b0ZXeVZ2NlJ4OEMyU3AzczBGcWdMaUh4UmEteUNTMFNIM1ZELTlUZWN1SERmVEpaMGFyN2RXdzFGUDh0bFMzd21sX2dDc2d0N2ZsQkRNa2hvamJiLU1IVkc1aDQzQTg?oc=5",
-   "temps": "2026-12-16T07:51:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR1kxN0R0R3plbGFrenZnRmhWZXNxYi1Ea3RYTm4yS0EzX2c1cWU5TDZkVEtwWDZkMHR0UU0wME5tLVVLME1sU1Mwd2dXYWFEaFUtZDROcVQxSTdPZ1dVU2JPbFRwZFQ2cHBxSUt6UEdxWEw5eGZILXBWRVIxU3YwcWlJQzhlS0txcjgwSmhVcTFsdWRNanRPaEtlUUdyd09Mc2p4aDFKaW9Dei1XQUtJazZIVFY4ZWNOWl9yZmp5VVJnNS1ycmZUZzVITDFXdw?oc=5",
+   "temps": "2026-12-16T17:43:49+00:00"
   },
   {
    "cat": "Conflits",
-   "titre": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse - Franceinfo",
-   "source": "Franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWXpSXy0yRWtWdG4zZ2s5QW14dXoySy1iVGJRZUwxTWhpRFZJTjlraUp3azgzWVJXVXBEcmdkWmwwOVlpcnlmVnE0ZGp3Z0NILXo4OGNXU2VyeU1ObWgzeWM4cG5kZTJGekp3ZWtQVkk2YVZVRldHUGJnOE9XOTNCSzFiT1dfcXo2ZkpHRTV3ai1RMFhTeEdVaUZjNS0tR0huUEZuUktxdE5nWHpYaXB5bDNlSjlIdDFjdlVSTDd3RHFiWmxWRXdhN3dCVkNlOGZfdzNPNFZ6bkRTMGpvZHlsX21kT3h5MkE?oc=5",
-   "temps": "2026-12-16T07:50:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261216-ukraine-face-aux-frappes-russes-l-industrie-fait-appel-%C3%A0-la-d%C3%A9fense-antia%C3%A9rienne-priv%C3%A9e",
-   "temps": "2026-12-16T07:49:46+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Fusion nucléaire : la Chine a-t-elle déjà battu de plusieurs heures le record établi par le CEA à Cadarache - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQk04dTdhRWkyTE4xMHlCaThrd3JvTGZWc2tPMDBQM0tiQ3JVMVZJLVdETlpqVHI0M3BFb0k0NzZLVUNuZ0V4VkdRTEZlekZRLUc3WkllY2I5SGtMdXQzaFVWRExOOF85NXEwTW1YdmxRbzBCMFRYV2F5Tm8tZnNFRU9PQjVrQ0gwelAyYl9Nb0lzTFh6ZENRTDBmWG43bWtGbE5KR1p3NzlielRsZmhZZFFSV1YyLUhuc0prQ2oyMjhzMjN6Z3NFRlVwcUlyQmVIdjRQQ1YxT3FZQXZZa3pXRmFDamQ1V2RpUGdhMlh3Y1VyR3U2amVGR20ySWI4cEhqOEZPWlBaZDZmZw?oc=5",
-   "temps": "2026-12-16T07:25:00+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Polémique Mbappé. Le Real Madrid se rend en Chine pour apaiser les tensions et tenter de rétablir ses relations commerciales - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQeDc0LXVmUFZHZXVqRVJucGprS3A3OWpfSUwwODJ2VVBheFVyRlZfbFpyX052M0FaSU1IdEhqNFNJVGg0MlN5R2tMY2ZhT2Q1aEdwaE5Mbzl4cVFqYXNYWjRFcjRCeG1CR1Q1TXRBeVU5dXVndWJCNG9RbUlQQnViaHM2NkV4MERVUzZDR3BVTDEwRDBBbGlCTlRaNnRVckVjS0IzYXgyUUpGOVhYTkZfX1VNU2pFZmVwV0pHNHUwSWd6NFgxM0VhNHNWZkxPNUQybjQyZFVfWDBzX2hjS1g1bm44M2s0czBHVlh0MEVRZ2F0dU90Z043TE45Y3U2SUJ5Mk5BcGd0M3AzMUJtb1Bxd2V5ZmE4WF84dUprcllFTUpfNW5od2dRb2RKcFRmczlqZ09jNVlrLU9hNTdpcGc?oc=5",
-   "temps": "2026-12-16T07:18:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les étudiants Chinois toujours plus nombreux et toujours malmenés à l’étranger",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/universites-les-etudiants-chinois-toujours-plus-nombreux-et-toujours-malmenes-a-l-etranger_292270",
-   "temps": "2026-12-16T07:14:13+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNjBFMGNaRFhjdUFpT0ZmcW55UXhYU3BjZFY4Q1hHdC1wNlRrRHRSdXZBY0dzRnA3N1VEV2ZsX2swcDRUSWNQUXBSZTJqR3ZhUG9sWVJTSE9KRC1rRVR4dzZIak1iUEFvU0FlNlplVDUzeXBmTGNZTG5FN09kNmRXVFdqME5fd3VZWS16T2NJOHFYS2pmU2plSlNHMWlDQmpsOGR4RFRicFZmMEh6S2s2VmR0Njc0U3pQYkxRdFB6a2hhSUlqeHM2UDlVYjkzalpRYzMxRXQyZTdjS0hQT1VaTWttSW9Od1F4U1VvNkpkM001b1F4Q0hkdklBUy1HZHpaMGVhQU4ySjZBYUFUc2tVQ2s1dw?oc=5",
-   "temps": "2026-12-16T07:06:58+00:00"
+   "titre": "Les puces, nouvelle arme de la guerre économique - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmJFLXAwZHE4ZUV5TWxycFA3engwLVphUUVOR0N6enNoYThvcHRUQlhnaTN5cFZEWnlTU3pScU5fRE1HU3hhUUh5UC1MVTlIU09fZlpVbHdtaW5LVGR5LTdFQk5YVkZBYXdsM29LNUl1WlJGQ0N2bko5TnluWW82SnZDajFRVnJWR3RJWVNtTnpFV2NaeFRBU2xNeHA4cmFrRzU0NGdDUFl0M29PX09QZU1CUkItSmpIUjljcEozQTNYZ19NMzhRcTE4VDFRdw?oc=5",
+   "temps": "2026-12-16T17:38:34+00:00"
   },
   {
    "cat": "Europe",
-   "titre": "\"Seul un être humain pourra décider de licencier\" : l'Union européenne veut interdire les licenciements décidés par IA - Radio France",
-   "source": "Radio France",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMHBVNjcteDZKa0trbVFfaGlzcmlndDJyWkJ0UXpfMHFwWTctQW5aY0RPNkZBLV9tYURBbkV3TkdxVzZXRkFZZW5zcTYxRkpmTnJ0V19wOGx0aFk2X2t1MmZxY0JXbEJ3NE1CdnN1Nl9hZkNGc0ViQ0JZZ0oyUFBDQm9UemFzZTJ3UkJrOVBua1RMUEZNNUZOa0VIbWNhTzh1bEVSZ0xaaDAtSGNfc0pHS3p3ekIzbTY0aWtMZEh6NzFlVTUyR3ZRY3NLUzN4Y1lNVVY4X2YzSllvZEpOMGdHcEpBMnBlcWoxa05qdGoxWnROQlhsZzdpUUIxNjRvRU5acFZVRGhWczFoUTg?oc=5",
-   "temps": "2026-12-16T07:05:00+00:00"
+   "titre": "« C'est l'accord de tous les accords » : l'Union européenne et l'Inde signent un accord commercial « historique » - Le Dauphiné Libéré",
+   "source": "Le Dauphiné Libéré",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdmRUMXdpOFJ3ZGh3dHJzQXBFOURqQWhHeTBkX1BqdUlXdHBjdU9vZlRvS2hFSThFMldlbElFZEhuUk9mYUw5TjBlbWhnOGhvZFVLc2ZibnQ2V2VadFNKMng5ak5VT2xMcWc3QTlqWmlsUWpFVFlBZnVfY05nU21JWmJmdDVzVW9ZbTN2YXRhdjJ0cDFkUHkxSVUyeWNNTTdweEphODBzQ0VnM2JWcHI2N084aEpPTFRFOG1IUDZrNWd1YVAzS0VZN3phQ1hiRTVzSWktZEx0UUVNeDhOUHBrdFJfdjE?oc=5",
+   "temps": "2026-12-16T17:31:21+00:00"
   },
   {
    "cat": "International",
-   "titre": "Hartmut Rosa : « Le rêve européen reste le meilleur antidote contre la guerre, même si l’Allemagne semble ne pas toujours le comprendre »",
+   "titre": "Affaire Epstein : une loi sur la transparence entrera en vigueur à minuit aux Etats-Unis, sauf si Donald Trump y met son veto",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html",
-   "temps": "2026-12-16T07:00:23+00:00"
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/affaire-epstein-une-loi-sur-la-transparence-entrera-en-vigueur-a-minuit-aux-etats-unis-sauf-si-donald-trump-y-met-son-veto_6822250_3210.html",
+   "temps": "2026-12-16T17:30:30+00:00"
   },
   {
    "cat": "International",
-   "titre": "« En Saxe-Anhalt, la société civile s’organise pour faire obstacle au pouvoir de l’AfD sur le plan symbolique et pratique »",
+   "titre": "Iuliia Mendel, l’ancienne conseillère presse de Volodymyr Zelensky dans le viseur de la justice ukrainienne",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/16/en-saxe-anhalt-la-societe-civile-s-organise-pour-faire-obstacle-au-pouvoir-de-l-afd-sur-le-plan-symbolique-et-pratique_6822154_3232.html",
-   "temps": "2026-12-16T07:00:09+00:00"
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/iuliia-mendel-l-ancienne-conseillere-presse-de-volodymyr-zelensky-dans-le-viseur-de-la-justice-ukrainienne_6822249_4500055.html",
+   "temps": "2026-12-16T17:30:07+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L'Union européenne et l'Inde signent un accord commercial \"historique\" - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdTBHanA2VzIxaU1MejlxWll3aWJzc0dMWjloUDlyNEljNHFJMThLU1NpNjRweGl6ZlRqZllKSXZoQ1BFOUUxSEdneDBWZTltcEdKYnRuX0lyLTBUaEswZi1FbmlNV2VoVUVlWE54ZV84WGZUa1QzM0lHZUZGRkxYcGFnMXlOcnhyM3NQeHl5cmpMQVpCOVRjM3JqZXVlUm1IZkRPenBDcENJRjNMeHBnMFo5eElEZlpxLWZ1SERxalcwTG0xNi1IMnJuRVVPcEFMU1V3N2w4UWM?oc=5",
+   "temps": "2026-12-16T17:29:04+00:00"
   },
   {
    "cat": "International",
-   "titre": "Épisode 5: David Lisnard",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261216-%C3%A9pisode-5-david-lisnard",
-   "temps": "2026-12-16T06:48:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "« Aucun gouvernement israélien ne conclura la paix sans un interlocuteur palestinien qui tienne son mandat des urnes »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/16/aucun-gouvernement-israelien-ne-conclura-la-paix-sans-un-interlocuteur-palestinien-qui-tienne-son-mandat-des-urnes_6822152_3232.html",
-   "temps": "2026-12-16T06:44:20+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/monde/20261216-au-g20-de-miami-donald-trump-%C3%A9pargne-poutine-et-accentue-la-pression-sur-zelensky",
-   "temps": "2026-12-16T06:42:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Quand la cyberguerre hybride affecte de plus en plus le quotidien",
+   "titre": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-quand-cyberguerre-hybride-affecte-de-plus-en-en-plus-quotidien-attaques-informatiques-russie-iran",
-   "temps": "2026-12-16T06:21:10+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
+   "temps": "2026-12-16T17:26:20+00:00"
   },
   {
    "cat": "International",
-   "titre": "Coupe intercontinentale : le PSG conclura-t-il son année dorée avec un dernier trophée ?",
+   "titre": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-pour-le-psg-gagner-un-dernier-troph%C3%A9e-pour-conclure-une-ann%C3%A9e-dor%C3%A9e",
-   "temps": "2026-12-16T06:15:41+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est",
+   "temps": "2026-12-16T17:23:35+00:00"
   },
   {
    "cat": "International",
-   "titre": "Centrafrique: le pays a été «une sorte de laboratoire des techniques de manipulation informationnelle»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261216-centrafrique-le-pays-a-%C3%A9t%C3%A9-une-sorte-de-laboratoire-des-techniques-de-manipulation-informationnelle",
-   "temps": "2026-12-16T06:15:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Coupe intercontinentale : le Paris Saint-Germain vise un troisième doublé",
+   "titre": "Ebola en RDC : la mode comme outil de sensibilisation",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261216-coupe-intercontinentale-paris-saint-germain-vise-troisi%C3%A8me-doubl%C3%A9",
-   "temps": "2026-12-16T06:14:43+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
+   "temps": "2026-12-16T17:19:54+00:00"
   },
   {
    "cat": "International",
-   "titre": "Au Sahel, les combats s’intensifient entre la branche d’Al-Qaida et celle de l’État islamique",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/lettre-de-l-educ-au-sahel-les-combats-s-intensifient-entre-la-branche-d-al-qaida-et-celle-de-l-etat-islamique_295427",
-   "temps": "2026-12-16T06:02:10+00:00"
+   "titre": "Au Nigeria, une \"montée en gamme des armements et des technologies de la violence\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261216-au-nigeria-une-mont%C3%A9e-en-gamme-des-armements-et-des-technologies-de-la-violence",
+   "temps": "2026-12-16T17:19:24+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Au Sahel, les combats s’intensifient entre la branche d’Al-Qaida et celle de l’État islamique - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRnRFSjRob1lETzlnYXBNWXR6VGszLVJLSmxkQmg2U1E0SUpJVnlISEZJYjNUVloyUTl0c1BTVzctOWdNQW9BNWl3OWozLWtnaDdCWG9NbFBESlN4ZHhJaDFsaTI0YjhTZU5CcWQ5YmljbER1MGdPTFJYRFVWWmtBaUFEU2NQYUEyZENKNGhHbmdPRTF6b3JEOGxaZVN1aVFLVWg4cmEtRzZ6UzFsenlac0ExX21IMGhjcmtRSWVxc3dXZV9DM3Q2QW5NNWpjeldNM0Etc1czTVR1MlQ1YlFiWEFVN2VZZzNrSkJUci1IUXQxS2U5?oc=5",
-   "temps": "2026-12-16T06:02:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Narendra Modi, affaibli en Inde, tente de redorer son image avec une tournée diplomatique",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/16/en-tournee-diplomatique-le-premier-ministre-indien-narendra-modi-tente-de-redorer-son-image_6822149_3210.html",
-   "temps": "2026-12-16T06:00:01+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présence du RN à l'hommage national à Ginette Kolinka: \"Indécence\"",
+   "titre": "Au Nigeria, une \"montée en gamme des armements et des technologies de la violence\" - France 24",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
-   "temps": "2026-12-16T05:29:05+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEFudE1Vc3duaEFUQm0wM2RlOTAzS2ZWdGNGaXJuN3RzNVc2ampZN2lxZnZISDNlbk5xM0tkMWxMTU1xeVp3bk1DV3hpWFZpWnlTMDZMbXJ0U1FaUkVNOGk2Z1BsZ1FwUVEweWR4LV9MNE4tbGlUaFBFWjhyZ3VNNG5Ed0JYVXBaNGlpRm9xQ0RYMS1xYzZib3NTQlRHME5mNEZYd09EWVN2WHU5cml0ZFd6azREMmZfQjlhcWhrWHhjWEg2VVQ1Vg?oc=5",
+   "temps": "2026-12-16T17:19:24+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
+   "temps": "2026-12-16T17:19:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sommet du G20 : \"Poutine souhaite un accord, Zelensky je ne pense pas\" déclare Trump",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-sommet-du-g20-poutine-souhaite-un-accord-zelensky-je-ne-pense-pas-d%C3%A9clare-trump",
+   "temps": "2026-12-16T17:16:16+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre hybride : un mélange entre stratégie militaire conventionnelle et nouvelles méthodes",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-un-m%C3%A9lange-entre-strat%C3%A9gie-militaire-conventionnelle-et-nouvelles-m%C3%A9thodes",
+   "temps": "2026-12-16T17:14:02+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : des prisonniers ukrainiens libérés en présence des émissaires américains",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-des-prisonniers-ukrainiens-lib%C3%A9r%C3%A9s-en-pr%C3%A9sence-des-%C3%A9missaires-am%C3%A9ricains",
+   "temps": "2026-12-16T17:09:50+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Hommage national à Ginette Kolinka : le RN s’obstine, et “cela tourne à l’indignité”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-hommage-national-a-ginette-kolinka-le-rn-s-obstine-et-cela-tourne-a-l-indignite_295947",
+   "temps": "2026-12-16T17:03:14+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La Turquie peine à gagner du terrain en Afrique malgré une empreinte militaire qui s’étend",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/16/la-turquie-peine-a-gagner-du-terrain-en-afrique-malgre-une-empreinte-militaire-qui-s-etend_6822244_3212.html",
+   "temps": "2026-12-16T17:00:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’enjeu de la guerre hybride est-il suffisamment pris au sérieux?",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261216-l-enjeu-de-la-guerre-hybride-est-il-suffisamment-pris-au-s%C3%A9rieux",
+   "temps": "2026-12-16T16:56:07+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ebola en RDC : des manifestants dénoncent la gestion de l’épidémie dans l’Est",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/16/ebola-en-rdc-des-manifestants-denoncent-la-gestion-de-l-epidemie-dans-l-est_6822242_3212.html",
+   "temps": "2026-12-16T16:53:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Décès en série parmi les employés russes de la centrale nucléaire de Rooppur",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/bangladesh-deces-en-serie-parmi-les-employes-russes-de-la-centrale-nucleaire-de-rooppur_295931",
+   "temps": "2026-12-16T16:52:07+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "De l’Irak au Liban, l’axe pro-iranien joue sa “survie politique et militaire”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/moyen-orient-de-l-irak-au-liban-l-axe-pro-iranien-joue-sa-survie-politique-et-militaire_295922",
+   "temps": "2026-12-16T16:46:29+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Nigeria : Olokola LNG précise ses ambitions, mais doit encore sécuriser son approvisionnement en gaz - AGENCE ECOFIN",
-   "source": "AGENCE ECOFIN",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2dpNDhZd09zX1ptSnlkeGRZU0ZhY21TbmJCcW5GX2ZyYkY4eVRPQjhzWjNIYU1Nbk5FRk10SlJLbjlQZlZRNHBJVEJlb1hSYmVPeU5taG5pZHdaUEtMTldWRGZYZGhfSGVDSmwtVUVvQjlhc3ZOclpXMXJPZ1pOYklNVUF1Tk5kNGJlSlFNNEtZd3BJWUh5UThEbjA0RUFlLUhETVp6SWVPLTlTZHIzNXN4Uko2VGdURWpQSTh0Y1RXSm9NU24tX0VBOEhOZTBjTzV3VUlSbHZWOW5GdUVlYmp1MA?oc=5",
-   "temps": "2026-12-16T05:28:00+00:00"
+   "titre": "Soudan : frappes près de la frontière éthiopienne imputées aux paramilitaires - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalZCSFhJMjg2Tlo2Y0hDX2RRcTlMNzdBWVB6Q19vNVFZRXFqcjRhSlQyUmttT2ItdXF6Sk40XzllX3lEbFZna3BSYVM2bzRmazdCMWp6MnZ5T2p2c0JMaVoxQ2d3UTNyLWhvbzQyUklWNmhhZ3VPdHYwZHdiVW45VU5LZ0pidjZVXzJaTEtjRVN1eFRFVVFpVDhOaWFBNi1fb3lsb210VG1PRk9yd0VONHNNRDNJSHg5dm40cVFCUVRmUQ?oc=5",
+   "temps": "2026-12-16T16:41:00+00:00"
   },
   {
-   "cat": "Moyen-Orient",
-   "titre": "« Les mouettes : dossier Iran » : on a lu le deuxième tome de la trilogie de Thomas Cantaloube, - Baz'art",
-   "source": "Baz'art",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vVUtvd01XSllvdFlPbXBNdkNSQWFhNGFZXzZyWlhUR0hiM2NSeVpXVXlDTkpTTE40YjVORWNxMWVuQ1ctZDdOSjNRTDlPeUZXVVNxa3hDeHpFWUxuaFM3WXRza01FM080NFFWVktxOA?oc=5",
-   "temps": "2026-12-16T05:03:00+00:00"
+   "cat": "International",
+   "titre": "Haïtiens expulsés des États-Unis: «Dans de telles conditions, il est difficile de reconstruire sa vie»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-ha%C3%AFtiens-expuls%C3%A9s-des-%C3%A9tats-unis-dans-de-telles-conditions-il-est-difficile-de-reconstruire-sa-vie",
+   "temps": "2026-12-16T16:37:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Mexique, le Brésil et le Canada veulent faire front commun face à Trump",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/une/une-du-jour-le-mexique-le-bresil-et-le-canada-veulent-faire-front-commun-face-a-trump_296018",
+   "temps": "2026-12-16T16:31:06+00:00"
   }
  ],
  "avertissements": []
