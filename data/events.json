@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-17T22:44:24+00:00",
+ "updated_at": "2026-12-18T01:48:10+00:00",
  "events": [
   {
    "id": "politique-0",
+   "cat": "politique",
+   "titre": "Iran : Pezeshkian estime que la guerre économique est plus dangereuse que le conflit militaire - Anadolu Ajansı",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-18T01:48:10+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2FaLWNKUU81N3BuRVVjQk5iYlhPY3RBOG53bGItUmpmRUtCS0t5cHktejVaNVNsekFPNVNFYmNiX0ZrYnhZTWZwVFByVXFDUzJXVHEydHhYU1dJZElmZHBlRWNXYWZOMkFJM1Zaand1SGxqa3o2akJ0OUxLeDFXMUVac1hzakdSdjE1UmR5RFdPZk84bGNlcWRuaXNoQm41TFhFUkV1bno1ZnpPeDFhTGVWUXotYlBncFpRNmZYMUZOM2lZMDR0bjJSMFNIS0tsVHc?oc=5",
+   "source": "Anadolu Ajansı"
+  },
+  {
+   "id": "politique-1",
    "cat": "politique",
    "titre": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 7.5,
    "lon": -5.5,
-   "temps": "2026-12-17T22:44:24+00:00",
+   "temps": "2026-12-18T01:48:10+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
    "source": "France 24"
-  },
-  {
-   "id": "politique-1",
-   "cat": "politique",
-   "titre": "Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 32.4,
-   "lon": 53.7,
-   "temps": "2026-12-17T22:44:24+00:00",
-   "gravite": 1,
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain",
-   "source": "via REUTERS - Majid Asgaripour"
   },
   {
    "id": "politique-2",
@@ -32,7 +32,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-17T22:44:24+00:00",
+   "temps": "2026-12-18T01:48:10+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
    "source": "Le Monde"
@@ -119,18 +119,6 @@
    "temps": "2026-12-17T08:18:47.039000+00:00",
    "gravite": 5.0,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u6nv",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "55 km au est-nord-est de Ossora, Russia",
-   "lat": 59.4585,
-   "lon": 163.9458,
-   "temps": "2026-12-16T23:36:59.391000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
    "source": "USGS"
   },
   {
@@ -280,11 +268,67 @@
  ],
  "news": [
   {
+   "cat": "International",
+   "titre": "Cuba : des dirigeants du régime communiste ont demandé l'aide des États-Unis pour fuir",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-cuba-dirigeants-cubains-demande-aide-etats-unis-fuir-miguel-diaz-canel-marco-rubio-donald-trump-intervention",
+   "temps": "2026-12-17T23:38:22+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
+   "source": "REUTERS - Gonzalo Fuentes",
+   "url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
+   "temps": "2026-12-17T23:18:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Cisjordanie occupée, sortir de l'enfer des prisons israéliennes: «Ils nous ont brisés»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261217-en-cisjordanie-occup%C3%A9e-sortir-de-l-enfer-des-prisons-isra%C3%A9liennes-ils-nous-ont-bris%C3%A9s",
+   "temps": "2026-12-17T23:05:36+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Afrique économie - À Sèmè-Kraké, le Bénin et le Nigeria veulent faciliter les échanges et traquer la fraude - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSFBKd2JMLS1qRWdJWE1tM2hJTGV4TEFhclVYQ01OQ3JJdHhCRldIb2xkLXpCamdkRUxxX0c3Ym5XTGE4NkNsbHZCcHJiT0FkYV93bjBOWWVCSHBKRnRONlRhbHdfVmp0alBDaHJUUnB0OGdpUHZlNkhWVFVKYk9odFMydnNpdDZJZVF4djFmLWxSZFpVNDhWa0NQdjBfdWRlOV9lRzc0NjAxRDdGeDJNSkJfUWY3b2ZoOVdKWG1aMHpXeTFGX3YzSk9obkY4LVQxQUplYld3Y0Q2SmxSd2RldVloUk56b2d3NkRJdkhKOHBDLXBVTjhfSG5XYnRmVVBNMDdSWHVwT3lwa00?oc=5",
+   "temps": "2026-12-17T23:02:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Congrès américain interdit l’importation de voitures chinoises",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
+   "temps": "2026-12-17T22:50:13+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ce serait \"super\" : Donald Trump enthousiaste à l'idée d'un ticket Vance-Rubio pour 2028",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-etats-unis-donald-trump-presidentielle-2028-ticket-vance-rubio",
+   "temps": "2026-12-17T22:47:03+00:00"
+  },
+  {
    "cat": "Conflits",
    "titre": "Conflit armé en Ukraine - Église catholique en France",
    "source": "Église catholique en France",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS3E3bHRWUXRVVDNaS0x3ZXg2dDNic2RVLUFYQ1BpOTNJdk1jQUYwY1hraVlEX0V1di1WSFk4YjFvQVhUN2pkd2JoSXV3WjRaSVdieXFRMXRnSDVLdzVwa24tTl9zaGxOakRGcUNsUFVpTV9jbklfT1gyQnQyclp0ZVdGSkkyV3YydVZFQnIxaGk1QnR6NmhpMHhRUXRoX3U0aE43dTRaaU91MXBtTnY5Ni1EQVZhUGlkSThWa1d2RzU0dk1BbjVzU2JBcnBUeHJEdVUw?oc=5",
    "temps": "2026-12-17T22:38:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Nvidia: le secrétaire au Commerce Howard Lutnick renvoie les responsabilités à d'autres, les sénateurs furieux",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-nvidia-le-secr%C3%A9taire-au-commerce-howard-lutnick-renvoie-les-responsabilit%C3%A9s-%C3%A0-d-autres-les-s%C3%A9nateurs-furieux",
+   "temps": "2026-12-17T22:36:48+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politique de déployer une infrastructure satellitaire - Assemblée nationale",
+   "source": "Assemblée nationale",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOQzVrLTU3Y292SThBTVdFM19GcDNsclJRb0laNkhydjktYzhnekF1dWdDY0kxZnAyWlNMbEtlVUZBQnlpQ1NpVndlcHB5ck1FYmFwb1dOdVNULTJkb29meDNiZ3BCcWprOFJxZzVNZlhxNTQ0eDJWYUFjVTBCUTNHaVh0UEduWWlGa0dKM3hBWkY3TkJaYVZNRW90bVBVS3FRcDZiWW9QbjBqNXpQQ29Gc3hSWGk4Yy1fak5vcjVlMm5DX0ZPcHlPbmdXR0E5Y0lkSmRrSnlBc2FQWURsNnd0c2FLbGQwSmFCS1BTN1ZVN3l3c2tBTVpyY2VkcDFSUGdnckhKR1o1OG9ybnYzZWlwSFkyVDhCRGFoeFZwRG1CZlRhSkxCQjNpM2RSQVlmai1KaGgyaEpQM2tFRXRaT0NGYnhFdnlWOEd0ZXgwbU93cHNHWHI2?oc=5",
+   "temps": "2026-12-17T22:32:22+00:00"
   },
   {
    "cat": "International",
@@ -329,18 +373,18 @@
    "temps": "2026-12-17T21:03:43+00:00"
   },
   {
+   "cat": "Conflits",
+   "titre": "Iran : Pezeshkian estime que la guerre économique est plus dangereuse que le conflit militaire - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2FaLWNKUU81N3BuRVVjQk5iYlhPY3RBOG53bGItUmpmRUtCS0t5cHktejVaNVNsekFPNVNFYmNiX0ZrYnhZTWZwVFByVXFDUzJXVHEydHhYU1dJZElmZHBlRWNXYWZOMkFJM1Zaand1SGxqa3o2akJ0OUxLeDFXMUVac1hzakdSdjE1UmR5RFdPZk84bGNlcWRuaXNoQm41TFhFUkV1bno1ZnpPeDFhTGVWUXotYlBncFpRNmZYMUZOM2lZMDR0bjJSMFNIS0tsVHc?oc=5",
+   "temps": "2026-12-17T20:54:20+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
    "source": "France 24",
    "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
    "temps": "2026-12-17T20:41:06+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : l’Égypte signe un accord pour former une nouvelle force de police palestinienne - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbC11bnhrQmlMNDFzUEZ6Vk1wZjVwR1N0WVZXVUdJalVOTk9SbF9fNUFEbmNpOWV6aXRPY0tTbXdmb0x5X3VqZE16ZHA5cUxnc1k3a0lzX0N1LWJ1MlFDLW5iUVhvbzZuOE9FX0lDMzgyTGhNbGRPUUtzV1lOazFYYkRoX01tS0h3eFFGa2xONTd4VVFCWDZta29aSzBXUFBJQXF6MGppZ3o3M3lxSHFFMk9ieEhVclMya3IwRC1tdjBLWUdjSVZNOGJrWnU?oc=5",
-   "temps": "2026-12-17T20:39:45+00:00"
   },
   {
    "cat": "International",
@@ -357,11 +401,25 @@
    "temps": "2026-12-17T20:32:31+00:00"
   },
   {
+   "cat": "Ukraine",
+   "titre": "Les Russes sont derrière la fausse conversation entre Macron et Burnham - 20 Minutes",
+   "source": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQk5nelpKTnRYajhKYWNaZHlwOUd4YmZhR1BoMnJIeFl0Z01tOUhJb1dJemVfd1F2U2ZYNTdhX3c0VlVvOWRxMkwzQ0NNYUFGcWRqQVdCaktJbnFDM2VSTHdIRl9KRVlTUVFNckpkdUJqRzlUUkEwNVlEWTdtejlsR1RzZENBb1hqWFpZc3UxVDljWGlCcF9zNEw0SjVrcUoyWXJROEc0NUJYa3ZpLXFTOVFaVWlTMHJqeDkyQUVUbVVUb3RxWjlpSmtiYw?oc=5",
+   "temps": "2026-12-17T20:28:00+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Ligue 1 : les sanctions du gendarme financier contre l'OM et l'OL sont tombées",
    "source": "France 24",
    "url": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
    "temps": "2026-12-17T20:25:26+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L’Union européenne charge TikTok d’une amende record de presque 2 milliards d’euros : des fonctionnalités de l’application devraient bientôt disparaître - Centre Presse Aveyron",
+   "source": "Centre Presse Aveyron",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWDhESm9uQnAyOFRGYWRLaU1FWFRrVkRDSC1WZXpybmJhQUhXMlBwLWVVX0ZxdEhsM2VhR3Y1OHhyWWF3VWU4c2h5ejNlZmtWR29VQjJFdW5tVUFyamVkZHh2NnZQUFBMZWZtTnFuNmJERnVKV2R4eGJudHNoejlDRlRmd1VuMDJYS3J2bS1qRktvYnJ1TXU3ekN2aG8xSXNIZ1dQUXNmbUNMVXFrU1RMWEhrcUw3VHd0ZERqbWRkSXVGYU44ZDVOTmJYS2UxUW9MRHp0YjctS3g0Q1cyUlpQY1dYZzMyUUFVT1JHdnlPdjF2RmktbElnb1c3RU8xcnJyS1NHYW5lU19Nc040eWNRaC1YNzd2bTVfTzlyLV9tcFRCUmUyckc4S3h3REcwQQ?oc=5",
+   "temps": "2026-12-17T20:16:00+00:00"
   },
   {
    "cat": "International",
@@ -378,11 +436,11 @@
    "temps": "2026-12-17T19:21:04+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "L’armée russe recrute des mineurs en Ukraine pour des sabotages et des meurtres - Le Point",
-   "source": "Le Point",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSHhpN3dhUkFZZWlaM3U0U3lmdHR0Ylp0Y2RldUZ6Um1tUmVXR3BaUF9WZEhQWFBiejFDWXVwX0pZeS1vOXFkRXoyWXRxVl9EOHlnM3JaRG1vSzU4SE5JZnJWU19tQ0RYbzZGOW5acG1LZlJZc0twY1pxUkRBdml3SFZrcFljOTZ6clR2VlZBeG5pcnlqSW4ydmRTT2JsRFBKYTNkTDR1OFVtakN5U0VpZmxKOEhQWVBrcm1PMHZCTjlsbHBNUjI0MkxRejMyNVRB?oc=5",
-   "temps": "2026-12-17T19:00:00+00:00"
+   "cat": "Asie",
+   "titre": "Chine - Welcome to the United Nations",
+   "source": "Welcome to the United Nations",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16S0I1YnRFQmNyYS02N0NzeEdkbWtLUXcyS1R5Wkk1NjRESEJCa2dSbi11WG9UZWxMeWhzZEFYTHRxeUpEWlVteTJuWQ?oc=5",
+   "temps": "2026-12-17T19:10:28+00:00"
   },
   {
    "cat": "International",
@@ -432,6 +490,13 @@
    "source": "Les Echos",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmctY3R6OWpWXzh4VmhReFRDNG1oRFpjSFVlN09kell2dEV3UXF3djJDSzNTbS1rbk0zeFpSNmliUnZkcUNId1U3REVUV1h3bzRsNW5ZekEtVUFiUF85TTl5RGFfNk5zc2dqMjljUDlVX2p5TFlXZkhvNzZ4bXdtV0EwdHBsUGNseGxjTW04RGdJckY0LUplbWU1dGsyRWQ5RU15YVg1RjNBLWZLRGhaSWxMUDVyR3J6SFJKYjJsWDF2TG10MFNVWDk1QldxWmdIS1AxN3NoWnpGWXZpanQ2TjloSVV1d21X?oc=5",
    "temps": "2026-12-17T18:34:03+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Reconnaissance de l’état de catastrophe naturelle pour les communes de Bouchain et de Trith St Léger - VA INFOS",
+   "source": "VA INFOS",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY2I5S0RBWUZqM05YVnRnX1BmaWxoZFJaNm9jQVQzOXN4cHFQR3ZYQkRZbWdoZkF2ajF3SERHdWREOFdlc2N2cl9PSWQwSG1sWmtKMzh3aUxNWHRHUWJXdUFKVmhiV2tBSVNhOTBlUEtLWkNsU0pDdWtxX3VVU0VvRjgxeXdPZkJ3ZlJ4NUJaMVhobVAyb1FqWk85OEhtMURxcmF0RG5nS2tyc3Vpd0ZCNUhaZ21jRkZMWjNLTk96V3Y0VGpZbVNrbW8taw?oc=5",
+   "temps": "2026-12-17T18:28:16+00:00"
   },
   {
    "cat": "International",
@@ -512,20 +577,6 @@
   },
   {
    "cat": "International",
-   "titre": "Ukraine : l'UE accélère le rapprochement avec Kiev après le G20",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-ukraine-l-ue-acc%C3%A9l%C3%A8re-le-rapprochement-avec-kiev-apr%C3%A8s-le-g20",
-   "temps": "2026-12-17T17:32:23+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "France : la Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-france-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalit%C3%A9-de-marine-le-pen",
-   "temps": "2026-12-17T17:31:17+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/17/l-iboga-la-drogue-gabonaise-qui-interesse-la-recherche-mondiale_6822601_3212.html",
@@ -550,70 +601,7 @@
    "titre": "RDC, Nigeria, Maroc… Ce que les inondations coûtent aux économies africaines - Jeune Afrique",
    "source": "Jeune Afrique",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc1A3RGdDSjBwNUdsSDlYMlNNR24yRFotbFhrLXZCTmZIdE1ra0Q5cnd4MmROWWFDTVhJN1dwbVNfY0N5Y2QxT1FLbHpwR2lnY1FSWXZaajQ0MDRUZ3JFbVJwNXJEa0g2RWVYdTRYUHU4ZXJsNUJyWlBralVNaExkUTRjS2NVUUk2bXkwVjY1TXR2blVkRVhmLTNJS3hkX2RXT3lHeWxtMDZneFBEQVhKV25zcXREWTlNMk1B?oc=5",
-   "temps": "2026-12-17T17:25:36+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le Japon s’émeut de la mort d’un militaire lors d’un entraînement aux airs de bizutage",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/armee-le-japon-s-emeut-de-la-mort-d-un-militaire-lors-d-un-entrainement-aux-airs-de-bizutage_296162",
-   "temps": "2026-12-17T17:13:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En France, le Parlement met fin au «devoir conjugal»",
-   "source": "AP - Francois Mori",
-   "url": "https://www.rfi.fr/fr/france/20261217-en-france-le-parlement-met-fin-au-devoir-conjugal",
-   "temps": "2026-12-17T17:11:36+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "À Gaza, la visite porteuse d’espérance du cardinal Pizzaballa - Aleteia",
-   "source": "Aleteia",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdobFd2YjUzaWFkeTJRTmNfNDI0bUxqWDZpdzBFdXNCVXBodzNqS2owX2IxVlhnVEdGWXFjaFVsLUZ2X1lKWUpOM1pkZUlteVdKQTROeGhHdU5zN3Z3WW1fVGZxN0kzUkxQcm1vZ0ZaY2JjcGswY2lsUDlVV2JNeGdqNFJIUzZRY2taRm1OQ09OaTZrMkx4aENn?oc=5",
-   "temps": "2026-12-17T16:59:57+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "France : la Chine se met à acheter notre dette - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1VHNU5razJZLW9oRUg0c3pQQ2VXaWVJTWxvaXFKckdudEV2U0k2Wmg4N2FFOGp3bXhuNHRhdGZBS3RIVXF1aEZveFlhM0taYTN6aUZVLUU2X0xENTI0OVYxcndGeU0zQjlXRVU0VzdkUmtzRjdLdVJ3ZndjWWdfNDlFbkY1enBkVFpLY2lZRUFnYXFWMWhWcUxWUmtxaUZDVXZ0TA?oc=5",
-   "temps": "2026-12-17T16:59:48+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Nvidia : au Congrès, le ministre du commerce, Howard Lutnick, se défend de « laxisme »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
-   "temps": "2026-12-17T16:59:27+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Nigeria : les \"Mining Marshals\" déployés contre l’exploitation minière illégale - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUGpmTnk5MzFuODdfaGU0SVZNTFN2TjROM2tBRkhBM256OGI2ckNOSy1DN042cC1VNDQ2ZEJfdHZCbmZGTk5TYTBFcG1maE1tVGlMbXl2X3RYczB2azI0UkxBN2ZHMHhhQ0xxRVFXeFVuRHdKYUpTc3lJb0VrdHE0SnVRbnRvSGR4aHZNWmRtc1hDaHM1UExsLUppYVFGUWlwbTRRcWI3eHE4VzhxTndJd2ZnWENEZFZHQkZxbDczaGFkYjZWcWhCQlU4Wkt0dVFVWW1nZWktMlkwRnp1X0l3cnFB?oc=5",
-   "temps": "2026-12-17T16:53:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En 2026, l’IA prend toute la place des mots de l’année",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/stories/langage-en-2026-l-ia-prend-toute-la-place-des-mots-de-l-annee_296015",
-   "temps": "2026-12-17T16:52:20+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "La Chine et la France sont perçues par les Ivoiriens comme les principaux modèles de développement de la Côte d’Ivoire - Afrobarometer",
-   "source": "Afrobarometer",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZXJjeWFmZkNycER0SVpSR3dfX0R5b2dhSFZZNXpNY2F1ZHZZdjRIV3d3MGM3T2pEWDRPQzBZVm5vMTJya3FWaTZNRktjQTNod3RQTklTYnJCZURlUldieU1EaU00bEs1SWZ0eTh0aDNId0JjTDJXbU54VUd0UUUtX1dlNkxVa1Vzdm1uT21jaWZUWHlGR0xrNGFwQVZHMUZMSWtJcmdkcmhaQy1ZXzFVRFFHWkh5eGFUOHVUd2hKT0tTc3pwU1BRMW5UM0pXM3FKVHJ3U2VUcURBMHBtc2JtbUlDNllqd1JoMzBldWFR?oc=5",
-   "temps": "2026-12-17T16:52:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
-   "temps": "2026-12-17T16:38:20+00:00"
+   "temps": "2026-12-17T17:25:16+00:00"
   }
  ],
  "avertissements": []
