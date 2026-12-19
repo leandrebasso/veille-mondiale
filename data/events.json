@@ -1,89 +1,113 @@
 {
- "updated_at": "2026-12-19T17:21:00+00:00",
+ "updated_at": "2026-12-19T20:23:38+00:00",
  "events": [
   {
    "id": "politique-0",
+   "cat": "politique",
+   "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 31.0,
+   "lon": 34.9,
+   "temps": "2026-12-19T20:23:38+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-1",
+   "cat": "politique",
+   "titre": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-19T20:23:38+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-2",
    "cat": "politique",
    "titre": "Guerre en Iran : les démocrates veulent enquêter sur les décisions de Donald Trump - L'Express",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 32.4,
    "lon": 53.7,
-   "temps": "2026-12-19T17:21:00+00:00",
+   "temps": "2026-12-19T20:23:38+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMXg3SGFCZDlWa0RYeVBMZ3pINlEyWUh4VUJvZlA4RHlBaC1ZWkR1SlJUaURrZUtxODZFaVdMcXU2ZHNMUU0wTlM4VUZQMkduWV9xM1BIb0FVVTZGdWVTM2ZucGJ2WGxMRW5FZFJLZ3VDVUtGUVZIWENTREVlSFZldWpLclk2QTFxdm1TTTFzNnEyY1h5SHZZZjFrMHJNSUdNMHJ5akt0U3dvRVhsb2tHRjEtNU95WTVTZHBERGk3VkRyTE4zNzNIbWI1c0l1VWd3LVJnRVlVMDl0by1rVktvUA?oc=5",
    "source": "L'Express"
   },
   {
-   "id": "politique-1",
-   "cat": "politique",
-   "titre": "Guerre en Ukraine : la Roumanie accuse la Russie d' une attaque contre trois navires marchands en mer Noire - Les Echos",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-19T17:21:00+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcF9OLURhb0g4UUdZcnFBMUJNYjFYUFpWWkJFSFl3Z3YwRE5FdkdaSTdEdGw2YTRXVVVGdHJ0c3dBU1FOQ1p6RnNNRkpnMHZNRVIyMU5hZnZqZkVUMjZ4Ty03Y1pScGdmODdPcFpSUFZtTC1RU2JqUVNkTGlodm9FbHFxTTM5X2QyT05CbWdXVE1WcWkyNXU4RHNYMjFNMmstMVRYOENIckZYdEVrUFhOcUdUdm1JeEh0dFFmN3hrQkRaeEowT3NBdTh5XzhQdXNpbnpqMUdCbUNmOFRMbjlVUUU4S2N2U1VPS1J1MkMzU2JCelJaM0xr?oc=5",
-   "source": "Les Echos"
-  },
-  {
-   "id": "politique-2",
+   "id": "politique-3",
    "cat": "politique",
    "titre": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 31.4,
    "lon": 34.4,
-   "temps": "2026-12-19T17:21:00+00:00",
+   "temps": "2026-12-19T20:23:38+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
    "source": "France 24"
   },
   {
-   "id": "politique-3",
+   "id": "politique-4",
    "cat": "politique",
    "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 60.0,
    "lon": 90.0,
-   "temps": "2026-12-19T17:21:00+00:00",
+   "temps": "2026-12-19T20:23:38+00:00",
    "gravite": 1,
    "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
    "source": "RFI"
   },
   {
-   "id": "politique-4",
+   "id": "politique-5",
    "cat": "politique",
    "titre": "En direct : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 46.6,
    "lon": 2.4,
-   "temps": "2026-12-19T17:21:00+00:00",
+   "temps": "2026-12-19T20:23:38+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
    "source": "France 24"
   },
   {
-   "id": "politique-5",
+   "id": "politique-6",
    "cat": "politique",
    "titre": "Le Sénat américain va enquêter sur la manière dont Donald Trump a entraîné les États-Unis dans la guerre contre l'Iran - BFM",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 39.5,
    "lon": -98.4,
-   "temps": "2026-12-19T17:21:00+00:00",
+   "temps": "2026-12-19T20:23:38+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUVN2dHZFWU9UVGxqd0pONWwtcjZyclBGYjg2aUhKMnFVZ2dKWi1hV3YxNEFaVlR6UVROOGplcnkxREFyTzNyeEp4bDBvSmZoRGYxZU5fazlSWVVPeWdqNlYza1o3MHJTajdjNXF3MzBaS0prWHJZcDI1cjM3by1ZODl1VkJWTnc2UGthcXlPUGJqQXlZVThheU1Mb04xY3RDYTctTS1UV0JrdUVYODI1bUJvY1NfVnc3STNGRmlFYU0xNU9qdDk0WDZuTDYxRnlESFhSWHIzcTRIQTV6dEhhd0hGTFJqNHVid0NCUDQ2S09fUVl6b1hrV1dvS25kZmZMZ3FWQ2doc1JwcV9JMFZUa19ZRGlQbGhLc1FZaEJ3alR2VGo0NElGZ1JHZU54XzZUYVhSaEpjZEs?oc=5",
    "source": "BFM"
   },
   {
-   "id": "politique-6",
+   "id": "politique-7",
    "cat": "politique",
    "titre": "Pourquoi la Chine censure « Dune 3 » à cause d’un costume de Timothée Chalamet - Le Nouvel Obs",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 35.9,
    "lon": 104.2,
-   "temps": "2026-12-19T17:21:00+00:00",
+   "temps": "2026-12-19T20:23:38+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd09jUk13Z1QtWVlBTElfek1FVzhBZnBySWVLaG1QRjhiTnVBc0xHZmdYUzF2TnJya0o3bi0xN3hWdnhOREwwOTVYVnEyVjkycndkclRtVHZZbmtUZVhUVFZtUGtUWTFWYnN0VFJNaWFkbTI1UTBWenVGLVJmOEhnUHhKbWZ2Z2hEQ1BPSE9TTmNTcFlNOWV2SUE4UTRBOXhfbUFmaW43enNERkF6N1p4YU90YWZWYWdPWTVJSE5ka2hBTFlJQVpUb1hR?oc=5",
    "source": "Le Nouvel Obs"
+  },
+  {
+   "id": "usgs-us7000u7b4",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "Kermadec Islands, New Zealand",
+   "lat": -29.0162,
+   "lon": -178.6966,
+   "temps": "2026-12-19T18:29:59.491000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u7af",
@@ -266,42 +290,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u75j",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "117 km au sud-sud-ouest de Labuan, Indonesia",
-   "lat": -7.3562,
-   "lon": 105.42,
-   "temps": "2026-12-18T20:02:02.834000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u75e",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,5",
-   "resume": "central Mid-Atlantic Ridge",
-   "lat": 0.7752,
-   "lon": -26.5406,
-   "temps": "2026-12-18T19:42:55.695000+00:00",
-   "gravite": 5.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u74t",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "123 km au ouest-sud-ouest de Gorontalo, Indonesia",
-   "lat": 0.256,
-   "lon": 121.9855,
-   "temps": "2026-12-18T18:03:22.303000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
-   "source": "USGS"
-  },
-  {
    "id": "eonet-EONET_27088",
    "cat": "catastrophe",
    "titre": "Tempête : Tropical Cyclone Yani",
@@ -436,11 +424,116 @@
  ],
  "news": [
   {
+   "cat": "International",
+   "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+   "temps": "2026-12-19T20:05:41+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+   "temps": "2026-12-19T19:50:50+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+   "temps": "2026-12-19T19:34:05+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gaza : Trois membres d’une famille auraient été tués lors d’une frappe israélienne - The Times of Israël",
+   "source": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWp5c1l3Q011QWhVOWxlSUJVSTFMZlB4RUlvU1RIUVhIUHB4bGNlUmRfZ3NXcFdPNDFLMFNtUHhRYXZucFNlbzFRV3V6LXFVSV9tNjJvbVM0bl9fekktY1NKNEJFd0VKTmJ2b2xMTHNrZ3hTeWdrY2JlU3hZdUhmaTAxVzBESWFmOUI5LWFqbjI5Xzg2a3pTb0c1bnRwWkRzTy1EVHpzUHNaUdIBrwFBVV95cUxQVmNqVl9aTFFQaDRpQzlnM2dTS3R5SVFfaVkzdlRPWGlpTWJXcFVERkU3bUUtQ2xHbDVqUUMwX2NMR0lxQUZZVVhkdUU1ZjVZUy01X0JfcDluZUNXU3Y1R0VUR1VoQjk0ZFVERU95V2N3WWszY0dUWFp6YUZpenJxLVUxOERsejVWZndzWFJkRVBXeTBtMGtWSGZtMEJPRjBkblRHdjhSYmk3RkVzSFdN?oc=5",
+   "temps": "2026-12-19T19:08:59+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
+   "temps": "2026-12-19T19:07:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+   "temps": "2026-12-19T18:48:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Manifestations en direct : 73 000 personnes mobilisées selon le ministère de l'Intérieur, des tensions en fin de journée",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+   "temps": "2026-12-19T18:26:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "«Il n'y avait pas le choix»: la judokate française Romane Dicko obligée à passer un test de féminité en vue des JO 2028",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/sports/20261219-il-n-y-avait-pas-le-choix-la-judokate-fran%C3%A7aise-romane-dicko-oblig%C3%A9e-%C3%A0-passer-un-test-de-f%C3%A9minit%C3%A9-en-vue-des-jo-2028",
+   "temps": "2026-12-19T18:18:43+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens",
+   "temps": "2026-12-19T17:42:07+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Rassemblement pour Gaza - France Palestine Solidarité",
+   "source": "France Palestine Solidarité",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdy0zLU93eWdlVnBVVkhabUZZNU1iNlFNVmpKZXRxel9FVWFDN2JkSHlKYW5BRUpHUW1fRDVtbHFGWjJ5TldWa3E0M3dKZWxCWTRmcEV1U2lPWTh3a2NROTNySDB6NkVQMWVVSGhyTQ?oc=5",
+   "temps": "2026-12-19T17:34:14+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Deux bébés morts de froid en deux jours à Gaza - L'Humanité",
+   "source": "L'Humanité",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkdUMnJfaTQ1ODdZTjg2a1J1aldWTXBHMXk2SXpjbGZsQXotb3p1LUxRM1ZKWjNfcTJLZ0VkZzNYWW9HcDY2aGxsbzIzNHk0YmRaQTZXclowbDJWcGlPMVZqelM5X3JXZzFZdG54eVNPWllaNkZlZWgyblFrOGtiWGYwQUM1bG5GQXBWYXFDODN2VllO?oc=5",
+   "temps": "2026-12-19T17:30:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Le Maroc intensifie sa diplomatie parlementaire en Amérique latine et dans les Caraïbes - Atlasinfo",
+   "source": "Atlasinfo",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVVDQ2c0MlhxMVo4OUtCd3l3ZncwMHFBYmNoUGhrWWlWRXFLQXY5WmFTbDB3emJuT0hmYWFzaHQ4cE1JMklRUklwWV96UWtKWV9qUzBrcERyTERacVd2MTU1QjBlYXRTX283VU96NHhGc00tbDhHVHlWTktfbGhBV2Q3ZUtXd0JRR0tzWDdEZVR6YzN0MUpKd0tPUnVUWTQycmZkRThxTGpMUTk3?oc=5",
+   "temps": "2026-12-19T17:29:26+00:00"
+  },
+  {
    "cat": "Ukraine",
-   "titre": "La Roumanie accuse la Russie de trois attaques de navires en mer Noire : ce que l’on sait - Le Nouvel Obs",
-   "source": "Le Nouvel Obs",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNenZzZE4yZzhQWEc5R2RNNlNJY0Nrbzc0U2M4dHZKZWlkY2RrYW8zR3JmdjMxMnhXdDY0R0NubTZNN2lFbWYxZE9NZTFTT0JMNjdtMjRXSkJ3eDVtZXpKZVdpM3lNYmZWbTlUWnFWT3VvYlRkX0o0M2xhTFc0bk94TEZxc3NUNjR5OGxHN3lsVGVsSXJvaXhENFJzZTEyMzhRcldjdXJHUWtpT05aN2NpUDlNT0VIMmwydG1lRHVWMFd1MUstY1ZMUnZ5VHFCOU96ZU83NnIxLTl3Mzg?oc=5",
-   "temps": "2026-12-19T17:08:18+00:00"
+   "titre": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORGlibFdVSXBiSFZNQlh6aTFvcTJpNGZEUFY5dTZBU0h3dEl3eFNnaVhJQldSWGpfVnZwUE84TGZoaXVvWE1YMEVNNUEtLWZkZHBPTXhyTWdqcWRoYk1Vc2FTNjhLRDhLMHpiQV9xbmZjeVlrQURtbDVFUVhjU3VsWjB1bVA5Q2ZBaEtickZQZ3hMTVRxODVEbVRaYThqczdWMVVHNkRVMGZ1YUVrNDhyRDlTQndWRkd2QzdYRzRwMHRxMVczd0cxajlCdzI1OGhFb3lpUnhoQVdBLWk1Ui1lajhOWDFyUDNTOTVQbjUxMFBkX3hFbTFVVlRlUFk0RmhPNXdxeDVTOFF1NHFrQ0xhTlA5RF9TQ011MjdVbnU4Zw?oc=5",
+   "temps": "2026-12-19T17:29:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Ould Errachid au Parlatino : le Maroc, un pont entre l'Amérique latine et l'Afrique - laquotidienne.ma",
+   "source": "laquotidienne.ma",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVVxNkp6OFZBU2R2akdiNzAyWC00QlkzajJfcEhubUdLbzdqMUtGejkyejBOT0xOOXdUWmRLZ0hsZU45NlFEZVZZbGZvbXlkUENLdy1FdGtVZzBaN2dkTmRUZ3huYThuUWhDSVJ1cWhYY0h2Z08tcWgyRk14QVVOSVJ0UXJoQjJkNjBjVEJzMmNjbGNqanJ3?oc=5",
+   "temps": "2026-12-19T17:24:26+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: magasin emblématique de Paris, le BHV Marais se dirige vers une liquidation judiciaire",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261219-france-magasin-embl%C3%A9matique-de-paris-le-bhv-marais-va-%C3%AAtre-plac%C3%A9-en-liquidation-judiciaire",
+   "temps": "2026-12-19T17:24:16+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gaza : deux bébés de 11 et 33 jours morts de froid en deux jours - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU2liXzNmeWNtc2gxVUk0c0RYbEtVTmx2TVpZNXV0STRpbzA5T3VEaEF3V0dGaGVrdmtlcUkwZFhhTk5aTWdtMk1jVWt0OFFTUDhsa0JQeUdNRXdRUWVVMl9zMFdWdmtUOUxURlI4bHB1Q0FtVHlUemYzdkE5bS1teFJ4Yk9MNWlDSjlwV3hKTk8zNEFfaVc4WWtESUJDZGt5VktGNElyY1J3LVk2WVZfdy1NWkdsbEh3bzMzRTNuQUV3X29ZLU5GNlhaeHVWaHJQX2RFTjFPbmk5VFh0UlZiTnpMWDQwZw?oc=5",
+   "temps": "2026-12-19T17:16:26+00:00"
   },
   {
    "cat": "International",
@@ -448,6 +541,13 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
    "temps": "2026-12-19T17:07:52+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Football: en plein match, le gardien algérien Farid Chaâl porte secours à un joueur congolais victime d’un malaise",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
+   "temps": "2026-12-19T16:58:08+00:00"
   },
   {
    "cat": "International",
@@ -471,25 +571,11 @@
    "temps": "2026-12-19T16:39:46+00:00"
   },
   {
-   "cat": "Amériques",
-   "titre": "Le Maroc intensifie sa diplomatie parlementaire en Amérique latine et dans les Caraïbes - Atlasinfo",
-   "source": "Atlasinfo",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVVDQ2c0MlhxMVo4OUtCd3l3ZncwMHFBYmNoUGhrWWlWRXFLQXY5WmFTbDB3emJuT0hmYWFzaHQ4cE1JMklRUklwWV96UWtKWV9qUzBrcERyTERacVd2MTU1QjBlYXRTX283VU96NHhGc00tbDhHVHlWTktfbGhBV2Q3ZUtXd0JRR0tzWDdEZVR6YzN0MUpKd0tPUnVUWTQycmZkRThxTGpMUTk3?oc=5",
-   "temps": "2026-12-19T16:39:08+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Cinq séries qui font la part belle aux héroïnes romanesques",
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/top-2026-cinq-series-qui-font-la-part-belle-aux-heroines-romanesques_295779",
    "temps": "2026-12-19T16:29:14+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Rassemblement pour Gaza à Angers - France Palestine Solidarité",
-   "source": "France Palestine Solidarité",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzTi12aFJwclBLVVE1R05pblJCS3ZCV21PbDc1WThPMmVIR2I5YkVZdVRLX3J6ZjZHeTdLOWxyU0VXTkphWXk0UFh1d213enZIMjRINVo1T0JKSG5iblBUc294eUR5TERiV1BkWl9kMXlPSGFicnZ4aEZRQQ?oc=5",
-   "temps": "2026-12-19T16:16:27+00:00"
   },
   {
    "cat": "Moyen-Orient",
@@ -514,17 +600,10 @@
   },
   {
    "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : la Roumanie accuse la Russie d' une attaque contre trois navires marchands en mer Noire - Les Echos",
+   "titre": "Guerre en Ukraine : la Roumanie accuse la Russie d'une attaque contre trois navires marchands en mer Noire - Les Echos",
    "source": "Les Echos",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcF9OLURhb0g4UUdZcnFBMUJNYjFYUFpWWkJFSFl3Z3YwRE5FdkdaSTdEdGw2YTRXVVVGdHJ0c3dBU1FOQ1p6RnNNRkpnMHZNRVIyMU5hZnZqZkVUMjZ4Ty03Y1pScGdmODdPcFpSUFZtTC1RU2JqUVNkTGlodm9FbHFxTTM5X2QyT05CbWdXVE1WcWkyNXU4RHNYMjFNMmstMVRYOENIckZYdEVrUFhOcUdUdm1JeEh0dFFmN3hrQkRaeEowT3NBdTh5XzhQdXNpbnpqMUdCbUNmOFRMbjlVUUU4S2N2U1VPS1J1MkMzU2JCelJaM0xr?oc=5",
-   "temps": "2026-12-19T15:49:13+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : l’UE apporte son soutien à la Roumanie et prépare un protocole d’urgence après l’attaque de navires marchands en mer Noire",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
-   "temps": "2026-12-19T15:40:13+00:00"
+   "temps": "2026-12-19T15:49:05+00:00"
   },
   {
    "cat": "International",
@@ -539,6 +618,13 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/geopolitique-tensions-avec-cuba-les-etats-unis-envoient-des-troupes-pour-un-exercice-militaire-a-guantanamo_296574",
    "temps": "2026-12-19T15:38:13+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : l’Union européenne condamne des attaques de drones russes contre des navires marchands près des côtes roumaines - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVy1vNWpTdTFYVmhWSzBUMUN4V3haVEU3WW1fMVpjX0ZvX3FPOEd2el94aXpyVkpLYjBBTzFxdGFmbkljNDJzX0tFa2FfRFBhNzZQVDczeUd2YklsbTl6blZPd0NPSXJ3UUFBeTloaHdudVRMRE9JUnFkOUIzVVZhekJhY29nWEREX2xxQXo5RmJmVm14bkI5UW5XTU5aWmkwczJjMThtdmtVWms3ZEhKWU4yTlJHLWpWeWhHYjZmdU1HZ1U?oc=5",
+   "temps": "2026-12-19T15:36:28+00:00"
   },
   {
    "cat": "International",
@@ -569,13 +655,6 @@
    "temps": "2026-12-19T15:13:08+00:00"
   },
   {
-   "cat": "Moyen-Orient",
-   "titre": "Guerre contre l’Iran : Chris Coons veut une audition au Sénat - Libnanews",
-   "source": "Libnanews",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUxvenlITWJYXzhRTF9HT2RuVjl2SUxITjR1NzJlcnZVM05RUGNDYjl6WjFGR09VYVhHeHR5THRYZDRaMUNraGhnYmZnUDVhamc3VGhqT2RUOXZsZFh5eEg4S0xLekxFMVpCUGNQUE5IZ2FHSDZPek5LaUZQaTFXZ1BLdUpiMXE1?oc=5",
-   "temps": "2026-12-19T15:12:30+00:00"
-  },
-  {
    "cat": "International",
    "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
    "source": "RFI",
@@ -587,7 +666,7 @@
    "titre": "Soudan : plus de 5 000 déplacés dans l’État du Nil Bleu ont besoin d’une aide urgente - Anadolu Ajansı",
    "source": "Anadolu Ajansı",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaGRyUkl2RTJCajUwSGNrYmNGUVhUbkZaN01SZkd0WXZkOFJUaThPMGlnV1NmLXl4SUVGNl91MnFkSjdiT1VwRlczbVd2dkM1OXVGdFU3Qzc1d2pjdUs0alJDRjJjLWR0RFcta2xLVmd3b2tsbUFqTzd3ODZtc2tXR0ctUl9CQUNPazhXOF83VUowVHcwT1I3b3dxWER6ZE5UWnFWZnVmUTZCUGdFa2hvTGN6aV9EU3hRWnE3U3FiUUJZM2RDcnhqN0V6SXc5RDdoaGlv?oc=5",
-   "temps": "2026-12-19T15:05:16+00:00"
+   "temps": "2026-12-19T15:09:44+00:00"
   },
   {
    "cat": "International",
@@ -618,13 +697,6 @@
    "temps": "2026-12-19T14:32:59+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "EN DIRECT, guerre en Ukraine : l’Union européenne condamne des attaques de drones russes contre des navires marchands près des côtes roumaines - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVy1vNWpTdTFYVmhWSzBUMUN4V3haVEU3WW1fMVpjX0ZvX3FPOEd2el94aXpyVkpLYjBBTzFxdGFmbkljNDJzX0tFa2FfRFBhNzZQVDczeUd2YklsbTl6blZPd0NPSXJ3UUFBeTloaHdudVRMRE9JUnFkOUIzVVZhekJhY29nWEREX2xxQXo5RmJmVm14bkI5UW5XTU5aWmkwczJjMThtdmtVWms3ZEhKWU4yTlJHLWpWeWhHYjZmdU1HZ1U?oc=5",
-   "temps": "2026-12-19T14:19:51+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Cisjordanie : routes fermées et contrôles renforcés sur fond d’opérations israéliennes",
    "source": "France 24",
@@ -633,38 +705,10 @@
   },
   {
    "cat": "International",
-   "titre": "Présidentielle 2027 : une bataille encore très ouverte pour l’Élysée",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e",
-   "temps": "2026-12-19T14:12:12+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Gaza : sous les bombes israéliennes, les habitants affrontent aussi les inondations",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-sous-les-bombes-isra%C3%A9liennes-les-habitants-affrontent-aussi-les-inondations",
-   "temps": "2026-12-19T14:09:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "États-Unis: Washington autorise près de sept milliards de dollars de vente d'armes à Israël",
-   "source": "REUTERS - Evelyn Hockstein",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-washington-autorise-pr%C3%A8s-de-sept-milliards-de-dollars-de-vente-d-armes-%C3%A0-isra%C3%ABl",
-   "temps": "2026-12-19T13:56:30+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Mobilisation du 19 décembre: pour le gouvernement, l'enjeu est de «faire oublier le fiasco du 17 octobre»",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-pour-le-gouvernement-l-enjeu-est-de-faire-oublier-le-fiasco-du-17-octobre",
    "temps": "2026-12-19T13:48:05+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Une personne tuée et sept blessées dans des frappes russes de missiles et de drones au centre de l'Ukraine - Yahoo Actualités",
-   "source": "Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnNyQlhEQzJNbmhZWHZqUktydm92NzhCandkVlE2RnFWS09uZlBGbklSQkJUZUhTb2V2QXRaN0NGY05VaHBlbjZmVWQyUGduY0VOOVBZVU01Ujk5Sy1ZREJBR1V0ZEpnakNySUctc3ZDNXBZZEgzVDdYbjJ0aXoxVUF3TTZHVkhtNUY3dXJwWQ?oc=5",
-   "temps": "2026-12-19T13:36:16+00:00"
   },
   {
    "cat": "International",
@@ -689,9 +733,9 @@
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "Gaza : le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos d'Eisenkot - France 24",
+   "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu - France 24",
    "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSklCTU1ZUF9oc2dJZnVJMlZaX0tNOHJPdEg5ZFNVVGR0dHZ5dkxlZ3BzZ0FGYy1ZWDB1Y2UyWWl0bS00M2t3Y0FpRFNaejYxbTFvRzJVVFhwRlZpb0pxamJwNXlxazM3TzU0cFk1UHQwSVFiaHFfXzJoaTlqUUtnVHNyZ0FiNm1aU216T0xudDBTaklKYkh0aDJlVk1lQVp1ZDJxSjFhV3dTZTJMWHMyeW10enlzaGhCMllYbVRQeGdObWhHQTM3Z25zV2tGOGlidWNxX25NV1ZFejg4OWJIOElrMzVxZk9Q?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdEZsX083WmlEaHJrS004N29fWmp0TEVQRVhDS0pWeVV2WWZrRWNtdVFjdzVZR2MtUHBiTURBLTFvek5kOEtVeTJqelAyN0xITHFyVURSOXNVQWRDWFFZbkZ4N050c3NoT1MtVVRLRFNDNVdidzBBdHlHUktDRzZqcFhEeU9iQTJBd2FqUGctbHRibDMwaTdEcHUtWURiaVN6dkVsMVdtZ2VQaFlGMi15UnFIdDZGaHZwcGVSRVdWbmYzeUtRM1lweWY2XzVlZFJzSlZya1JoR1JpQQ?oc=5",
    "temps": "2026-12-19T12:45:46+00:00"
   },
   {
@@ -700,13 +744,6 @@
    "source": "BFM",
    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUVN2dHZFWU9UVGxqd0pONWwtcjZyclBGYjg2aUhKMnFVZ2dKWi1hV3YxNEFaVlR6UVROOGplcnkxREFyTzNyeEp4bDBvSmZoRGYxZU5fazlSWVVPeWdqNlYza1o3MHJTajdjNXF3MzBaS0prWHJZcDI1cjM3by1ZODl1VkJWTnc2UGthcXlPUGJqQXlZVThheU1Mb04xY3RDYTctTS1UV0JrdUVYODI1bUJvY1NfVnc3STNGRmlFYU0xNU9qdDk0WDZuTDYxRnlESFhSWHIzcTRIQTV6dEhhd0hGTFJqNHVid0NCUDQ2S09fUVl6b1hrV1dvS25kZmZMZ3FWQ2doc1JwcV9JMFZUa19ZRGlQbGhLc1FZaEJ3alR2VGo0NElGZ1JHZU54XzZUYVhSaEpjZEs?oc=5",
    "temps": "2026-12-19T12:30:48+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "La tension monte en mer Noire après de nouvelles attaques de drones: \"Il n'y a absolument aucun doute : il s'agit d'une agression russe\" - La Libre.be",
-   "source": "La Libre.be",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNdVJHMnRxRmxUTnJpa19yRE1HVG10Ty1hUnpCc2pFelQ1VzBCQVNzbzZjdzVZaFVyd1dNX1YyNXM1RnNCWWNVT1c1WTh5TC0wcXUwenlfZ29nd01QdjJSS09jVE1lMEpKVFNCaVJ0Z0RXSE9Ed0F6YXQ3elc5eS03WG1QVzJnOU9EMGNjU041V3NlYjhzRnVzNHlSUW1zMFMwWWZVUU9zbFRwRV9CSXZHdWo0eU82T2lkWUNqd1c4VHVhYTYwTndtZnhSX1VnV0FfN3RiZ01IQVhkM0luVVRtOUtxUDZfUlA1YlR0bUp5T0ZjNTJlaUR3clRJdXNneGdQWjNrM2YzMVVCSDc1OVFDYkZZWUhqLWlYdlQwNFdnZ1oza0ZWaExQMmZBQzRtREVO?oc=5",
-   "temps": "2026-12-19T12:24:00+00:00"
   },
   {
    "cat": "International",
@@ -721,55 +758,6 @@
    "source": "Le Nouvel Obs",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd09jUk13Z1QtWVlBTElfek1FVzhBZnBySWVLaG1QRjhiTnVBc0xHZmdYUzF2TnJya0o3bi0xN3hWdnhOREwwOTVYVnEyVjkycndkclRtVHZZbmtUZVhUVFZtUGtUWTFWYnN0VFJNaWFkbTI1UTBWenVGLVJmOEhnUHhKbWZ2Z2hEQ1BPSE9TTmNTcFlNOWV2SUE4UTRBOXhfbUFmaW43enNERkF6N1p4YU90YWZWYWdPWTVJSE5ka2hBTFlJQVpUb1hR?oc=5",
    "temps": "2026-12-19T11:48:30+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
-   "temps": "2026-12-19T11:28:54+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Mali, pourquoi devient-on djihadiste ? “On ne prend pas les armes pour un verset”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/analyse-au-mali-pourquoi-devient-on-djihadiste-on-ne-prend-pas-les-armes-pour-un-verset_295424",
-   "temps": "2026-12-19T11:20:52+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/19/a-gaza-plusieurs-membres-d-une-meme-famille-tues-par-un-bombardement-israelien_6823413_3210.html",
-   "temps": "2026-12-19T11:18:53+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUG5Ra3BoSlhpWlc2NENvNDJub1czWjVDRV9FS1RVVS15b0w5bVBxbG1URmd6ZC1zZ0pFbUJ2dTNyVWtUYTFCOUdEUERFVGtnZjJBZGtmU2E1UC1xb0FSQk5tNU5TZGZWYVA0TEduTlVfZGJ1ZUgxZ2g4S2dwa1FNZFp0VlBRR2VCVEFkb3NaLXRDOW90enE5UlJqc0lEQTdudVFNUDdFNkEyR2xyN0lpTnRydlo2bTJ3UTVLeEJYblRlTFpWR29JeHpnWEdZeGJ1bFhteXpuUms2NWIzUzFONTR4a25ZclE?oc=5",
-   "temps": "2026-12-19T11:18:53+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Pourquoi la première de « Dune 3 » a été annulée à la dernière minute en Chine - Le HuffPost",
-   "source": "Le HuffPost",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenhfNU1sYTlPa2I1QnhDcmE0N0RiVjdkQnNELXJtUDlpQk1CNlVtV2doUmJBY2RPSWEzb2xrRUZHa3F2M2ZIS2w0VDY1d0dsRVJlZUhvY0tYeXh6eFZkUmJiVTA0Y1JkLVBnWmpvbF9kWDRfVWl5eW5iSU1SSFE5MUo3QlIwMEM0WlU0QUtYbElGOEpZMDFNbTZKbWdPWUFlcVozODNNd2hCRllWWDA2UGZ0MVBKMXBKWjYxWmFrbDlTQzQ1S09vVDg1djk?oc=5",
-   "temps": "2026-12-19T11:16:06+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Autun : huit jours d’immersion en Chine pour célébrer le Nouvel An 202 ... - La Gazette France",
-   "source": "La Gazette France",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFJHTmFnMUkzN3hXTEF0QjR4bXpkY0RXN0J6elRZbkZReDYxdFl1TWNZX3czSU1RTEo3dDB0MjFmVXc4a2xkcVBxM1lNZl9SdWZHMWRHYUE1bHcxVlRzb1QybldrMFN5OHlKLWVicEtnaHdpbWJkakl4bEZDVTV4bGRFbHEzLUhoQ1hxSmM2Q05wOU5WWTIzVGFOTUZ3X0NpNUZWR0tKVDJiUFFE?oc=5",
-   "temps": "2026-12-19T11:00:34+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Dune. Troisième Partie” : un costume inspiré du dalaï-lama et des avant-premières annulées en Chine",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/cinema-dune-troisieme-partie-un-costume-inspire-du-dalai-lama-et-des-avant-premieres-annulees-en-chine_296541",
-   "temps": "2026-12-19T10:31:39+00:00"
   }
  ],
  "avertissements": []
