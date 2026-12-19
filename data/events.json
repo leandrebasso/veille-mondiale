@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-19T20:23:38+00:00",
+ "updated_at": "2026-12-19T23:14:12+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+   "titre": "Guerre en Ukraine: la fausse carte du front montrée à Vladimir Poutine - BFM",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.0,
-   "lon": 34.9,
-   "temps": "2026-12-19T20:23:38+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-19T23:14:12+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0tlUjFTYTB1N21lQWhqTVdUNjJLRzliZGNpUi1tLVN6aW82SDlfWEcyQzBDVG5HeW5TUEhxRUNiQVdpVWUxRE1qWlZ4andyZFVoVnZqZ2llQW1KUF9JTmU1R25nRUlpbk1GUmxfRHFDSy10djRqNXM2cEVEYUhFeEJoZ0h5V0dyekdmUmRYMW9EaF9kdGJRVE1MN09haXdIcDFwVUpnNnFQLWZKZkNrdHV1WV9lQVNMclI4VnBSTGp0ckpQUXJBd0xyajR5UTNJNU10RmRPSnMybnlX?oc=5",
+   "source": "BFM"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
+   "titre": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-19T20:23:38+00:00",
+   "lat": 31.0,
+   "lon": 34.9,
+   "temps": "2026-12-19T23:14:12+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-   "source": "Le Monde"
+   "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+   "source": "France 24"
   },
   {
    "id": "politique-2",
@@ -32,7 +32,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 32.4,
    "lon": 53.7,
-   "temps": "2026-12-19T20:23:38+00:00",
+   "temps": "2026-12-19T23:14:12+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMXg3SGFCZDlWa0RYeVBMZ3pINlEyWUh4VUJvZlA4RHlBaC1ZWkR1SlJUaURrZUtxODZFaVdMcXU2ZHNMUU0wTlM4VUZQMkduWV9xM1BIb0FVVTZGdWVTM2ZucGJ2WGxMRW5FZFJLZ3VDVUtGUVZIWENTREVlSFZldWpLclk2QTFxdm1TTTFzNnEyY1h5SHZZZjFrMHJNSUdNMHJ5akt0U3dvRVhsb2tHRjEtNU95WTVTZHBERGk3VkRyTE4zNzNIbWI1c0l1VWd3LVJnRVlVMDl0by1rVktvUA?oc=5",
    "source": "L'Express"
@@ -44,7 +44,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 31.4,
    "lon": 34.4,
-   "temps": "2026-12-19T20:23:38+00:00",
+   "temps": "2026-12-19T23:14:12+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
    "source": "France 24"
@@ -56,46 +56,58 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 60.0,
    "lon": 90.0,
-   "temps": "2026-12-19T20:23:38+00:00",
+   "temps": "2026-12-19T23:14:12+00:00",
    "gravite": 1,
    "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
    "source": "RFI"
   },
   {
-   "id": "politique-5",
-   "cat": "politique",
-   "titre": "En direct : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-19T20:23:38+00:00",
-   "gravite": 1,
-   "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
-   "source": "France 24"
+   "id": "usgs-us7000u7bx",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "57 km au sud-ouest de Port-Vila, Vanuatu",
+   "lat": -18.1242,
+   "lon": 167.9554,
+   "temps": "2026-12-19T22:17:53.262000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+   "source": "USGS"
   },
   {
-   "id": "politique-6",
-   "cat": "politique",
-   "titre": "Le Sénat américain va enquêter sur la manière dont Donald Trump a entraîné les États-Unis dans la guerre contre l'Iran - BFM",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 39.5,
-   "lon": -98.4,
-   "temps": "2026-12-19T20:23:38+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUVN2dHZFWU9UVGxqd0pONWwtcjZyclBGYjg2aUhKMnFVZ2dKWi1hV3YxNEFaVlR6UVROOGplcnkxREFyTzNyeEp4bDBvSmZoRGYxZU5fazlSWVVPeWdqNlYza1o3MHJTajdjNXF3MzBaS0prWHJZcDI1cjM3by1ZODl1VkJWTnc2UGthcXlPUGJqQXlZVThheU1Mb04xY3RDYTctTS1UV0JrdUVYODI1bUJvY1NfVnc3STNGRmlFYU0xNU9qdDk0WDZuTDYxRnlESFhSWHIzcTRIQTV6dEhhd0hGTFJqNHVid0NCUDQ2S09fUVl6b1hrV1dvS25kZmZMZ3FWQ2doc1JwcV9JMFZUa19ZRGlQbGhLc1FZaEJ3alR2VGo0NElGZ1JHZU54XzZUYVhSaEpjZEs?oc=5",
-   "source": "BFM"
+   "id": "usgs-us7000u7bu",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "105 km au sud-sud-est de Lata, Solomon Islands",
+   "lat": -11.6288,
+   "lon": 166.0975,
+   "temps": "2026-12-19T21:56:15.341000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+   "source": "USGS"
   },
   {
-   "id": "politique-7",
-   "cat": "politique",
-   "titre": "Pourquoi la Chine censure « Dune 3 » à cause d’un costume de Timothée Chalamet - Le Nouvel Obs",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 35.9,
-   "lon": 104.2,
-   "temps": "2026-12-19T20:23:38+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd09jUk13Z1QtWVlBTElfek1FVzhBZnBySWVLaG1QRjhiTnVBc0xHZmdYUzF2TnJya0o3bi0xN3hWdnhOREwwOTVYVnEyVjkycndkclRtVHZZbmtUZVhUVFZtUGtUWTFWYnN0VFJNaWFkbTI1UTBWenVGLVJmOEhnUHhKbWZ2Z2hEQ1BPSE9TTmNTcFlNOWV2SUE4UTRBOXhfbUFmaW43enNERkF6N1p4YU90YWZWYWdPWTVJSE5ka2hBTFlJQVpUb1hR?oc=5",
-   "source": "Le Nouvel Obs"
+   "id": "usgs-us7000u7bn",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,8",
+   "resume": "34 km au est-sud-est de Erciş, Turkey",
+   "lat": 38.91,
+   "lon": 43.7259,
+   "temps": "2026-12-19T21:36:22.332000+00:00",
+   "gravite": 5.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7bi",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "181 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
+   "lat": 49.1678,
+   "lon": 155.1675,
+   "temps": "2026-12-19T20:53:19.061000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u7b4",
@@ -227,66 +239,6 @@
    "temps": "2026-12-18T23:21:32.707000+00:00",
    "gravite": 4.9,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u775",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,0",
-   "resume": "central Mid-Atlantic Ridge",
-   "lat": 1.0695,
-   "lon": -26.4298,
-   "temps": "2026-12-18T23:00:13.875000+00:00",
-   "gravite": 5.0,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u76t",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,1",
-   "resume": "100 km au ouest de El Aguilar, Argentina",
-   "lat": -23.1934,
-   "lon": -66.6654,
-   "temps": "2026-12-18T22:38:17.823000+00:00",
-   "gravite": 5.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u76p",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,6",
-   "resume": "244 km au nord de Saipan, Northern Mariana Islands",
-   "lat": 17.4092,
-   "lon": 145.9585,
-   "temps": "2026-12-18T22:28:12.078000+00:00",
-   "gravite": 5.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u76d",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,0",
-   "resume": "57 km au ouest-sud-ouest de Puerto Madero, Mexico",
-   "lat": 14.553,
-   "lon": -92.9272,
-   "temps": "2026-12-18T22:11:23.794000+00:00",
-   "gravite": 5.0,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u76a",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "123 km au sud-ouest de Puerto Madero, Mexico",
-   "lat": 13.9309,
-   "lon": -93.2239,
-   "temps": "2026-12-18T22:05:27.314000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
    "source": "USGS"
   },
   {
@@ -424,11 +376,102 @@
  ],
  "news": [
   {
+   "cat": "Ukraine",
+   "titre": "Aide à l'Ukraine: les avis divergent au sein de l'Europe - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTHFqV1NLVkg3SVk1d3FXeEhaeVJXZkJYVnZUdkNUOVlfSW5WNDdtbENaNUlmSWNsYXhjekhnenZJS2l6WkFabjc5QkhiMjFTYlBmU0lhZUZzVHVFemljdWZzZU1GZWZldGs1eUxqMWp3ZlZ4amJQZmpXNk5Hazl1SG10WUxFTl8zOGhyWHVLX2dWaV9pYTAxck5GZGZMRGlFVExDZnRQSklleTlvQzEyZENzeHBrWXVySVk5Vm1zbFJ5U01UdkxRaG93?oc=5",
+   "temps": "2026-12-19T22:54:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Le président de Cuba promet \"l'enfer sur terre\" à un éventuel agresseur après les menaces de Donald Trump - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSy1zQmhxQmtnY2RmUTlUQlZaaS1MN2xKNjZNczF0MTZtTWI5Z01qbFJvLW02a0J2YzJIdTlpLWhZS0RNTURwT1BYczQyb2EzVEU2WjFSWjFPQnVZNzUxLTJMS3ZvNGxwWkFVYjQwSmFYX19Vbi1fN1dlNzhCNG92a1Vpem9NaGJBSTcxUkVKMWRUYmtENmVCMWMtQ2VRMi1NTklYYWdfVmdoTXpfRkRoUHdfeDFjVXFyM3RVZ283eHhSdzY1c0Nacy1TeE1RaU1sTFV0bndIN1c1UFdlWkxrRll3a0xSeUpkd1l5MldETUx6ZjI5bVVPSVVwTW0zTHhtNHRHV3ZZYw?oc=5",
+   "temps": "2026-12-19T22:46:38+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine-Des bombardements russes font deux morts à Zaporijjia - Boursorama",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZGZJTVVlNGZCbllxYUdCcVJVNl9tYjBOMncwNjkyZjhQejVyUzZMVlctZUhWRjFydmJFMHFvRlZtQ0RfbXB2VmR4RDdMMGlrRVVTWFlMNW0tUkpma3hjanBOTlRla2s3ZkVncXNlRDBxdHNocVB5WmsyXzQwb05lYjBqcHY4ajg1cjBmVkF6VXZGZWN4c3htc0ExbUR2SjdZc0hScFNHMVJuazdKNFVEZWc1MUNtOEtRdzh2VkZuOU11alVUdDNOMWFPcWJidW5STGN1bzNvbVgxcTRUWWwxM2lKOEdoOVNG0gHuAUFVX3lxTE5rekVEZ3FzSG9DdUU5eVRSa1k4b2ROdlZfVEs5cWJmRHFpY043RzU3Y2hxOFdWU0NGUVk5MTEtZEFvQVoxb0VLZGlOcUQxa01meWtBMWRTRUs2TEljcXp3TFdiM3otWVdEUEozZEFNR1RULU9GMGpUWkNLdENmbFBwUHBqNWh4T2ZZTWdFQ2lkSDhyanRQT2czZHJ4eXYtYzlfYmw3MTRtT1VjaFlfOXBsUnYwX3lpeHpPd25NM2dIcXhDT0R0VjRGelJoZzlYQndqU0tneFZkbkJSdkpKSDNxYzhuWTczY2wxaDZ0M3c?oc=5",
+   "temps": "2026-12-19T22:42:29+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine: la fausse carte du front montrée à Vladimir Poutine - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0tlUjFTYTB1N21lQWhqTVdUNjJLRzliZGNpUi1tLVN6aW82SDlfWEcyQzBDVG5HeW5TUEhxRUNiQVdpVWUxRE1qWlZ4andyZFVoVnZqZ2llQW1KUF9JTmU1R25nRUlpbk1GUmxfRHFDSy10djRqNXM2cEVEYUhFeEJoZ0h5V0dyekdmUmRYMW9EaF9kdGJRVE1MN09haXdIcDFwVUpnNnFQLWZKZkNrdHV1WV9lQVNMclI4VnBSTGp0ckpQUXJBd0xyajR5UTNJNU10RmRPSnMybnlX?oc=5",
+   "temps": "2026-12-19T22:31:30+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
+   "temps": "2026-12-19T21:34:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le mandat de la Monusco prolongé d’un an",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+   "temps": "2026-12-19T21:30:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+   "temps": "2026-12-19T21:25:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
+   "temps": "2026-12-19T21:24:02+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
+   "temps": "2026-12-19T21:19:27+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+   "temps": "2026-12-19T20:53:22+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Au cœur de l’info, l’invité - Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\" - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWGl0REVDeDI2VGhRb29hUUVuWjBfMU0wWVNhRGwtUFloYUlJa3ZnZXQ4YzU1cnNKZnc4UFNfSkVrNFEzVDZuQ194V1JZV0ttWTRNWEt5M3lxTlRySlU4YVJKaWhoN2hsSjdTTFo0TlVfXy11VlIwekh2OW9pU0xLc3BoTDAxZkxCMUtHd2I2MkQyRXFwbWxmY0tsdmlKakcwdXNQbzJkWC1YaWFYWjBhS1l2UV9aNFp4NWNMeDFNTzJzTEtqblAtWlNobWs4ZTY2M1N4UzdFd2VWUDR0UEZTVkZUTlNCUlRsVXBXNVM2VFA4SHJUYTI2Yk9BdFFfaDVJZWdyZWl3d25Ya0ZiSkVkYQ?oc=5",
+   "temps": "2026-12-19T20:53:22+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Soudan : la Fondation CMA CGM mobilise 700 tonnes de produits nutritionnels pour lutter contre la malnutrition infantile - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaWxRaUllZUo5V3I4LXlmR1B6TkNxWW40TnZzM2NPQTg2QW5oZGltMVNHT0hiSkRCVXp4T0Zael9jSm15M3ZTVjdxa1ZheFhlYjlRdGRRUkRTcGdGNUx3NU9xTkdKTXJlSTBGY2xOMUV5M2FnQV9BQXlKSVNha1RtbVFEdk9ieEh4YmpCSW40amtnby1Ra0RlSDJ1U01IWnd4cUdYN2JzanJSUnNoLXVzZnBJNXlfZmdCZ1JhMGx6QUdwd0tWV0JtQXlsblloMWQybE5RR3lMNVZkLU5oQzBFWEJCc29McVFfVm9xUmdoWnQ?oc=5",
+   "temps": "2026-12-19T20:50:20+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+   "temps": "2026-12-19T20:40:37+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-   "temps": "2026-12-19T20:05:41+00:00"
+   "temps": "2026-12-19T20:05:37+00:00"
   },
   {
    "cat": "International",
@@ -480,6 +523,13 @@
    "temps": "2026-12-19T18:18:43+00:00"
   },
   {
+   "cat": "Amériques",
+   "titre": "VIDÉO. Amérique du Sud : El Niño provoque des catastrophes climatiques - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0wxdHYzaUxfOEN5bElZUG9OcGxoSFo4eGktcVlZaDFmaVlIZkVMY1RyS2JabG5vbVJsOXJWWmpXdHQ0QW1uZ0xqdHZhQWM0WXZSbjJWQzF6SGJFbFNfRGlNVmJxTEFKU01zQ3JHUzhtNTV3eEtPcUZ5cE02VUhMd1MwbFN1bEw1dFZ6WUJEVm1LcnlTNklETzFZempJaEM4ek5yaTdHMGZRaTdhNjBBZXhZM3ZLUnByS2lGdVFZbw?oc=5",
+   "temps": "2026-12-19T17:48:00+00:00"
+  },
+  {
    "cat": "International",
    "titre": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
    "source": "RFI",
@@ -492,6 +542,13 @@
    "source": "France Palestine Solidarité",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdy0zLU93eWdlVnBVVkhabUZZNU1iNlFNVmpKZXRxel9FVWFDN2JkSHlKYW5BRUpHUW1fRDVtbHFGWjJ5TldWa3E0M3dKZWxCWTRmcEV1U2lPWTh3a2NROTNySDB6NkVQMWVVSGhyTQ?oc=5",
    "temps": "2026-12-19T17:34:14+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORGlibFdVSXBiSFZNQlh6aTFvcTJpNGZEUFY5dTZBU0h3dEl3eFNnaVhJQldSWGpfVnZwUE84TGZoaXVvWE1YMEVNNUEtLWZkZHBPTXhyTWdqcWRoYk1Vc2FTNjhLRDhLMHpiQV9xbmZjeVlrQURtbDVFUVhjU3VsWjB1bVA5Q2ZBaEtickZQZ3hMTVRxODVEbVRaYThqczdWMVVHNkRVMGZ1YUVrNDhyRDlTQndWRkd2QzdYRzRwMHRxMVczd0cxajlCdzI1OGhFb3lpUnhoQVdBLWk1Ui1lajhOWDFyUDNTOTVQbjUxMFBkX3hFbTFVVlRlUFk0RmhPNXdxeDVTOFF1NHFrQ0xhTlA5RF9TQ011MjdVbnU4Zw?oc=5",
+   "temps": "2026-12-19T17:32:19+00:00"
   },
   {
    "cat": "Moyen-Orient",
@@ -508,13 +565,6 @@
    "temps": "2026-12-19T17:29:26+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORGlibFdVSXBiSFZNQlh6aTFvcTJpNGZEUFY5dTZBU0h3dEl3eFNnaVhJQldSWGpfVnZwUE84TGZoaXVvWE1YMEVNNUEtLWZkZHBPTXhyTWdqcWRoYk1Vc2FTNjhLRDhLMHpiQV9xbmZjeVlrQURtbDVFUVhjU3VsWjB1bVA5Q2ZBaEtickZQZ3hMTVRxODVEbVRaYThqczdWMVVHNkRVMGZ1YUVrNDhyRDlTQndWRkd2QzdYRzRwMHRxMVczd0cxajlCdzI1OGhFb3lpUnhoQVdBLWk1Ui1lajhOWDFyUDNTOTVQbjUxMFBkX3hFbTFVVlRlUFk0RmhPNXdxeDVTOFF1NHFrQ0xhTlA5RF9TQ011MjdVbnU4Zw?oc=5",
-   "temps": "2026-12-19T17:29:00+00:00"
-  },
-  {
    "cat": "Amériques",
    "titre": "Ould Errachid au Parlatino : le Maroc, un pont entre l'Amérique latine et l'Afrique - laquotidienne.ma",
    "source": "laquotidienne.ma",
@@ -527,13 +577,6 @@
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261219-france-magasin-embl%C3%A9matique-de-paris-le-bhv-marais-va-%C3%AAtre-plac%C3%A9-en-liquidation-judiciaire",
    "temps": "2026-12-19T17:24:16+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : deux bébés de 11 et 33 jours morts de froid en deux jours - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU2liXzNmeWNtc2gxVUk0c0RYbEtVTmx2TVpZNXV0STRpbzA5T3VEaEF3V0dGaGVrdmtlcUkwZFhhTk5aTWdtMk1jVWt0OFFTUDhsa0JQeUdNRXdRUWVVMl9zMFdWdmtUOUxURlI4bHB1Q0FtVHlUemYzdkE5bS1teFJ4Yk9MNWlDSjlwV3hKTk8zNEFfaVc4WWtESUJDZGt5VktGNElyY1J3LVk2WVZfdy1NWkdsbEh3bzMzRTNuQUV3X29ZLU5GNlhaeHVWaHJQX2RFTjFPbmk5VFh0UlZiTnpMWDQwZw?oc=5",
-   "temps": "2026-12-19T17:16:26+00:00"
   },
   {
    "cat": "International",
@@ -606,6 +649,13 @@
    "temps": "2026-12-19T15:49:05+00:00"
   },
   {
+   "cat": "Asie",
+   "titre": "Dune 3 : l’avant-première officielle annulée en Chine à cause d’un costume inspiré du Dalaï-Lama - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOEdZUGZyaURLZDBiQkhjMzNLQW9lNFZtaXhYTmU4azU5aHcybUdYT0Uxc3k3TXJfd3Rxa2NHNnVjYkNxcDEtV283TmVnOGgzTGR2Q1BTbFFXSlJZMDB4NWdDaHBuRlFxUmEzNGItaHcyY1N5M1I2RVVoYW1OOXZsdjNwd3F4Q0FaT1ZnYjdqdWdXcWVVakl3YnlVb2FFMDNPTXA0eFNPTzRRWTFLdmh2WGNZUjlHMW9LWWUxb2M3NXhUVUF6UUdtbmVaRWRxSFNsay1JY01TS3lMc2g3UHNSS2U3bUR3Q0Q5SkpYYV9PSHRMLWQyMFlPbEd4MGk?oc=5",
+   "temps": "2026-12-19T15:48:39+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
    "source": "France 24",
@@ -618,13 +668,6 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/geopolitique-tensions-avec-cuba-les-etats-unis-envoient-des-troupes-pour-un-exercice-militaire-a-guantanamo_296574",
    "temps": "2026-12-19T15:38:13+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "EN DIRECT, guerre en Ukraine : l’Union européenne condamne des attaques de drones russes contre des navires marchands près des côtes roumaines - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVy1vNWpTdTFYVmhWSzBUMUN4V3haVEU3WW1fMVpjX0ZvX3FPOEd2el94aXpyVkpLYjBBTzFxdGFmbkljNDJzX0tFa2FfRFBhNzZQVDczeUd2YklsbTl6blZPd0NPSXJ3UUFBeTloaHdudVRMRE9JUnFkOUIzVVZhekJhY29nWEREX2xxQXo5RmJmVm14bkI5UW5XTU5aWmkwczJjMThtdmtVWms3ZEhKWU4yTlJHLWpWeWhHYjZmdU1HZ1U?oc=5",
-   "temps": "2026-12-19T15:36:28+00:00"
   },
   {
    "cat": "International",
@@ -641,13 +684,6 @@
    "temps": "2026-12-19T15:34:47+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Les raisons du succès des téléfilms de Noël",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime",
-   "temps": "2026-12-19T15:22:28+00:00"
-  },
-  {
    "cat": "Afrique",
    "titre": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise - France 24",
    "source": "France 24",
@@ -662,13 +698,6 @@
    "temps": "2026-12-19T15:10:04+00:00"
   },
   {
-   "cat": "Afrique",
-   "titre": "Soudan : plus de 5 000 déplacés dans l’État du Nil Bleu ont besoin d’une aide urgente - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaGRyUkl2RTJCajUwSGNrYmNGUVhUbkZaN01SZkd0WXZkOFJUaThPMGlnV1NmLXl4SUVGNl91MnFkSjdiT1VwRlczbVd2dkM1OXVGdFU3Qzc1d2pjdUs0alJDRjJjLWR0RFcta2xLVmd3b2tsbUFqTzd3ODZtc2tXR0ctUl9CQUNPazhXOF83VUowVHcwT1I3b3dxWER6ZE5UWnFWZnVmUTZCUGdFa2hvTGN6aV9EU3hRWnE3U3FiUUJZM2RDcnhqN0V6SXc5RDdoaGlv?oc=5",
-   "temps": "2026-12-19T15:09:44+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Ex-Bot, l’IA odieuse qui vous aide à oublier votre ex toxique",
    "source": "Courrier international",
@@ -677,87 +706,10 @@
   },
   {
    "cat": "International",
-   "titre": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
-   "temps": "2026-12-19T14:43:55+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En direct : 3 600 manifestants en France à la mi-journée, dont 600 à Paris, selon le ministère de l’Intérieur",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
-   "temps": "2026-12-19T14:35:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Mobilisation du 19 décembre : à Paris, des centaines de manifestants dans un périmètre encadré",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-%C3%A0-paris-des-centaines-de-manifestants-dans-un-p%C3%A9rim%C3%A8tre-encadr%C3%A9",
-   "temps": "2026-12-19T14:32:59+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Cisjordanie : routes fermées et contrôles renforcés sur fond d’opérations israéliennes",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-cisjordanie-routes-ferm%C3%A9es-et-contr%C3%B4les-renforc%C3%A9s-sur-fond-d-op%C3%A9rations-isra%C3%A9liennes",
-   "temps": "2026-12-19T14:19:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Mobilisation du 19 décembre: pour le gouvernement, l'enjeu est de «faire oublier le fiasco du 17 octobre»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-pour-le-gouvernement-l-enjeu-est-de-faire-oublier-le-fiasco-du-17-octobre",
-   "temps": "2026-12-19T13:48:05+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
    "temps": "2026-12-19T13:00:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "CAN 2028 : l’Afrique ne sait toujours pas où se déroulera la compétition",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/19/can-2028-l-afrique-ne-sait-toujours-pas-ou-se-deroulera-la-competition_6823421_3212.html",
-   "temps": "2026-12-19T13:00:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ces travailleurs indiens qui ont remplacé les esclaves en Guadeloupe",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/histoire-ces-travailleurs-indiens-qui-ont-remplace-les-esclaves-en-guadeloupe_291467",
-   "temps": "2026-12-19T12:51:58+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdEZsX083WmlEaHJrS004N29fWmp0TEVQRVhDS0pWeVV2WWZrRWNtdVFjdzVZR2MtUHBiTURBLTFvek5kOEtVeTJqelAyN0xITHFyVURSOXNVQWRDWFFZbkZ4N050c3NoT1MtVVRLRFNDNVdidzBBdHlHUktDRzZqcFhEeU9iQTJBd2FqUGctbHRibDMwaTdEcHUtWURiaVN6dkVsMVdtZ2VQaFlGMi15UnFIdDZGaHZwcGVSRVdWbmYzeUtRM1lweWY2XzVlZFJzSlZya1JoR1JpQQ?oc=5",
-   "temps": "2026-12-19T12:45:46+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Le Sénat américain va enquêter sur la manière dont Donald Trump a entraîné les États-Unis dans la guerre contre l'Iran - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUVN2dHZFWU9UVGxqd0pONWwtcjZyclBGYjg2aUhKMnFVZ2dKWi1hV3YxNEFaVlR6UVROOGplcnkxREFyTzNyeEp4bDBvSmZoRGYxZU5fazlSWVVPeWdqNlYza1o3MHJTajdjNXF3MzBaS0prWHJZcDI1cjM3by1ZODl1VkJWTnc2UGthcXlPUGJqQXlZVThheU1Mb04xY3RDYTctTS1UV0JrdUVYODI1bUJvY1NfVnc3STNGRmlFYU0xNU9qdDk0WDZuTDYxRnlESFhSWHIzcTRIQTV6dEhhd0hGTFJqNHVid0NCUDQ2S09fUVl6b1hrV1dvS25kZmZMZ3FWQ2doc1JwcV9JMFZUa19ZRGlQbGhLc1FZaEJ3alR2VGo0NElGZ1JHZU54XzZUYVhSaEpjZEs?oc=5",
-   "temps": "2026-12-19T12:30:48+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html",
-   "temps": "2026-12-19T12:06:22+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Pourquoi la Chine censure « Dune 3 » à cause d’un costume de Timothée Chalamet - Le Nouvel Obs",
-   "source": "Le Nouvel Obs",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd09jUk13Z1QtWVlBTElfek1FVzhBZnBySWVLaG1QRjhiTnVBc0xHZmdYUzF2TnJya0o3bi0xN3hWdnhOREwwOTVYVnEyVjkycndkclRtVHZZbmtUZVhUVFZtUGtUWTFWYnN0VFJNaWFkbTI1UTBWenVGLVJmOEhnUHhKbWZ2Z2hEQ1BPSE9TTmNTcFlNOWV2SUE4UTRBOXhfbUFmaW43enNERkF6N1p4YU90YWZWYWdPWTVJSE5ka2hBTFlJQVpUb1hR?oc=5",
-   "temps": "2026-12-19T11:48:30+00:00"
   }
  ],
  "avertissements": []
