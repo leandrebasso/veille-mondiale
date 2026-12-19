@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:22:55+00:00",
+ "updated_at": "2026-12-19T01:27:35+00:00",
  "events": [
   {
    "id": "politique-0",
@@ -8,7 +8,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 15.5,
    "lon": 30.2,
-   "temps": "2026-12-18T22:22:55+00:00",
+   "temps": "2026-12-19T01:27:35+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQU02aG5CRTZfZVFEMU45b1NXWmY4TjhfYjZjSnY5WEdST29fYkl1c0drb2tyRldIc0g5WWpMRF9oUFZ4NEtWS0ZpMXd2Z05nS2hVQ0pvNVhPYzFLQWdYSF9fMEhMLVoxTHdqbHViRHA4RzdWbVVlMURPbzVvRnhMeHZhRzA3UnNDamNEblFnelhUVnJJdWhaLXZLbWhOQmRleWYyTnNqSDdISGJpcUlRT0lfYXVBMkJscTI1Qw?oc=5",
    "source": "L'Orient-Le Jour"
@@ -16,26 +16,26 @@
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "REPLAY. Guerre en Ukraine : les trêves de Noël représentent une \"bonne chance\" pour un cessez-le-feu permanent, estime Volodymyr Zelensky - ladepeche.fr",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-18T22:22:55+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcWZESzVWN20yNXRISlFhRWY5QVo0S25WWXBiZm9GVWJLWld3czZoY0daVThVVUxYYkVER1Y4X2VsY2FYU3BQbUFqUzhwMmQxdW5xVV8zbU9NU29RcGZrbkxPZFFqWlRKWDhwZ04tcDc3VThPajBmcjFpUExZWGpUd2ZZbXl6OG5fVHJmRXRaN2UycmMzU0VFZUxpQzhveWFBWmxPV2ljdlNLMHJ4RldaQ0lfcmhnVWVYWXljaklZOGRWNGkyc2wzSGoxM0lsTkZOd2RkVmN5dlFiUmp3RTNobDByamNOZnRjZkJnQy1FTU1idTQtNHpiN0wzYTlYQmc?oc=5",
-   "source": "ladepeche.fr"
-  },
-  {
-   "id": "politique-2",
-   "cat": "politique",
    "titre": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 54.0,
    "lon": -2.0,
-   "temps": "2026-12-18T22:22:55+00:00",
+   "temps": "2026-12-19T01:27:35+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html",
    "source": "Le Monde"
+  },
+  {
+   "id": "politique-2",
+   "cat": "politique",
+   "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu - Le Monde.fr",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-19T01:27:35+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRWtuQ3ozMHo0UkdFZG52X3lTbzRINV9DZGROV2tTQlRnVHRwTnF2TnpLVFhvS0VPUjEyLU01SUlUX0JwS081VEFaSVM3MDBaMXpEZFJKeklwQUcwOXZtdVhURTVCQTdpdENpcUxJbURuZkY3ZDc1eDlZc3RzNTlFUXd3SmxhMlRfeWNzUzVwQVh0VlkzZ0RrY3hYcFlWUW9aZ0MxWkdKRWk5S0dkZWcyUUVFS1VMOWVPTEFfSTBPSVBVenFYd0FVUHBMQjU4bGU5MExDbDBvYkVoRjBtVjQ5Mm9hazVQNGdjZ1ZYZ2pMVVRvY2lGNk5wN1QxSllYT1NlSkdadHU1WEQ0UQ?oc=5",
+   "source": "Le Monde.fr"
   },
   {
    "id": "politique-3",
@@ -44,10 +44,82 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 46.6,
    "lon": 2.4,
-   "temps": "2026-12-18T22:22:55+00:00",
+   "temps": "2026-12-19T01:27:35+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/societe/article/2026/12/18/attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-en-france-hassan-diab-condamne-a-perpetuite-en-2023-on-a-le-coupable-et-on-ne-veut-pas-qu-il-paie-pour-ses-actes_6822871_3224.html",
    "source": "Le Monde"
+  },
+  {
+   "id": "usgs-us7000u77a",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "17 km au ouest-sud-ouest de Charikar, Afghanistan",
+   "lat": 34.9484,
+   "lon": 69.0005,
+   "temps": "2026-12-18T23:21:32.707000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u775",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "central Mid-Atlantic Ridge",
+   "lat": 1.0695,
+   "lon": -26.4298,
+   "temps": "2026-12-18T23:00:13.875000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u76t",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,1",
+   "resume": "100 km au ouest de El Aguilar, Argentina",
+   "lat": -23.1934,
+   "lon": -66.6654,
+   "temps": "2026-12-18T22:38:17.823000+00:00",
+   "gravite": 5.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u76p",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,6",
+   "resume": "244 km au nord de Saipan, Northern Mariana Islands",
+   "lat": 17.4092,
+   "lon": 145.9585,
+   "temps": "2026-12-18T22:28:12.078000+00:00",
+   "gravite": 5.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u76d",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "57 km au ouest-sud-ouest de Puerto Madero, Mexico",
+   "lat": 14.553,
+   "lon": -92.9272,
+   "temps": "2026-12-18T22:11:23.794000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u76a",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "123 km au sud-ouest de Puerto Madero, Mexico",
+   "lat": 13.9309,
+   "lon": -93.2239,
+   "temps": "2026-12-18T22:05:27.314000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u75e",
@@ -280,6 +352,41 @@
  ],
  "news": [
   {
+   "cat": "International",
+   "titre": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+   "temps": "2026-12-19T00:57:14+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France : des lycéens envoyés en volontariat dans l'armée israélienne",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261218-france-des-lyc%C3%A9ens-envoy%C3%A9s-en-volontariat-dans-l-arm%C3%A9e-isra%C3%A9lienne",
+   "temps": "2026-12-18T23:04:35+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
+   "source": "REUTERS - Ammar Awad",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+   "temps": "2026-12-18T22:51:01+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Trump dit que des puces faites à Taïwan sont \"fabriquées en Chine\" - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYUnNOYVpoUmZ5SjFLQWRlemktYUtXV2ZQUVFGRTJWeW5PT2lDbUdCNGU2a1Jsb2p4WmNhS3R6aXRNcWRiQ2xWR0hUVEt1ODFtaFhKWHljRFozY09NUGlKcjNR?oc=5",
+   "temps": "2026-12-18T22:37:56+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Donald Trump déclare que des puces faites à Taïwan sont «fabriquées en Chine» - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX29lZ3MzcWdaUjZYX0oxTC1TX3ZLRG56aEhYelJqS0g0RUxycFF6UzU4U0ZldERmMHNFMnZQMmFQV2ZHajFFZThOekxYMTVaeElIQ1ZFRkpiTUduZ1BwQzBHUGVfNTF1bFBTOHc3Y3ljMHVjVmxUdndpdHlqWGlVSUZsLXU1QjRISXoxakVBNXhJaW80MW5pcVNvMVh4NnZ4em5ScXNrLXpTWDd5dXBOdVVkbzIwUGJ1b01NMHBpWQ?oc=5",
+   "temps": "2026-12-18T22:26:22+00:00"
+  },
+  {
    "cat": "Asie",
    "titre": "Donald Trump affirme que des puces faites à Taïwan sont \"fabriquées en Chine\" - BFM",
    "source": "BFM",
@@ -308,11 +415,11 @@
    "temps": "2026-12-18T21:55:26+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "REPLAY. Guerre en Ukraine : les trêves de Noël représentent une \"bonne chance\" pour un cessez-le-feu permanent, estime Volodymyr Zelensky - ladepeche.fr",
-   "source": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcWZESzVWN20yNXRISlFhRWY5QVo0S25WWXBiZm9GVWJLWld3czZoY0daVThVVUxYYkVER1Y4X2VsY2FYU3BQbUFqUzhwMmQxdW5xVV8zbU9NU29RcGZrbkxPZFFqWlRKWDhwZ04tcDc3VThPajBmcjFpUExZWGpUd2ZZbXl6OG5fVHJmRXRaN2UycmMzU0VFZUxpQzhveWFBWmxPV2ljdlNLMHJ4RldaQ0lfcmhnVWVYWXljaklZOGRWNGkyc2wzSGoxM0lsTkZOd2RkVmN5dlFiUmp3RTNobDByamNOZnRjZkJnQy1FTU1idTQtNHpiN0wzYTlYQmc?oc=5",
-   "temps": "2026-12-18T21:35:57+00:00"
+   "cat": "International",
+   "titre": "Au moins 15 migrants, tous des femmes et enfants, morts dans un naufrage à Lampedusa",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261218-au-moins-15-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-%C3%A0-lampedusa",
+   "temps": "2026-12-18T21:54:46+00:00"
   },
   {
    "cat": "International",
@@ -334,13 +441,6 @@
    "source": "France 24",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcmQzRUdETnVkWHF3RVJNT1B5dG1rTnZpMndTZmQtWnhVSFdZT2NNcWR4WXF0MDBHOUM0b2hrZEtsYXhjWjBibk14enpJRF9abGtwMGtrQjRURGJDVGNrTGloVTB2S2wwSEtXLUNTUGljZ2dBUFl5eEFuUzB2emNER1dWOTV5cktCTDJGRzd2bXBUV3V2RnQ0S3VFWWdITi1xUXJDWk9EY012cHpjSlE3YzhGZTFZYTBHQ1J0SjFodUpDekdpTGVaalc5dGNhclhqTWNqd2s3OUpKMFZuSVBibzM3Rmp6UQ?oc=5",
    "temps": "2026-12-18T21:15:51+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "\"La Russie ne s'arrêtera pas à l'Ukraine\", alerte Gabriel Attal, candidat Renaissance à l'élection présidentielle - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUDVGd2h1ODVKLWFUTUZsczljYXM2R0w5OGhfa255Yk4wcEVPRjdKSDVrVDQ4ckhiS1J2MExyWGQ1OHVoNXdMcU9JUDc0TkFIUUhRLXdIQmhCNWV3dy15NXZhWWhULWRDQmxrczRWUkVlZUtidmZENmN1R3lQOEtXaXBpOW05NFdJZVZ2ekdvcXJPczcxc2tHMzRWQUhSbUJBMW1oMnM1V0pGVjNMcDkydWRqUFpfcVUtaTVITXQ4TVRsOWxRdHJCUFlTZFVxRmVfSTRBVnJSeFhpeU1rS2txaVFUN01raXJGYWdGbGRud1E1UGVqMXVHUi1QMVJTM3pOdjBxQ3hTRm4wM0dZbkRXU2VB?oc=5",
-   "temps": "2026-12-18T20:53:50+00:00"
   },
   {
    "cat": "Moyen-Orient",
@@ -407,13 +507,6 @@
   },
   {
    "cat": "International",
-   "titre": "En Grèce, des milliers de foyers peinent à se chauffer",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261218-en-gr%C3%A8ce-des-milliers-de-foyers-peinent-%C3%A0-se-chauffer",
-   "temps": "2026-12-18T20:07:45+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261218-attentat-de-la-basilique-de-nice-brahim-aouissaoui-condamn%C3%A9-en-appel-%C3%A0-la-perp%C3%A9tuit%C3%A9-r%C3%A9elle",
@@ -425,6 +518,13 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html",
    "temps": "2026-12-18T20:01:36+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRWtuQ3ozMHo0UkdFZG52X3lTbzRINV9DZGROV2tTQlRnVHRwTnF2TnpLVFhvS0VPUjEyLU01SUlUX0JwS081VEFaSVM3MDBaMXpEZFJKeklwQUcwOXZtdVhURTVCQTdpdENpcUxJbURuZkY3ZDc1eDlZc3RzNTlFUXd3SmxhMlRfeWNzUzVwQVh0VlkzZ0RrY3hYcFlWUW9aZ0MxWkdKRWk5S0dkZWcyUUVFS1VMOWVPTEFfSTBPSVBVenFYd0FVUHBMQjU4bGU5MExDbDBvYkVoRjBtVjQ5Mm9hazVQNGdjZ1ZYZ2pMVVRvY2lGNk5wN1QxSllYT1NlSkdadHU1WEQ0UQ?oc=5",
+   "temps": "2026-12-18T20:00:06+00:00"
   },
   {
    "cat": "International",
@@ -476,13 +576,6 @@
    "temps": "2026-12-18T18:54:05+00:00"
   },
   {
-   "cat": "Moyen-Orient",
-   "titre": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\" - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSGJyWW1NNzItdV8teHZHUnpDV1NMNmNoOEpLazY1Zkd6ZHUzNnhLUTl4WVZHMk5LN1NrcGt0NmdZZjZidzlLY0pmWjR3dVlUMUFUZ0dhWjg3QThMQXZYTkt2QmxCdnlSS0oxaXpLaVU2N2ozMDFTWnE2NTFua21pMzZNc1ZsSFFHcXQyOFpCYkQ5bWhqMnVTUUdLaERnbEtMX1VzWWpkWWt2VUhqWU9QS2ttVDJfQUUwWi12Y0hKTmNBaUh4TnZSS0VUOU9YdDFzYzU3SFJPOFZHaTRYSVBYRldxRlAxdmRDa2Nwcw?oc=5",
-   "temps": "2026-12-18T18:28:24+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Les 5 meilleures séries d’horreur : pour frissonner, mais pas de froid",
    "source": "Courrier international",
@@ -495,13 +588,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/video/2026/12/18/new-york-qui-etait-jacky-liang-le-chef-tue-par-trois-adolescents-dans-le-metro_6822879_3210.html",
    "temps": "2026-12-18T18:26:57+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Aux portes de l’Otan, la Russie renforce en toute discrétion une ancienne base militaire soviétique - magazine GEO",
-   "source": "magazine GEO",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN0VGSUlPSjFvOEM1X3FfbnVpQWNOU3RWakhVNFBXRWh1akRKVWdUeDZWaWMzVFNTQ1ZiLVg1N190QmZuYzhPaVNVX3NzS1prX0R4bzNESUVINzRiVEJmOWFpcXoyWWVkV0FNTGNiUERVR1AwTFpQYUJpTU1ITWZlT2JTd3lYRUJoTTZhX3haQ0ttemJURV9Ic3pKbVZvbWhwSURkaHVxOUlkc0JMY0ZKMHVhYWM2U1pfUWpOYTRkaXJOUGkyaHN3enBkSE1UTlp1TUE?oc=5",
-   "temps": "2026-12-18T18:17:00+00:00"
   },
   {
    "cat": "International",
@@ -600,20 +686,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix",
    "temps": "2026-12-18T17:05:36+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Africa CDC: le directeur de l’agence sanitaire se défend de multiples accusations avant une décision sur sa reconduction",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261218-africa-cdc-le-directeur-de-l-agence-sanitaire-se-d%C3%A9fend-de-multiples-accusations-avant-une-d%C3%A9cision-sur-sa-reconduction",
-   "temps": "2026-12-18T17:04:20+00:00"
-  },
-  {
-   "cat": "Conflits",
-   "titre": "Drogue, drones, arme de guerre : depuis sa prison, un Strasbourgeois dirigeait un vaste réseau criminel - Actu.fr",
-   "source": "Actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYm9pUWhyRWxpSzhJQTY5S04zbXhFYXljQjdmS2hHRFlWZ3o2RW8yWDVudXRDeHJqT290UGI4RWQtbEZ4WFY2ZEhjdGtLVXhCeFVERDlKUXc2dEdPMzVscUFHNkQyZU1FUzI3amFaNHc2a1BISDBabmppVEhtYVhpWHg1dDBxSlFlRS1wUURlV2pvNkVub2dqZEwzWUlmbWlobENlRDVXd1NFYjNabTN1anpBanZSdGpYYkd1T3JZb2RrRDJxYVVWdVVUclVYYmdGcEJ6Wjd2MzM4ajBPRnF1OVFJZjRsVXdPcjE4?oc=5",
-   "temps": "2026-12-18T17:03:47+00:00"
   }
  ],
  "avertissements": []
