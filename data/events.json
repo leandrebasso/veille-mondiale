@@ -1,53 +1,77 @@
 {
- "updated_at": "2026-12-20T20:50:45+00:00",
+ "updated_at": "2026-12-20T23:59:37+00:00",
  "events": [
   {
    "id": "politique-0",
-   "cat": "politique",
-   "titre": "Portugal: l'arrestation d'un journaliste fait polémique, le président demande des explications",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 39.6,
-   "lon": -8.0,
-   "temps": "2026-12-20T20:50:45+00:00",
-   "gravite": 1,
-   "url": "https://www.rfi.fr/fr/europe/20261220-portugal-l-arrestation-d-un-journaliste-fait-pol%C3%A9mique-le-pr%C3%A9sident-demande-des-explications",
-   "source": "RFI"
-  },
-  {
-   "id": "politique-1",
    "cat": "politique",
    "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-20T20:50:45+00:00",
+   "temps": "2026-12-20T23:59:37+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
    "source": "Le Monde"
   },
   {
+   "id": "politique-1",
+   "cat": "politique",
+   "titre": "Soudan: des frappes de drones font plusieurs morts dans un camp de déplacés du Darfour - RFI",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2026-12-20T23:59:37+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkdfYTNYWTdqZlFfSVJOOG1oaGFGamNmMHBSS2lOQWxqVlYyUjVZcWhzUzZFSEItV294MXZra1k3cTR5dFFvOXU0NEJZMVp4eFRlOVZ6VHFyc1ppQW1Jb1NXd0VvbXFlS29odjRCR1FHRTBIaDdiM1htdFJlU3draFl5eUU4aGVqc3k2U19jeDN1UEl1dDdEV2FvdnIwRC03eWNWSWRDRENrRDJwOGFZNzVZbTgxcTdfNHF1NG5LSnUteW1XOXVJUnR1bFp0V0k?oc=5",
+   "source": "RFI"
+  },
+  {
    "id": "politique-2",
+   "cat": "politique",
+   "titre": "Guerre au Soudan : la France envoie 700 tonnes d'aide humanitaire - TF1 Info",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-20T23:59:37+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVpzMHdpaFYtRGxnUlhuRFFKZVdKSklMUXpDQ1NGSEtzbDJ3YmN1cFc5ZjBlYzVCbGx4MHdDbDVIbE82RE5PLTFnNFpvVjF2cnlHbmlNVkJ1ZnYxWkdqdWtCeW0wV3JXOWQ4UXluWGs0bkFEUEFtRmtKdDdlS2V0eHJCRTMzRmIwNTZzZmw2SHRsUFp5QUlQSllIZlBzN2xBdm9ETjRuenJQbFpUSXVMRE5fOA?oc=5",
+   "source": "TF1 Info"
+  },
+  {
+   "id": "politique-3",
    "cat": "politique",
    "titre": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 17.6,
    "lon": -4.0,
-   "temps": "2026-12-20T20:50:45+00:00",
+   "temps": "2026-12-20T23:59:37+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
    "source": "France 24"
   },
   {
-   "id": "politique-3",
-   "cat": "politique",
-   "titre": "Israël: après les manifestations pro-Netanyahu, Gadi Eisenkot appelle l'opposition à la responsabilité",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.0,
-   "lon": 34.9,
-   "temps": "2026-12-20T20:50:45+00:00",
-   "gravite": 1,
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-gadi-eisenkot-appelle-l-opposition-%C3%A0-la-responsabilit%C3%A9",
-   "source": "RFI"
+   "id": "usgs-us7000u7fm",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "101 km au ouest de El Aguilar, Argentina",
+   "lat": -23.2648,
+   "lon": -66.6695,
+   "temps": "2026-12-20T14:41:03.591000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7fl",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "117 km au sud-sud-est de Kūh Sefīd, Iran",
+   "lat": 28.2863,
+   "lon": 57.2327,
+   "temps": "2026-12-20T14:37:03.001000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u7f6",
@@ -206,54 +230,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u7bx",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "57 km au sud-ouest de Port-Vila, Vanuatu",
-   "lat": -18.1242,
-   "lon": 167.9554,
-   "temps": "2026-12-19T22:17:53.262000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7bu",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "105 km au sud-sud-est de Lata, Solomon Islands",
-   "lat": -11.6288,
-   "lon": 166.0975,
-   "temps": "2026-12-19T21:56:15.341000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7bn",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,8",
-   "resume": "34 km au est-sud-est de Erciş, Turkey",
-   "lat": 38.91,
-   "lon": 43.7259,
-   "temps": "2026-12-19T21:36:22.332000+00:00",
-   "gravite": 5.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7bi",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "181 km au sud-sud-ouest de Severo-Kuril’sk, Russia",
-   "lat": 49.1678,
-   "lon": 155.1675,
-   "temps": "2026-12-19T20:53:19.061000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
-   "source": "USGS"
-  },
-  {
    "id": "eonet-EONET_27088",
    "cat": "catastrophe",
    "titre": "Tempête : Tropical Cyclone Yani",
@@ -364,18 +340,109 @@
  ],
  "news": [
   {
+   "cat": "International",
+   "titre": "Le Royaume-Uni attend le verdict de la justice dans le procès de l'affaire Pelicot britannique",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261220-le-royaume-uni-attend-le-verdict-de-la-justice-dans-le-proc%C3%A8s-de-l-affaire-pelicot-britannique",
+   "temps": "2026-12-20T23:17:37+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: une épidémie de rougeole record en 2026, sur fond de défiance vaccinale",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-une-%C3%A9pid%C3%A9mie-de-rougeole-record-en-2026-sur-fond-de-d%C3%A9fiance-vaccinale",
+   "temps": "2026-12-20T22:53:43+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Syrie, la livre syrienne imposée à la place des dollars dans les commerces",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-syrie-la-livre-syrienne-impos%C3%A9e-%C3%A0-la-place-des-dollars-dans-les-commerces",
+   "temps": "2026-12-20T22:38:14+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La junte malienne interdit les ONG critiques des autorités",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+   "temps": "2026-12-20T22:22:30+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cisjordanie occupée: à Mikhmas, les attaques de colons continuent malgré le nouveau gouvernement israélien",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-cisjordanie-occup%C3%A9e-%C3%A0-mikhmas-les-attaques-de-colons-continuent-malgr%C3%A9-le-nouveau-gouvernement-isra%C3%A9lien",
+   "temps": "2026-12-20T22:09:55+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Natacha Polony, candidate à l'élection présidentielle, veut \"imposer un rapport de force\" avec l'Union européenne - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcFh4Ni1MZzFvWGZ5NHFwQ1ExbnhHOVRPejRuVXJpUHkwQWZxWXJPbnVwS3dOUkZpYWdwakRvZVN1RnRSWjBwdzMtSlQtd2I0Z2RxV2doSzl5YVN6UVZ6elFaTTIySUl2Tmp6LVNuckV2aGJBaTE2MU83Vm5weVk1VUctVWJwaHNIWE5PYVAzODh6OV8zSGh1R1MxLVJrT2tOamNlOFBDQkFwS1lJcFhFVHVOZWlEenhrOFNieDJwSmQyOG1aX3pnZFpSeXZnT0VWaHR3V2hhODZORUtSSTNhSV9qLXV6bTc3YkdsMmFQZHROcU41WXc3b1p6aUlXWGF5YlM0X1pIV3lnejh0MDBwdFdMdldMaG1aM29ENEZB?oc=5",
+   "temps": "2026-12-20T22:02:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn",
+   "temps": "2026-12-20T21:43:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul",
+   "temps": "2026-12-20T21:23:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
+   "temps": "2026-12-20T21:22:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
+   "temps": "2026-12-20T21:18:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+   "temps": "2026-12-20T21:05:18+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Santé: les pays européens peinent à retrouver une souveraineté pharmaceutique",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261220-sant%C3%A9-les-pays-europ%C3%A9ens-peinent-%C3%A0-retrouver-une-souverainet%C3%A9-pharmaceutique",
+   "temps": "2026-12-20T20:59:48+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Iran : une adolescente de 13 ans devient virale pour être entrée sur un terrain de football afin d'enlacer son joueur préféré - CNews",
+   "source": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMnVySUdhSFNDdGZUOGRoNjdOOEpIYk9pSjhaMkFsRTBYYlNMdzlSUlFpNGIxOHNrbk9iOUJXQWRkak9TaWpoS1RRZU0tdlZ4RDJuOVJXVkpwS2hhLWhycVJCcUFXMmZuSnNaWUlXQU9jekxSMGpRMU13bjZBSWZuQVBDTkFBcjFHNWJtMW5BcWNCRFlvSklwTnVSeDdzVkQ0ampjVXcxWTJUVC1jRTFIcWFfaXhWQ0xtSVE?oc=5",
+   "temps": "2026-12-20T20:46:30+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "VIDÉO. 64 Débat : Sahel, l'Alliance des trois pays relance le dialogue avec l'Europe - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekZEQlROWjEyZF9HNFpvSDFXdENXRkZMVGdkYjNReVNBSmZ3SDBaWFhDbEI4Y0lIcGVmR0I4ejdJR2FHdGZGSzFkTHRMQWlMc2FMR0pBUldjV2J1dF93WEMzSm1NTWJfUk9hanJRZmItb0NQRU9TY0hMcjI0RjBISlBCdlN4eF9JUFJ3NWhjTXhSX0U2dFU5RWNhWVBkdXR4QVNlMVVsQ0hvMnZCRm04T25XYXQwa2dLZjRGYjZmVlN5MnBhMVE?oc=5",
+   "temps": "2026-12-20T20:17:00+00:00"
+  },
+  {
    "cat": "Asie",
    "titre": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS - franceinfo",
    "source": "franceinfo",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVIybzQzWXRYU016UW1PLTRueUE2OUlzbkZwdWlJRldJQ1lMMXY3WTliYXJhS1ZwLWNsdnFjQTlvN3Z1YVFfVXFNYi1SMFFLNGZEYlJ5aHVkWFVidzVrRl85VGYzVDlRQ1cxOGVWX0J2SG53NkpIYm15NFp6TjBoaVVNelhnQUx0REVqZFhGOWhWRjNpM1A3ZkVfVUw5MmZxZDJ3bmI4emFTOTAzaGlQYXpLVG45R3hFZEtF?oc=5",
    "temps": "2026-12-20T20:05:13+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Portugal: l'arrestation d'un journaliste fait polémique, le président demande des explications",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261220-portugal-l-arrestation-d-un-journaliste-fait-pol%C3%A9mique-le-pr%C3%A9sident-demande-des-explications",
-   "temps": "2026-12-20T20:03:56+00:00"
   },
   {
    "cat": "Moyen-Orient",
@@ -385,11 +452,11 @@
    "temps": "2026-12-20T19:56:04+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Thaïlande: 122 migrants découverts sur une île inhabitée, une enquête ouverte pour traite d'êtres humains",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-tha%C3%AFlande-122-migrants-d%C3%A9couverts-sur-une-%C3%AEle-inhabit%C3%A9e-une-enqu%C3%AAte-ouverte-pour-traite-d-%C3%AAtres-humains",
-   "temps": "2026-12-20T19:45:50+00:00"
+   "cat": "Asie",
+   "titre": "Trois cas de coronavirus MERS détectés en Chine, annonce l’Organisation mondiale de la santé : une des personnes contaminées est décédée - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNQ0JOcy15QlJNX25MYTJvMDhDY3pEVVNmVVZaWmMzMHl3Um5kZHZ6X3NpYk5KeHU2cTY3enZYVmpWb0E5Tk91cUs2ZVJKRkZiTVlRbk9IVU1MQXZOV2xFbE5JRWQyS3MtX25nbHFfVkMtdWh0MC1jVEh6Vll5cGlWUEh4ZHZ4bDJnMkNFQlV3VmVkdVR4UU9GLVFMYV9VSUZaOUJnU0k0ZWFBTk0wT3FWODZrdmNoOEFPSkhBS3QzWGNHYTkxLVVIMDFLT2prWGR3VmFDZ2l2bGVtZmV3NkJpbmRwVU4ydWpBelo1ZG1Jc195dXJsQ19uR0M0YXlzSkZNZzYyTW5TcFpwc2ZTWC1JTnZXT0NOSkRhUzMtTW85Z1kyRjBRZEtlUi1sa3JxVjdSR1E?oc=5",
+   "temps": "2026-12-20T19:41:47+00:00"
   },
   {
    "cat": "International",
@@ -399,25 +466,18 @@
    "temps": "2026-12-20T19:19:29+00:00"
   },
   {
-   "cat": "Asie",
-   "titre": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon l’OMS - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX3BCeVIyWTV1VmV0UUZSSjlHLXB1MERZTUdVX1ZjVVJXb3RyNnFWYkd1NzkxVzNPOWI0eUtmSUw1ZmFtcFBTdi1HSGJMRkN1SWRnRXpheFJ4cFZOaDViX0tHVHRIRTc3TXlBSG9NRDFBSWdhLS01Y2JQYTJEQ1ZIaXE3V0o2NzYtZEVubXMydGcwSzZqUkFJU2hIMFpOVHU5WXBOMlk5UVNaTndzM3RwTlZoMUR1aEFIVHJIbVNFOFNZUFpnS3lfT1dUR2Y0cU9tTEVGZ0RoZldSVm5MeUhTUG1hamk?oc=5",
-   "temps": "2026-12-20T19:04:00+00:00"
+   "cat": "Afrique",
+   "titre": "La France envoie 700 tonnes d’aide humanitaire au Soudan, en proie à « la pire crise humanitaire du monde - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdDRUcmt2MWRKcGtsYy1ScWpTRUhHcnUtSU52RVRQZ1pHZTZ6T1RadDdCZUlna0ctM29LMi1INGp2SExrdEpzeFprMElEMzhQRG1xR0VYWTZrTzB1cW55TVNOUmpud2F6SlJNVlF5cnczR1c4MXRoWm9ta1ZLVF9XWlZfM3VtazJJR2xvZnA0a3FvUmRFYWFhWE1rVmtDc042bXRCY2hyUkQ1dWVjMG9idTR0OUZFUU01VVQ4UElYWlNKc00yWl9ubWFtM21scmRpcjg5eHJIYWxqdzFZeFB5RUhHcWRlX3NsM3JCd3plc2F2Sl9xX3dtdkNpa3FPYXRIUHoyaUg0X00?oc=5",
+   "temps": "2026-12-20T19:18:42+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Moscou pourrait être visée pour la première fois par des missiles balistiques - Blick",
-   "source": "Blick",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFZUaEdNX3BfVlVWdmdKMW5tSzBWd0ZpUTdEdkJNVXJNdHFtaVU2TW9qNHVqS3FmLTNRRm90clJEckxoRlhwNmFZLVVHVDlUSW0tRWdqd2FuTGFpS2tvbThVUXRGem1xTmwxQlUzMjZnMDd0NGdQcWNLbHZtTGZ5OXp1MWR2ZDc0cFB0LUIzd1RfUQ?oc=5",
-   "temps": "2026-12-20T18:58:25+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Ukraine: arnaques téléphoniques à destination de l'Europe et de la Russie, la police ukrainienne sous le coup d'une enquête - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONXdiZW1hMGdpQTdTZjgyVzV6bHM5STVfakdDRGZYeDl4aXNDUEU2TDlHMFRfUGlhV0dRTW1kNDY4Q2xhYi00X2xEbFZiQXc4ZllaZTZ2X2xLOFJPZ1FpV1k5ZjRGd3hXaXNNR2c3bEJFWURqbG1QbUZuWjlMNGhqa0wyT0IwOTZWOHpBTlV3eHZMdHBQbFF3bW1ySnNYUjBGYkJ1NWw4VXRGNWtFc1VQcjV2cDFWU0YzLURWNU9NSDVPVWN5bWRXVXplWHRUZDRiSTNMRFNGbjFBNkliUndfUUJxWHlseG9YRjVkU3RTS0hqQlIwN05HTE81TVNBZHdlQnc?oc=5",
-   "temps": "2026-12-20T18:50:00+00:00"
+   "cat": "Afrique",
+   "titre": "Soudan: des frappes de drones font plusieurs morts dans un camp de déplacés du Darfour - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkdfYTNYWTdqZlFfSVJOOG1oaGFGamNmMHBSS2lOQWxqVlYyUjVZcWhzUzZFSEItV294MXZra1k3cTR5dFFvOXU0NEJZMVp4eFRlOVZ6VHFyc1ppQW1Jb1NXd0VvbXFlS29odjRCR1FHRTBIaDdiM1htdFJlU3draFl5eUU4aGVqc3k2U19jeDN1UEl1dDdEV2FvdnIwRC03eWNWSWRDRENrRDJwOGFZNzVZbTgxcTdfNHF1NG5LSnUteW1XOXVJUnR1bFp0V0k?oc=5",
+   "temps": "2026-12-20T19:08:20+00:00"
   },
   {
    "cat": "International",
@@ -425,13 +485,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
    "temps": "2026-12-20T18:42:43+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Handball: les Bleues écrasent l'Allemagne et remportent leur deuxième Euro",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro",
-   "temps": "2026-12-20T18:40:53+00:00"
   },
   {
    "cat": "International",
@@ -449,13 +502,6 @@
   },
   {
    "cat": "International",
-   "titre": "Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
-   "temps": "2026-12-20T18:25:06+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
    "source": "France 24",
    "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
@@ -470,9 +516,16 @@
   },
   {
    "cat": "International",
-   "titre": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+   "titre": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
    "source": "France 24",
    "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+   "temps": "2026-12-20T17:56:50+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQUVleXdFTnF4N0YybzNjTXVNOUdqdGVsREQ0WkZ4d0pieFpaRGdobHNmd1NlMUhFZGo3MDd0N0czamgzTXdtdkhXMFBOY2NCY0twdkJmN3p1VjE2U1BaZHhCMWdwdmhDbmdiRXdyTGZFT3VEM3dybVlndEo4RVpmVEVpZ2poWmZiS2dmdmNZZVZjQnowYTY1MmFUanUxR3BkbV96alNhdS1IYUYwSmJSbTBMZDFSZElWVGZ1V0EtcTN0bENXMUpFWnJCN1NZVVBYS2E4a0xsRGJzblBUeHBZeW9sc09XejlBNjN5Zw?oc=5",
    "temps": "2026-12-20T17:56:50+00:00"
   },
   {
@@ -483,6 +536,13 @@
    "temps": "2026-12-20T17:50:02+00:00"
   },
   {
+   "cat": "Afrique",
+   "titre": "Guerre au Soudan : la France envoie 700 tonnes d'aide humanitaire - TF1 Info",
+   "source": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVpzMHdpaFYtRGxnUlhuRFFKZVdKSklMUXpDQ1NGSEtzbDJ3YmN1cFc5ZjBlYzVCbGx4MHdDbDVIbE82RE5PLTFnNFpvVjF2cnlHbmlNVkJ1ZnYxWkdqdWtCeW0wV3JXOWQ4UXluWGs0bkFEUEFtRmtKdDdlS2V0eHJCRTMzRmIwNTZzZmw2SHRsUFp5QUlQSllIZlBzN2xBdm9ETjRuenJQbFpUSXVMRE5fOA?oc=5",
+   "temps": "2026-12-20T17:35:10+00:00"
+  },
+  {
    "cat": "Asie",
    "titre": "Voitures électriques : le « made in France » décolle enfin… mais la Chine veut sa part du gâteau - Roole Média",
    "source": "Roole Média",
@@ -490,11 +550,11 @@
    "temps": "2026-12-20T17:30:00+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Lycéen éborgné à Tours: des images accablent les policiers, Laurent Nuñez dénonce des propos «inappropriés»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261220-lyc%C3%A9en-%C3%A9borgn%C3%A9-%C3%A0-tours-des-images-accablent-les-policiers-laurent-nu%C3%B1ez-d%C3%A9nonce-des-propos-inappropri%C3%A9s",
-   "temps": "2026-12-20T17:18:59+00:00"
+   "cat": "Afrique",
+   "titre": "«700 tonnes d’aide humanitaire française» envoyées vers le Soudan, annonce Emmanuel Macron - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ1FrdmJ0OTI2Q3I0WUpacXl4dThRdUZKU0JmUUt5dFV4UXJiTk5lRlh3SVVZTEdPeWg4cFZ6Rlc0aVd4N2VPelR0dGRLMXJFZDlrUXpUcHhDbldfeTFWaXhaSnVUY2pVMEhyZ1dHTUloZ2tWNVQ0SUJMLUpHSWxYdkhiUi03d2hQVFBWWE52a1pKSUZtQjdJU2FxYTF4cXE1WTlEeXgyaGtjUjdZMV9mNVFMNmIzaDhyX1lHQjZWYjVKX2dkb251WWNzdWI2cXM?oc=5",
+   "temps": "2026-12-20T17:15:18+00:00"
   },
   {
    "cat": "Europe",
@@ -509,13 +569,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html",
    "temps": "2026-12-20T17:11:48+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "L’ex-Premier ministre Netanyahu annule son discours « important » sur l’Iran - The Times of Israël",
-   "source": "The Times of Israël",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHZMUlFhbjFBYkptdEFoRjlVcHFvOFN1M0JoellxaTc4TjRmczNFaXBGYUI1cW91MlN4Y0ZveVRJZjVvM1J6dTZMbHl1Tm1qNFV0bGhzREhIcTlROXY1bHhRQXN4MlVtMjNlQVh4R0dTZlMtMmYxc1RIaVZiN05zQ1dVSTJpVERHQlp5NERCOTBUbnNJcERLa2VwWTlDY3VSNW55YlF0R0Naa0VlbGtWTW5laW85UQ?oc=5",
-   "temps": "2026-12-20T17:07:49+00:00"
   },
   {
    "cat": "International",
@@ -540,13 +593,6 @@
   },
   {
    "cat": "International",
-   "titre": "Cuba: le président Miguel Díaz-Canel promet «l'enfer» à Donald Trump en cas d'intervention américaine",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-le-pr%C3%A9sident-miguel-d%C3%ADaz-canel-promet-l-enfer-%C3%A0-donald-trump-en-cas-d-intervention-am%C3%A9ricaine",
-   "temps": "2026-12-20T16:38:30+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
@@ -565,6 +611,13 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/le-courrier-des-parents-le-mythe-du-pere-noel-est-il-un-mensonge-acceptable_294101",
    "temps": "2026-12-20T16:30:08+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Le Havre. 700 tonnes de produits nutritionnels envoyés au Soudan - lecourriercauchois.fr",
+   "source": "lecourriercauchois.fr",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTZxQ0JjUHZfS01TU3FBQTJOajBqbEZqVHNRWm9RYjN5bTRvcmY2ekhHdmt1Q2hsdDkxRU1Mdzl6aHpMTlR0Uk03RmlKMlRmdnk2c21DUGlWc3RPNTg0MnJzY001WlBOc19ST2tqRTlPM0pqQk1LSWdNYnA5R1hkVWhEcm5GZFJSOWlDMEFlQU5GZlY0VU1UTFcxX29qMGtRUkd6WXpfZjE0Wm9Ec1BnVGV5SnA?oc=5",
+   "temps": "2026-12-20T16:30:00+00:00"
   },
   {
    "cat": "International",
@@ -589,13 +642,6 @@
   },
   {
    "cat": "International",
-   "titre": "Israël: après les manifestations pro-Netanyahu, Gadi Eisenkot appelle l'opposition à la responsabilité",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-gadi-eisenkot-appelle-l-opposition-%C3%A0-la-responsabilit%C3%A9",
-   "temps": "2026-12-20T16:19:04+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
@@ -607,13 +653,6 @@
    "source": "Libération",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM3BqNEJwYkVxdlY5alJ6b3M4bDRqeERnLTNycDFEUlZOek16dlpmQlAyLVFqNnRjeTJTS0h0ZXlXN21MMVFlQzlDNjEzZkw3SVpOcWQ3ck1PTk43alJjRk14dFg2NGpuNHRMeUotWHpUNXVNN24xTVRnVS04Y2NRaEN3R3BaMHlsWm1CYktEZWxFOEF3TjkydzR3RmduMXBDd3AwNjhrWFlac19kUjlYcE1UZV9BVHYzUTYzN3Y5cUVRdnpaSUs0NHJBVWtrOHBLYjlIYmFlWDh0OTNqQkF4T2FFa2tHMUhPVV9lV29HYXViM25MM0hVdnRvS0pvUlpPY3QxNnF4MkU5TGFrRDl6RmlkdnEySjhHVFE?oc=5",
    "temps": "2026-12-20T16:10:44+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël: à Jérusalem, Jean-Noël Barrot appelle au retrait des forces israéliennes du Liban",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-%C3%A0-j%C3%A9rusalem-jean-no%C3%ABl-barrot-appelle-au-retrait-des-forces-isra%C3%A9liennes-du-liban",
-   "temps": "2026-12-20T16:06:16+00:00"
   },
   {
    "cat": "International",
@@ -635,69 +674,6 @@
    "source": "TF1 Info",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlJQeVZFVWZKN0dCbG41ZzlNNHl6OVNZc3hfMEZvSTNBX0k5S3VFSlNMQjkyZlRwM3F1dDFmb3hXb0M5SHRNcnRwT1dFY1IyamFJQVlBQjRPT2dhTDJ5ZTdLbGJQRmVmU3gyOXhZOEJiaDV2TzRkYTBhTHpneHFRdHdnQVNNTnFSX29BN3VXYkNPTk1ibjBIUmlXelJlak1NRi1qRkl3Y2dtSlJTdjhFeWJsZm5oaExSV2ZGMlJZOEY3bjRpSXNpR0Y2cXl3dmYzMGZ3bVk2c08?oc=5",
    "temps": "2026-12-20T15:54:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html",
-   "temps": "2026-12-20T15:48:01+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pourquoi Inde Navarrette est la nouvelle obsession d’Hollywood",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/cinema-pourquoi-inde-navarrette-est-la-nouvelle-obsession-d-hollywood_296376",
-   "temps": "2026-12-20T15:40:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
-   "temps": "2026-12-20T15:39:07+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "L'Iran va de nouveau fermer ses administrations pour économiser ses ressources énergétiques - La Tribune",
-   "source": "La Tribune",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUXZOYXZrbGJnTFdHb3VLaGFlZ29ZcUk5UUtGb0t0RDZtSlBIV0dLbldmcEJhVlJLR1d6QmhBZENsbS1fcy1wb1Z2UDlJSzBRU0dRR19aaW56Mm53MUVxclZQM0dRX2xlb0tGN09rdlNLcWluWlpkYjJuc1hwV084SHpzS0ZOSU5MWUJfdXpYeklTX0cwUGQ2N0lQcTBCc2x5c2g2aE9wM3NRSTdIT0duVEZobWtsSDlfV1RjS2ZZTGpzbnhPUUVHdjhNNVFIbmdfZDJQUXlmRHE5aFd1eFRfOXR5QllwVnlGcWRlNXlWV3pmeUE?oc=5",
-   "temps": "2026-12-20T15:15:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
-   "temps": "2026-12-20T15:09:49+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-le-chef-de-la-diplomatie-francaise-jean-noel-barrot-et-yair-lapid-son-homologue-amorcent-le-rapprochement-des-deux-pays_6823759_3210.html",
-   "temps": "2026-12-20T15:08:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Quand les expats rentrent en France pour Noël",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/blog-dessins-quand-les-expats-rentrent-en-france-pour-noel_212622_1",
-   "temps": "2026-12-20T15:02:02+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A La Réunion, un appel à ne plus oublier la traite négrière dans l’océan Indien",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/20/a-la-reunion-un-appel-a-ne-plus-oublier-la-traite-negriere-dans-l-ocean-indien_6823757_3224.html",
-   "temps": "2026-12-20T15:00:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/a-kramatorsk-dans-l-est-de-l-ukraine-le-recit-en-photos-d-une-journee-avec-les-chasseurs-de-drones_6823758_3210.html",
-   "temps": "2026-12-20T15:00:03+00:00"
   }
  ],
  "avertissements": []
