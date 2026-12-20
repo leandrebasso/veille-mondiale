@@ -1,77 +1,149 @@
 {
- "updated_at": "2026-12-20T07:22:35+00:00",
+ "updated_at": "2026-12-20T13:36:31+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Guerre en Ukraine : le pont de Crimée de nouveau visé par une frappe, le trafic suspendu - Le Parisien",
+   "titre": "France : Laurent Nuñez confirme qu’un projet d’attentat visant des personnalités politiques et des médias a été déjoué",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-20T07:22:35+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-20T13:36:31+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdHYteWV2UWUxRk5QTkNOUkJRcXVENG0wSVBmMjNUR01NYW5Od3VMOW4tWTQ5MGlrelFOSC1uTzhHb0lXTDZ4TTl2OGxab2JjY3JGdTZQNFhCVmVwMEdVQmJCZVgxRnhTVWduUGRjTldmOXRCcjllczFKcW5keU9IcWVWNGlWSjNLaVhnSk9PdkJTdWhzVUxwUmZvRGpJdTE3eTZ3SjZpdmxPVDRxLUxWazVfSW1oZmNneklXQ0pWcXpiZDVIZjc1Y1dhMzMxVHJFRkgtYXJ5RVI1M1RYdmNfbVVlR3B1RTVmNHRlLThYeFY5djJzY3BWcU56UVVJZUlEX250REpn?oc=5",
-   "source": "Le Parisien"
+   "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+   "source": "France 24"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie - Franceinfo",
+   "titre": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-20T07:22:35+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-20T13:36:31+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbHhJZDUwd1AyaVpxeURLTlNHRTJ3dGJHc3dSbVUxQW50S3VTTDd5MnRPcC1kTkIzUFZUY2NJTl9jU2xVQ1pqTWdsVTQxc2czd2tzT28wWktGcFdKSGFsVjdrMGo5NnV2aWgxUDNCTFdYOVJucGZTU3l3M01vaUctMVkwYUtWckdaWUFIaTRXb19tS2lOY2RvMUJXUWpTZGd3bXR0aDRsUHkxeHBJSlZVVWh5NzhVajBpOF84cFZBUTktR2p4SHpZTThOQ3pPZkc4Q1NmUUl1WEVRa0FySDRxWEJXSVhzQUJsbUJxN1kyYnpZUC1OQ0lzTTIzakZ4ajlNdk8tamln?oc=5",
-   "source": "Franceinfo"
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Guerre en Iran : qui a conseillé Donald Trump avant le déclenchement du conflit ? Une enquête se profile au Sénat américain - Midi Libre",
+   "titre": "Soudan : 13 morts dans une frappe de drone au Darfour - rts.ch",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 32.4,
-   "lon": 53.7,
-   "temps": "2026-12-20T07:22:35+00:00",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2026-12-20T13:36:31+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOFNmeHd1V2lFNXRZZTlneWZmOXFEVm4zNk0tTFhwVVBzSTVUdmQ5dFEzUXZxSkczeS04RUxvRGF4ZmhuQnBiaFNrZWtwYVhHcTR2bWM3YTRXUEgzcXlEcE81ay05a0U4Y3R4dWFReF9tbENLbVFRLXZ6eGMwdmFNY0lwRWRwS05JTVBFdnBDY0NRSklFUTJxQnlqVHpZZHJjbWp2TEc1ckdYQkt5UWRlMnNEbTlKVGFkdkFsMGtPSWszb2trY3hGdWJsNDFMOXI2WUUzTnJmcmZfLUtGRVIwQWZGbTVZMVhBZEQ2ZUtrRmZ3VWR5c2p2cVA1aVM?oc=5",
-   "source": "Midi Libre"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkVKRVN2WlEyXzVuQllZdktLRFB4Wk1TX0tzemxTVC1WMTVtYWlXQ3FTQjlsc09BSkxwakFVdVY1NEdfSURsMHBUNS1XenFOSEswSXJrQmQ5OWhvaEdMQTIxWVBITURucW9pUGNtYnhtX1FWbVM4aklhN2RFWmRGRG1JQTVNTmR1OTc4RS1memJ1aVdfd2dFOWRzSGlCSWExTTRaT1hHY0J0dFpi?oc=5",
+   "source": "rts.ch"
   },
   {
    "id": "politique-3",
    "cat": "politique",
-   "titre": "De la Serbie à la Roumanie, la Russie accusée d’étendre sa guerre à l’Europe",
+   "titre": "Charbon : sur fond de guerre en Iran, nouveau record de consommation dans le monde en 2026 - La Croix",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 60.0,
-   "lon": 90.0,
-   "temps": "2026-12-20T07:22:35+00:00",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-20T13:36:31+00:00",
    "gravite": 1,
-   "url": "https://www.courrierinternational.com/article/geopolitique-de-la-serbie-a-la-roumanie-la-russie-accusee-d-etendre-sa-guerre-a-l-europe_296640",
-   "source": "Courrier international"
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGRXS2gtSGdtNHRmX3J1OFYtdHYxWDF4bjZKckJzdlJsSWozVjdOekNTMkg4OS1TcWdneG5aOEdTRU9aYUhJQ2dHVzM0SV8zOXN5LVhqcVBlUzJ6TEF6WEdLZnlLY2J4Smk0VTNyS3dhR2R0b0w2ZFc0TmtGa2FEaG1tZUVkU1pFSFRxcGQ0TndOeXRYTDlBc1dPVHJvckJSOWd0Y3g4RUswbzZ1TlYtREtYSkFoOVdZTmwxcDhWdzhoOHA4VW8tQjh3?oc=5",
+   "source": "La Croix"
   },
   {
    "id": "politique-4",
    "cat": "politique",
-   "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+   "titre": "En Israël, une manifestation pro-Netanyahu dégénère à Tel-Aviv",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 31.0,
    "lon": 34.9,
-   "temps": "2026-12-20T07:22:35+00:00",
+   "temps": "2026-12-20T13:36:31+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
-   "source": "RFI"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-%C3%A0-tel-aviv",
+   "source": "France 24"
   },
   {
    "id": "politique-5",
    "cat": "politique",
-   "titre": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
+   "titre": "Le Secrétaire général condamne la poursuite de l'agression israélienne et les violations du cessez-le-feu dans la bande de Gaza - Organisation of Islamic Cooperation — OIC",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 39.5,
-   "lon": -98.4,
-   "temps": "2026-12-20T07:22:35+00:00",
+   "lat": 31.4,
+   "lon": 34.4,
+   "temps": "2026-12-20T13:36:31+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
-   "source": "AP - Susan Walsh"
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOTmRZREJESVpTMVVwRWxnUktidTdNYWxXOUIwOGp0YW9WcEw0UmJfQUFIOXk1dnFpS0J1U3BmUUpBSEZmZEQyTGxCMkw?oc=5",
+   "source": "Organisation of Islamic Cooperation — OIC"
+  },
+  {
+   "id": "usgs-us7000u7f6",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,2",
+   "resume": "185 km au nord-est de Neiafu, Tonga",
+   "lat": -17.6194,
+   "lon": -172.5998,
+   "temps": "2026-12-20T13:09:25.881000+00:00",
+   "gravite": 5.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7ep",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "60 km au est de Madang, Papua New Guinea",
+   "lat": -5.2479,
+   "lon": 146.3345,
+   "temps": "2026-12-20T10:40:22.785000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7eh",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "southern Mid-Atlantic Ridge",
+   "lat": -43.9571,
+   "lon": -16.2558,
+   "temps": "2026-12-20T09:44:15.524000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7ea",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,4",
+   "resume": "northern Mid-Atlantic Ridge",
+   "lat": 45.951,
+   "lon": -27.619,
+   "temps": "2026-12-20T08:56:45.246000+00:00",
+   "gravite": 5.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7e5",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "146 km au ouest-sud-ouest de Ternate, Indonesia",
+   "lat": 0.5122,
+   "lon": 126.098,
+   "temps": "2026-12-20T08:16:55.179000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7e2",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "southeast of Easter Island",
+   "lat": -36.1957,
+   "lon": -100.3591,
+   "temps": "2026-12-20T08:01:10.839000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u7dn",
@@ -242,498 +314,354 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u79f",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "43 km au sud-est de Astypálaia, Greece",
-   "lat": 36.2756,
-   "lon": 26.6955,
-   "temps": "2026-12-19T08:30:45.439000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u79d",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "170 km au est-sud-est de Kimbe, Papua New Guinea",
-   "lat": -6.181,
-   "lon": 151.5398,
-   "temps": "2026-12-19T08:22:59.141000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
-   "source": "USGS"
-  },
-  {
-   "id": "eonet-EONET_27088",
+   "id": "gdacs-1104328",
    "cat": "catastrophe",
-   "titre": "Tempête : Tropical Cyclone Yani",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": -10.5,
-   "lon": -165.7,
-   "temps": "2026-12-16T18:00:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_26869",
-   "cat": "catastrophe",
-   "titre": "Tempête : Tropical Cyclone Bertrand",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": -21.4,
-   "lon": 68.0,
-   "temps": "2026-12-16T12:00:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_27140",
-   "cat": "catastrophe",
-   "titre": "Incendie : Wildfire Marsh 2, Yuma, Arizona",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 32.871133,
-   "lon": -114.455283,
-   "temps": "2026-12-11T07:03:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_27010",
-   "cat": "catastrophe",
-   "titre": "Éruption volcanique : Karangtang Volcano, Indonesia",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 2.781,
-   "lon": 125.407,
-   "temps": "2026-12-08T00:00:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_27068",
-   "cat": "catastrophe",
-   "titre": "Éruption volcanique : Yasur Volcano, Vanuatu",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": -19.532,
-   "lon": 169.447,
-   "temps": "2026-11-30T00:00:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27068",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_26791",
-   "cat": "catastrophe",
-   "titre": "Incendie : Wildfire Dugger, Cleburne, Alabama",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 33.877067,
-   "lon": -85.567703,
-   "temps": "2026-11-25T10:43:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_27071",
-   "cat": "catastrophe",
-   "titre": "Éruption volcanique : Krakatau Volcano, Indonesia",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": -6.1009,
-   "lon": 105.4233,
-   "temps": "2026-11-25T00:00:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27071",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_26792",
-   "cat": "catastrophe",
-   "titre": "Incendie : Wildfire Bagley, Lafayette, Mississippi",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 34.478889,
-   "lon": -89.405333,
-   "temps": "2026-11-24T10:44:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_26661",
-   "cat": "catastrophe",
-   "titre": "Incendie : Wildfire Little Ridge, Highland, Virginia",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 38.313617,
-   "lon": -79.791367,
-   "temps": "2026-11-21T23:15:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_26662",
-   "cat": "catastrophe",
-   "titre": "Incendie : Wildfire White Oak Flat, Alleghany, Virginia",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 37.8422,
-   "lon": -79.862117,
-   "temps": "2026-11-20T13:16:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
-   "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_27011",
-   "cat": "catastrophe",
-   "titre": "Éruption volcanique : Pelorus Reef Volcano, Tonga",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": -22.846,
-   "lon": -176.43,
-   "temps": "2026-11-20T00:00:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27011",
-   "source": "NASA EONET"
+   "titre": "Inondation — Italie",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": 44.4113,
+   "lon": 9.158,
+   "temps": "2026-12-17T01:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104328&episodeid=1&eventtype=FL",
+   "source": "GDACS"
   }
  ],
  "news": [
   {
-   "cat": "Moyen-Orient",
-   "titre": "GTA 6 : l’Iran interdit à son tour le jeu vidéo pour « nudité » et « activités criminelles » - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZEZ1NnU0MS1ITkE3TTNMUWttYzdhaU1JTzQ1R0pEeTVwandPYXhrS3N5YVBaRjJ3VVVyV29SeVM5S2QyNkI5YVFiVVBFcjdCS1NmZ253YnNWMjNqRnlNdjF1NlVsczVub0t5QXdJWWp2WWk5OFlaSERsZHdXTUJXSTdZWFgzYjdXc1dEOFY2LVpwR1pMU2FjYjJBRVROTEUyX0wwMWk3X0Rxb0NDZ2o2VXBMcGh6VDNHekdZYmQ3MFNGTVc5emNGYVd0MlU0WjFoWjBFTExvSmpNUjNZZjc3dVBwTFE2TTFZdVZidkNR?oc=5",
-   "temps": "2026-12-20T07:15:48+00:00"
-  },
-  {
    "cat": "International",
-   "titre": "Cuba s'apprête à subir une chute drastique de son PIB en raison des sanctions américaines",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-s-appr%C3%AAte-%C3%A0-subir-une-chute-drastique-de-son-pib-en-raison-des-sanctions-am%C3%A9ricaines",
-   "temps": "2026-12-20T07:13:26+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Explosion en Serbie : le renseignement américain pointe du doigt la Russie, selon «le New York Times - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZnJoYnV2eHRHOTVfNUloVjVtcDRyOEpSc2pmcGVLY0hLWWt6enN6bE5tRjR0a0Q0YWRCWG11NnlHTFhpQ0FTX0liMDBXekE4aUVmMmpMdkVxamEzbXBRRHpIOS1yREw3c2p0dlMweUFVMEhIWFhhMFBzN0hlMC1BZEw3UUJRODNXTUZNcXhma0x3UkZRWnNVRnJEMDJkekUtaFdWRzUyMXpNSUVXSFhSUkh1UFBIXzFOU3Ezd1lkUlotdmtkVGwwNEFMeTdNQS1BeDIyajVYNm1YaTdKOEMzM3pMaTFpSUR3ejhlbUVTYmoteG9XT3c3S3NNQUtoYncwVUVrd2VLbFFaNFA5?oc=5",
-   "temps": "2026-12-20T07:12:45+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Masculinisme: derrière les influenceurs, un business bien rodé",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/monde/20261220-masculinisme-des-discours-toujours-plus-s%C3%A9duisants-%C3%A0-travers-le-mondentoique",
-   "temps": "2026-12-20T07:00:58+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Noël promet d’être animé : une semaine de campagne vue de l’étranger",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/sacres-francais-noel-promet-d-etre-anime-une-semaine-de-campagne-vue-de-l-etranger_296453",
-   "temps": "2026-12-20T07:00:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le pont de Crimée de nouveau ciblé par une attaque ukrainienne, selon Moscou",
+   "titre": "France : Laurent Nuñez confirme qu’un projet d’attentat visant des personnalités politiques et des médias a été déjoué",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
-   "temps": "2026-12-20T06:49:21+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "David Lisnard et la Chine : la critique très ferme d'un \"empire illibéral\" - L'Express",
-   "source": "L'Express",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVkRac3dPVnVlNmktdnBJZUpZM3dOQXVyX3R2S05hdTBGdi03SFJYb1k1eE5QdTFjeXZRbnZNTjZUbFRKclFNemhnVjhJQjhUbVFNWUZfbHNwRzM0eVFvNEdibk1wOTMwNVRrUnhWeUppQndWTWZxc1VyNWlOblIwc1NRdkJDZDZJRmV5MTJsUkpONWNCd1RXMjlRN1ozOUJBOVBpNlRPYXpPNGh2QWJSUGxJWjc3Ty0tTTc3YWtQZFd1NWlJdTd6SnlsdzQ?oc=5",
-   "temps": "2026-12-20T06:45:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays",
-   "source": "via REUTERS - STRINGER",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
-   "temps": "2026-12-20T06:44:28+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Corée du Nord : Kim Jong Un trace les grandes lignes de sa politique pour 2027, sans mentionner le nucléaire - CNews",
-   "source": "CNews",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeE1JbHQ2emhva0dYRVNEVVJxSmVQZ1B0S3VMS21Icm95MEJuVkw0ZERsVW5BVUdIQ2FFUVB4N3VrbVluOHZqNVNZc2tWMW5wblpjTlpJbjlvSm94RlJGQTBnaGJERkE3ems5eDA5WnNBcjRSa2xXMXczdHVZX2NieUI1UWV5TTdRVUswTXNiZEw5Y2NYd3pkeU9XUC1tUWZZRFZDZnlHeDQyOVhRY2dXNjhGMnM0UzNGbmxR?oc=5",
-   "temps": "2026-12-20T06:40:03+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : le pont de Crimée de nouveau visé par une frappe, le trafic suspendu - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdHYteWV2UWUxRk5QTkNOUkJRcXVENG0wSVBmMjNUR01NYW5Od3VMOW4tWTQ5MGlrelFOSC1uTzhHb0lXTDZ4TTl2OGxab2JjY3JGdTZQNFhCVmVwMEdVQmJCZVgxRnhTVWduUGRjTldmOXRCcjllczFKcW5keU9IcWVWNGlWSjNLaVhnSk9PdkJTdWhzVUxwUmZvRGpJdTE3eTZ3SjZpdmxPVDRxLUxWazVfSW1oZmNneklXQ0pWcXpiZDVIZjc1Y1dhMzMxVHJFRkgtYXJ5RVI1M1RYdmNfbVVlR3B1RTVmNHRlLThYeFY5djJzY3BWcU56UVVJZUlEX250REpn?oc=5",
-   "temps": "2026-12-20T06:32:44+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times",
-   "temps": "2026-12-20T06:08:59+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie - Franceinfo",
-   "source": "Franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbHhJZDUwd1AyaVpxeURLTlNHRTJ3dGJHc3dSbVUxQW50S3VTTDd5MnRPcC1kTkIzUFZUY2NJTl9jU2xVQ1pqTWdsVTQxc2czd2tzT28wWktGcFdKSGFsVjdrMGo5NnV2aWgxUDNCTFdYOVJucGZTU3l3M01vaUctMVkwYUtWckdaWUFIaTRXb19tS2lOY2RvMUJXUWpTZGd3bXR0aDRsUHkxeHBJSlZVVWh5NzhVajBpOF84cFZBUTktR2p4SHpZTThOQ3pPZkc4Q1NmUUl1WEVRa0FySDRxWEJXSVhzQUJsbUJxN1kyYnpZUC1OQ0lzTTIzakZ4ajlNdk8tamln?oc=5",
-   "temps": "2026-12-20T06:01:47+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Guerre en Iran : qui a conseillé Donald Trump avant le déclenchement du conflit ? Une enquête se profile au Sénat américain - Midi Libre",
-   "source": "Midi Libre",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOFNmeHd1V2lFNXRZZTlneWZmOXFEVm4zNk0tTFhwVVBzSTVUdmQ5dFEzUXZxSkczeS04RUxvRGF4ZmhuQnBiaFNrZWtwYVhHcTR2bWM3YTRXUEgzcXlEcE81ay05a0U4Y3R4dWFReF9tbENLbVFRLXZ6eGMwdmFNY0lwRWRwS05JTVBFdnBDY0NRSklFUTJxQnlqVHpZZHJjbWp2TEc1ckdYQkt5UWRlMnNEbTlKVGFkdkFsMGtPSWszb2trY3hGdWJsNDFMOXI2WUUzTnJmcmZfLUtGRVIwQWZGbTVZMVhBZEQ2ZUtrRmZ3VWR5c2p2cVA1aVM?oc=5",
-   "temps": "2026-12-20T06:01:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "« Le Moyen-Orient a été en partie recomposé à partir d’enclaves assiégées »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html",
-   "temps": "2026-12-20T06:00:11+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "\"GTA 6\": l'Iran interdit le jeu vidéo en raison de ses scènes de violence et de nudité - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeEhXalhjYjlaRG11SDJRczIyUlRULTZFdVJJNm1sRnAwWV9hZXdSaFJBU0xldlJUTEd1NWlMQlN0ZXlrbk1LWl8wYzFjSFRmcktpeTY4ZFYybFJLZU9IUEF4LUo2YlhIQVZ2dEtWUG9PbFBJR3ZmWmhUNVpTTGM3Snpud0tRWlY1dGR2OW93WkRWT2dleHljSnBocFNsbzNHdHN6SDc4ejRLNEVuc2cxdTNlVjJ0LWZfV2tETVhDTDNCUDAwTlpVME9ONjdEUDhsaGphd3NnRkZlbmV5MXJEd19RSHFuczRUN1B2bjFQeXE?oc=5",
-   "temps": "2026-12-20T05:52:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine",
-   "temps": "2026-12-20T05:46:53+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Jordanie exécute neuf condamnés à mort pour terrorisme",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html",
-   "temps": "2026-12-20T05:32:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël: Jean-Noël Barrot en visite dans l'État hébreu pour renouer des relations dégradées",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
-   "temps": "2026-12-20T05:30:50+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Washington, les cheerleaders seniors de la NBA s’éclatent : « Ce qu’on veut, c’est mettre le feu à la salle »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/intimites/article/2026/12/20/a-washington-les-cheerleaders-seniors-de-la-nba-s-eclatent-ce-qu-on-veut-c-est-mettre-le-feu-a-la-salle_6823713_6190330.html",
-   "temps": "2026-12-20T05:30:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html",
-   "temps": "2026-12-20T05:00:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Du rififi chez les Bibendum : le guide Michelin manquerait-il cruellement d’inspecteurs ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/gastronomie-du-rififi-chez-les-bibendum-le-guide-michelin-manquerait-il-cruellement-d-inspecteurs_296673",
-   "temps": "2026-12-20T04:42:25+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées à la Russie, continuent de susciter des réactions",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
-   "temps": "2026-12-20T04:31:58+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le renseignement américain soupçonne Moscou derrière l'explosion meurtrière en Serbie",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261220-le-renseignement-am%C3%A9ricain-soup%C3%A7onne-moscou-derri%C3%A8re-l-explosion-meurtri%C3%A8re-en-serbie",
-   "temps": "2026-12-20T04:25:46+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Elle était assez jeune pour être ma fille, avais-je le droit de la désirer ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/modern-love-elle-etait-assez-jeune-pour-etre-ma-fille-avais-je-le-droit-de-la-desirer_293310",
-   "temps": "2026-12-20T04:23:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Une pièce surchauffée donne-t-elle forcément envie de dormir ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vrai-ou-faux-une-piece-surchauffee-donne-t-elle-forcement-envie-de-dormir_291439",
-   "temps": "2026-12-20T04:16:12+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Le Nigeria se tourne vers la Chine pour relancer deux raffineries - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVN1QlJtZzdoOVBtVGtfcmpVLTJqUnlsZkZQcjQza3p1d1lLSFJvQWxRR29XS1Z5MzZvc0pMcGNNVWhMLW9maXRPNDZLXzI1TFJpY2pURjhFdklGa2FUWFQwTEJzZmpqVzY0QmFGWG1BZVFiM3NxTmpKaTQxYjdtMVRtbzdLeDJCVWJUSVpUUTRlUC1QRVV3X1hfVXJ1QjhGcGRiODZ2TVVBVXNKb253?oc=5",
-   "temps": "2026-12-20T04:14:48+00:00"
+   "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+   "temps": "2026-12-20T13:30:09+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Le Nigeria, deuxième pays aux conflits les plus meurtriers au monde, selon l'ONG Acled - RFI",
+   "titre": "Ancienne poste transformée en local médical à Soudan : on sait quels professionnels de santé vont s’installer - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPREdXbF8tcFVTaVpzeGExZ2tZV2V4b1ZSME9kdFBzclBzS3ptbXZMb1BFVUMyM29VamVhWUhEMWVlOTFtYmVTM3BQRTY2YmlzNXdiRkUyNE1WWm9pSGRlRmtRZTZ5b1NYZXVGS1hUOUhicjNYMEZ5VE12UlczVHlBdHZadEo0UUVyN3BDeHF2TWcxRWFlUVdWY1A3UVJIbkdjYVAwWkt1eXdQR21CN2drX0RYVVNiWXg1MXJDdDRXdU5KMVF3SnExX2otLWo0YTYzMHh1NUJqbzdNSTNtdU9nMFhVN3A5WUdRZENDQS1LblU4R0FZWUxlOXBPRDM1T3RVTmNTdzBfUkZoQTUyYnA3eG9MbUdEVWNERTQ0djRjMFFhNll5WEF6bQ?oc=5",
+   "temps": "2026-12-20T13:29:10+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France : Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+   "temps": "2026-12-20T13:27:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Liban: face à son désarmement, le Hezbollah réagit «dans la rue, et par la force»",
    "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVVUQTBLTDdxa0dIWEtMRXZjbVFkUFFYbUhwbDJtakhhaDhCWTJjWHVSUlRiYnFnT3FkbXZrajVudl9GX0RiVEZaOTctZm9YZVl4UzJzTnY5bXdEOUtWQm5jcEtqVWQ3Z2NScUExUndZRGVJWU83TGV5QmVKVUlBck9qbG1tT2JlTWRXMGxEZDRfbGdhcHVzSUdUVUZsN2JPa0JoM3c3M2dyb0VCWXdsYjdoYWpLWHNVeW5RVmNjTEMxME0xVDlv?oc=5",
-   "temps": "2026-12-20T04:12:40+00:00"
+   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261220-liban-face-%C3%A0-son-d%C3%A9sarmement-le-hezbollah-r%C3%A9agit-dans-la-rue-et-par-la-force",
+   "temps": "2026-12-20T13:26:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Aux États-Unis, J.D. Vance chahuté par de jeunes conservateurs à l’approche de 2028",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-aux-%C3%A9tats-unis-j-d-vance-chahut%C3%A9-par-de-jeunes-conservateurs-%C3%A0-l-approche-de-2028",
+   "temps": "2026-12-20T13:18:59+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Le cardinal Pizzaballa à Gaza: «Vous n’êtes pas abandonnés» - Vatican News",
+   "source": "Vatican News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVZnQ3RLd21wZ3diamlmUXVrQl9uMEU1SnZNa1ktdndXdkVuNFE3YjlUTGMtSmtKaGl4M1prOWVkOUlEai16UlZNNlNkNm5LdnFvZ0w5N01Ic0tDNkJIaVdYOVpFNHJqUkk1NE5nTmpnQzVxVDlvdUZpV2QyZ0FUVmxaRzRwUmFZaGFTV2xlc25JbjVGR1NJcTVzYmkzWk5KMnFxb2ZRTGY?oc=5",
+   "temps": "2026-12-20T13:18:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "À Kramatorsk, la guerre vide la ville mais les habitants tiennent bon",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-kramatorsk-la-guerre-vide-la-ville-mais-les-habitants-tiennent-bon",
+   "temps": "2026-12-20T13:17:35+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: les centrales à gaz des data centers pourraient émettre autant de CO2 que le Canada",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/environnement/20261220-%C3%A9tats-unis-les-centrales-%C3%A0-gaz-des-data-centers-pourraient-%C3%A9mettre-autant-de-co2-que-le-canada",
+   "temps": "2026-12-20T13:16:18+00:00"
   },
   {
    "cat": "Europe",
-   "titre": "Ceuta: l'Union européenne alloue plus de 82 millions d'euros pour l'accueil des migrants - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNzRIOUJlM0NFRXlmY0pQZlljblZTQkkyUEJMdXpaWG1mX0hFVnBIV3JkQzhlbnR4NnozOEV0UF9TZmJhT1JmZWpTa2hYeE1NZDg5cEp6OFZEd2xhWUtKMXgwZXNSNGE0MGwwamFtV1N1MEJfZDU1UlBMWUwzdm1JX29ocndaa3Btb1ZSN2RqSTJlRXpvcVJMRlJBYzhNeEFvaHhhcHdvZkx5YklTR0lTNHAxM0ZLYkYyWnA0V0czRTdXa0JUTk1WQ3VpMA?oc=5",
-   "temps": "2026-12-20T04:12:09+00:00"
+   "titre": "Adhésion à l’Union européenne : la Moldavie franchit une nouvelle étape décisive - Entrevue.fr",
+   "source": "Entrevue.fr",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUU9oSmVRVC1ab2xuWTZRak9IUzY2d0dHVVY5czZlTGVqb0laZnFWQi1DQmhMZFA2dEpLN2RNaVVTMmRUQmd1dWt3VjBiS1AxakZSOVJMNHpGSjN6MnFSM0JrbXNTQVJKRmphRHQ0UnBtMnBLVTBGdUJvVkVYaDRQOExDMkJPRVd2UGZKZml1dmRzekk5cEdiVmRNRTRtc2hnZlNtYmtDQWI?oc=5",
+   "temps": "2026-12-20T13:03:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "L’histoire d’“Homo sapiens” le prouve : les humains sont des gens bien",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/long-format/idees-l-histoire-d-homo-sapiens-le-prouve-les-humains-sont-des-gens-bien_244336",
-   "temps": "2026-12-20T04:09:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Avec ses “restrictions à l’emporte-pièce”, l’Europe contredit ses valeurs, selon ce journal russe",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-de-moscou-avec-ses-restrictions-a-l-emporte-piece-l-europe-contredit-ses-valeurs-selon-ce-journal-russe_294108",
-   "temps": "2026-12-20T04:02:13+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les 5 conseils de Julian Fellowes pour festoyer avec classe, comme dans “The Gilded Age”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/savoir-vivre-les-5-conseils-de-julian-fellowes-pour-festoyer-avec-classe-comme-dans-the-gilded-age_292626",
-   "temps": "2026-12-20T03:48:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Manifestations en France, en Israël, intérim à l’ONU : les informations de la nuit",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-manifestations-en-france-en-israel-interim-a-l-onu-les-informations-de-la-nuit_296607",
-   "temps": "2026-12-20T03:47:15+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "De la Serbie à la Roumanie, la Russie accusée d’étendre sa guerre à l’Europe",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/geopolitique-de-la-serbie-a-la-roumanie-la-russie-accusee-d-etendre-sa-guerre-a-l-europe_296640",
-   "temps": "2026-12-20T03:19:59+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Remiremont – Un concert du Nouvel An aux couleurs de l’Amérique latine dimanche 10 janvier 2027 - Remiremont Vallées",
-   "source": "Remiremont Vallées",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1hoM3VoR0E5TTdXSm1TQTVtXy1UaVhheU1TeE9aOFlONl91Y3VNOHo3aUpQSDJUVkFEVHhYU2JobGZtYXNWalBkV2ZaaUlEOXNqRjJHcEM3MTJhck5VbGZqWTVRUlNFLThEYjk2Rzl3UnBKYkNuUkNsZElBOUVSNkcwUnR2T3pEVWNRSHg3STBnZmtIbVJ5S18wNDFTdGpuOHBDbFJWaXVaNWNUTWt0amlXSG80T2t5NnFQeEZOTUJFQUgwQ2ViRVlWZXowN0U?oc=5",
-   "temps": "2026-12-20T03:19:12+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : Une Alliance française endommagée par une frappe russe sur le sol ukrainien - 20 Minutes",
-   "source": "20 Minutes",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc3hEc0tuQVg4VXRsdEtaNUZKck9RZUVIbC1pRkNMTVlUdHpicWZkemNhd09Xbi1oX1d2c2k3MzgtU0EyS3hwQy1hQjFIVHM2OHNYOFJGaXE2M0hSbDRaUGNTOU93a2NSOVNYUVlwMFRfZHc0U2VQdTFPNlNrZU9rcFB2V1dsUmxkaXpWSHJyc0xIUDJRc2doYWpKRE1rd1g3MVptdG1SYVVZZHFROW9DWm03SUFKTzFEd3EwaU5iQUJ5ZEJ6RlE?oc=5",
-   "temps": "2026-12-20T02:40:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+   "titre": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
-   "temps": "2026-12-20T01:46:06+00:00"
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
+   "temps": "2026-12-20T13:00:12+00:00"
   },
   {
    "cat": "International",
-   "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
-   "temps": "2026-12-20T00:03:42+00:00"
+   "titre": "Les images des tensions lors d’une manifestation pro-Nétanyahou à Tel-Aviv",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/20/les-images-des-tensions-lors-d-une-manifestation-pro-netanyahou-a-tel-aviv_6823740_1669088.html",
+   "temps": "2026-12-20T12:37:31+00:00"
   },
   {
    "cat": "International",
-   "titre": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
-   "source": "AP - Susan Walsh",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
-   "temps": "2026-12-20T00:00:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine",
-   "temps": "2026-12-19T23:57:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A table ! Le chef Nicolas Cloiseau présente ses bûches de Noël",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl",
-   "temps": "2026-12-19T23:40:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte",
-   "temps": "2026-12-19T22:26:45+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
-   "temps": "2026-12-19T21:34:34+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le mandat de la Monusco prolongé d’un an",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
-   "temps": "2026-12-19T21:30:34+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
-   "temps": "2026-12-19T21:25:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
-   "temps": "2026-12-19T21:24:02+00:00"
+   "titre": "Dune, troisième partie” : religion, politique et bruitages, quelques secrets du film",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/analyse-dune-troisieme-partie-religion-politique-et-bruitages-quelques-secrets-du-film_296377",
+   "temps": "2026-12-20T12:30:07+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Soudan : la Fondation CMA CGM mobilise 700 tonnes de produits nutritionnels pour lutter contre la malnutrition infantile - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaWxRaUllZUo5V3I4LXlmR1B6TkNxWW40TnZzM2NPQTg2QW5oZGltMVNHT0hiSkRCVXp4T0Zael9jSm15M3ZTVjdxa1ZheFhlYjlRdGRRUkRTcGdGNUx3NU9xTkdKTXJlSTBGY2xOMUV5M2FnQV9BQXlKSVNha1RtbVFEdk9ieEh4YmpCSW40amtnby1Ra0RlSDJ1U01IWnd4cUdYN2JzanJSUnNoLXVzZnBJNXlfZmdCZ1JhMGx6QUdwd0tWV0JtQXlsblloMWQybE5RR3lMNVZkLU5oQzBFWEJCc29McVFfVm9xUmdoWnQ?oc=5",
-   "temps": "2026-12-19T21:20:57+00:00"
+   "titre": "Soudan : 13 morts dans une frappe de drone au Darfour - rts.ch",
+   "source": "rts.ch",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkVKRVN2WlEyXzVuQllZdktLRFB4Wk1TX0tzemxTVC1WMTVtYWlXQ3FTQjlsc09BSkxwakFVdVY1NEdfSURsMHBUNS1XenFOSEswSXJrQmQ5OWhvaEdMQTIxWVBITURucW9pUGNtYnhtX1FWbVM4aklhN2RFWmRGRG1JQTVNTmR1OTc4RS1memJ1aVdfd2dFOWRzSGlCSWExTTRaT1hHY0J0dFpi?oc=5",
+   "temps": "2026-12-20T12:29:42+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Des régions du Soudan du Sud pourraient être frappées par la famine dès ce mois-ci, selon des sources - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT2pyMWdib3p0bEpwQnZOcXFoMkpRN0x6VFBraDZ6c1o0aENwQzZ1NUh5REVXckxILWZDOWl1UlRydVFmSG55VmcydFZlRTJHOXdHcTFMZGVTSzU5SFJGRlM3RFRUUW5xRVZVRHhIZUlEanlhUGstT19pMjlvNnFlTWFNQU9YNlhPbnlCbTVnazlKMmhjc2hQc2lRRDY1cmhkYnBqa0ozb0tISFF1X2Y2dUpFZ1NFRHZRRENtcS1fS0tpMnQzN3MtVDhGcHJFdnhXZ0tTbXRCaHBoSEpMcTNPc0RiMGlCd0pjVWVYTmE2N24?oc=5",
+   "temps": "2026-12-20T12:23:16+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "GTA 6 : streams interdits en Chine et glitch du tank - Univers-Simu.com",
+   "source": "Univers-Simu.com",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1dDTVZzY3JQQ3dhbWthUi14OUM1TzE2Y05yTzZwZWhMT2o3YkNlLVJvV29yanBLTlo1TUNjX3FOaUU0bGtKc3A2LWVaZEIzcktiMkdjLVBYMjNyM1FCWVZzQWQ2Z3J2NnQyR1dTQWtyWGx1Yy1xdjNxT1ZXdU1JRTl2eFdLQzA?oc=5",
+   "temps": "2026-12-20T12:11:45+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Le Soudan demande à être automatiquement qualifié pour la Coupe du monde 2030 - RMC Sport",
+   "source": "RMC Sport",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVlxUjFVWk5DLTZ5R0lzU2dySHhSSldTU3dzMzRqc3VhYzk3OEQ4VDZOS2xjbFBrN0wyT29ycFNqcENFSldNUkVnUjBvTUhZLU5VYVoyYTZTVTBrSUVFd2diUzFTSUxCM1ZVNXJkMjZmcWdDMDAxcVptS1JrajVVR1RYLUhySkt6VzVGelhoY2l3OERnYUhXa1NYcENHcVBjTXQyM1lLc2ZJX2twUXg1MFFOMFV5a2ZiMG04N0NRd0hHOFRfSWV2UkxpN0FIcDlhNGlXdV9xMzY1LUZYTHNvVGNJYw?oc=5",
+   "temps": "2026-12-20T12:09:43+00:00"
   },
   {
    "cat": "International",
-   "titre": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
-   "temps": "2026-12-19T21:19:27+00:00"
+   "titre": "À Tel-Aviv, une manifestation des partisans de Nétanyahou tourne à l’émeute",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/israel-a-tel-aviv-une-manifestation-des-partisans-de-netanyahou-tourne-a-l-emeute_296706",
+   "temps": "2026-12-20T11:53:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+   "titre": "Colère sociale en France : une mobilisation moins forte qu’attendu",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
-   "temps": "2026-12-19T20:53:22+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-col%C3%A8re-sociale-en-france-une-mobilisation-moins-forte-qu-attendu",
+   "temps": "2026-12-20T11:41:30+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Jordanie: l'exécution de neuf condamnés à mort signe la fin d'un moratoire de neuf ans",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-jordanie-l-ex%C3%A9cution-de-neuf-condamn%C3%A9s-%C3%A0-mort-signe-la-fin-d-un-moratoire-de-neuf-ans",
+   "temps": "2026-12-20T11:31:47+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Iran : une supportrice de 13 ans interceptée après avoir tenté d'enlacer son footballeur préféré - i24NEWS",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbXluV2FQbEx4cWpzOUlHSm5EYnlxMVpJZ2ZFdVBvOWdtNFZmLURwSXJMME12cld2VjJjelgxanJ2dXJSRUFidDcwR09mZl8zX0hWZk5hLXAzU3hSOC1iOHdoVGl4Z2dMYmVhN0lsYkVINmRNdmJNX1NQdWNzSFZnX0RRYVBadWdTMUpCdi1RTk0weU1iSTRkQ3lWVVp0cVhjaGtubnhGd0cwWXZ6TG45WmRhczZmemJaMlc1R01nZzdKeHhhSmsxUU1nZWRUcnMzVlIxbTZwVjZhNW5Zd25lSURaVUFhNmRmbUxnaEJn?oc=5",
+   "temps": "2026-12-20T11:23:00+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Maroc : visite mystérieuse de Mohammed VI en Corée du Sud - TSA - Tout Sur l'Algérie",
+   "source": "TSA - Tout Sur l'Algérie",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWc2Nm5ndUNzMHNXS2w4MnM3RkdQN0VnRmNod01FX0RrYi1sc3VpU0pqT29RRWNpel9oc1c5NUJ6dmxSNlJmalVJdkYxX2RQTDNIb1puYV9wNEIzZHN4NDJ1OHpvOC1XQ0tUSFJEQ256cVBmb2IxUW1uTmtRVVpEN3NTWnlEam9NOTJkeA?oc=5",
+   "temps": "2026-12-20T11:16:04+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Acled 2026 classe le Nigeria 2e pays le plus meurtri par les conflits - Africtelegraph",
+   "source": "Africtelegraph",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT04wa29HMnFNYnpHM1hreG1OMTU4U0wtNHlLN2t6YUJnbktJTmNhVlkwRW5JRzlFSzM1V1BtNTZpMEhIcVJCX3lkSG9DYm01SDRKT0VsSm16VTd0UUlNbHVBU3R1bHpDTnhRc0E0Y01iZ3ZiWklWaVB0UnFIeFR3WWdiUnZrNEtLaF9ESlJPRi1tdno4UEt3RE5lOThxXzlDVDNSbA?oc=5",
+   "temps": "2026-12-20T11:14:48+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le “tech neck” ou quand nos smartphones nous font mal",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/stories/video-le-tech-neck-ou-quand-nos-smartphones-nous-font-mal_242931_1",
+   "temps": "2026-12-20T11:01:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "« Les deux mémoires de Léopold Sédar Senghor, en France et au Sénégal, ne se superposent pas, et s’ignorent superbement »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/les-deux-memoires-de-leopold-sedar-senghor-en-france-et-au-senegal-ne-se-superposent-pas-et-s-ignorent-superbement_6823735_3232.html",
+   "temps": "2026-12-20T11:00:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’UE déplore les exécutions par la Jordanie de neuf condamnés à mort pour terrorisme et réclame un moratoire",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/l-ue-deplore-les-executions-par-la-jordanie-de-neuf-condamnes-a-mort-pour-terrorisme-et-reclame-un-moratoire_6823714_3211.html",
+   "temps": "2026-12-20T10:59:13+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Charbon : sur fond de guerre en Iran, nouveau record de consommation dans le monde en 2026 - La Croix",
+   "source": "La Croix",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGRXS2gtSGdtNHRmX3J1OFYtdHYxWDF4bjZKckJzdlJsSWozVjdOekNTMkg4OS1TcWdneG5aOEdTRU9aYUhJQ2dHVzM0SV8zOXN5LVhqcVBlUzJ6TEF6WEdLZnlLY2J4Smk0VTNyS3dhR2R0b0w2ZFc0TmtGa2FEaG1tZUVkU1pFSFRxcGQ0TndOeXRYTDlBc1dPVHJvckJSOWd0Y3g4RUswbzZ1TlYtREtYSkFoOVdZTmwxcDhWdzhoOHA4VW8tQjh3?oc=5",
+   "temps": "2026-12-20T10:58:02+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "À Jakarta, Noël s’affiche comme un symbole de tolérance religieuse",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-jakarta-no%C3%ABl-s-affiche-comme-un-symbole-de-tol%C3%A9rance-religieuse",
+   "temps": "2026-12-20T10:54:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Bangladesh, huit morts dans des affrontements autour du retour de Sheikh Hasina",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina",
+   "temps": "2026-12-20T10:53:24+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Israël, une manifestation pro-Netanyahu dégénère à Tel-Aviv",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-%C3%A0-tel-aviv",
+   "temps": "2026-12-20T10:50:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: J.D. Vance interrompu et hué lors d'un meeting de Turning Point USA en Arizona",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
+   "temps": "2026-12-20T10:49:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Plus de 120 migrants découverts sur une île inhabitée en Thaïlande",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
+   "temps": "2026-12-20T10:46:48+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Liban : le Hezbollah organise un « grand rassemblement populaire » près du siège du gouvernement à Beyrouth",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html",
+   "temps": "2026-12-20T10:44:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres humains ouverte",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html",
+   "temps": "2026-12-20T10:43:46+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Funérailles de Raoni, statue en or de Trump, soldats ukrainiens libérés : la semaine en images",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261220-fun%C3%A9railles-de-raoni-statue-en-or-de-trump-soldats-ukrainiens-lib%C3%A9r%C3%A9s-la-semaine-en-images",
+   "temps": "2026-12-20T10:33:19+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Vie chère en France, la mobilisation s’essouffle à l’approche de Noël",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-vie-ch%C3%A8re-en-france-la-mobilisation-s-essouffle-%C3%A0-l-approche-de-no%C3%ABl",
+   "temps": "2026-12-20T10:32:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Liverpool renoue avec la victoire avec un doublé de Cody Gakpo contre Tottenham",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
+   "temps": "2026-12-20T10:32:24+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Corée du Sud: Un franciscain a lancé un jeux vidéo sur saint François d’Assise - cath.ch",
+   "source": "cath.ch",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXJabmswaUpPMjlSeXVIeG9EUzRSU2dDY0c2NkVkS0hfcDNDOFRycGwxTXNtZl9QSzc0M20wYm90alBtNjktVmFHZlF0NDBrZTQwcXdMZ2FJZHdmZ29LZDJkYTZ0dUxzZFZWOWxTV253M1hoeTRKcXRRRXNDZDAwQVUyS0FraDZESU9FSkJsYlczSFpPMjhMbXlYRUFubF92MFduRGZxRkhlbm5jdmc?oc=5",
+   "temps": "2026-12-20T10:21:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT - Au Liban, le chef du Hezbollah s'en prend au gouvernement et aux États-Unis devant plus de 150000 personnes",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
+   "temps": "2026-12-20T10:12:37+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : Le pape, Léon XIV, dit espérer un « cessez-le-feu » définitif en Ukraine après les trêves prévues pour les fêtes",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
+   "temps": "2026-12-20T10:02:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html",
+   "temps": "2026-12-20T09:34:56+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "De Sydney à Dubaï, à quoi ressemblent les fêtes quand la famille est éparpillée ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/temoignages-de-sydney-a-dubai-a-quoi-ressemblent-les-fetes-quand-la-famille-est-eparpillee_295914",
+   "temps": "2026-12-20T09:05:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Irak, l'éventuelle fermeture des postes-frontières avec l'Irak inquiète les voyageurs",
+   "source": "AP - Leo Correa",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs",
+   "temps": "2026-12-20T08:44:07+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
+   "temps": "2026-12-20T08:27:06+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUm5CWmtWUzNBTkpSMmpCMzlYNTByckFkdjZVcjVrem5hQzlhbW55eDhfejlUQmdEdVd6dXhnRW55RnhsOTFhT3hOWkpqMENZUXhMX280LXVpUHoycXRiYXVZbVpfNm1PRFZrZllld18xdTJDajFqcU40UnFBSnZJQl81LXVidEpTMU5scy03cjRoQ3pKeElXdGhPdXVOUWxVS04tMUh2TG9MU2lTTURzaUM3bFZKRG5MTW8xS2t5MlllS1NIUWZxcXVfa0M4NC1tamtKd0FiTkxqSHZaX1RhQko5bEotX2xDREdLRlBtOGdVdjV1TjJ3MjFBdTN4SnI1b1ZmUWFiRQ?oc=5",
+   "temps": "2026-12-20T08:27:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les tensions entre politiques et médias existent en Suède, mais le ton est bien plus agressif en France”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/ici-et-ailleurs-les-tensions-entre-politiques-et-medias-existent-en-suede-mais-le-ton-est-bien-plus-agressif-en-france_296181",
+   "temps": "2026-12-20T08:25:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’année en cartoons : le regard des dessinateurs du monde entier sur 2026",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/long-format/retrospective-l-annee-en-cartoons-le-regard-des-dessinateurs-du-monde-entier-sur-2026_286180",
+   "temps": "2026-12-20T07:58:13+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "El Niño fait des ravages en Amérique latine - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTTlYOUlSTzcyNGRTM3RENG0wN1VqbGxOMHBCZEhXSjdjODg0MnNpMUlDUkg4amVQc3NvMjFoOGNMeTVMd1h1TFJpVzhlNlJfemFmUW1MYlk0TW5lNnE2LTlkbGhhbkF6djVQR2xYd2hSNXhoSDVlRENqNHRPY2hUMTFWRTF6Tzd4TmRYbmRkOHZOcU5wdTNzUG1DbW1VaFFrYVBnQzBSYmhENUFqVERzWmxuVW9UMTJfdjQtNERtMUU0dw?oc=5",
+   "temps": "2026-12-20T07:46:55+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Le Secrétaire général condamne la poursuite de l'agression israélienne et les violations du cessez-le-feu dans la bande de Gaza - Organisation of Islamic Cooperation — OIC",
+   "source": "Organisation of Islamic Cooperation — OIC",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOTmRZREJESVpTMVVwRWxnUktidTdNYWxXOUIwOGp0YW9WcEw0UmJfQUFIOXk1dnFpS0J1U3BmUUpBSEZmZEQyTGxCMkw?oc=5",
+   "temps": "2026-12-20T07:31:18+00:00"
   }
  ],
  "avertissements": []
