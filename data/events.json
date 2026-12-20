@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-20T17:55:09+00:00",
+ "updated_at": "2026-12-20T20:50:45+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Guerre au Soudan : la France envoie 700 tonnes d'aide humanitaire - TF1 Info",
+   "titre": "Portugal: l'arrestation d'un journaliste fait polémique, le président demande des explications",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-20T17:55:09+00:00",
+   "lat": 39.6,
+   "lon": -8.0,
+   "temps": "2026-12-20T20:50:45+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVpzMHdpaFYtRGxnUlhuRFFKZVdKSklMUXpDQ1NGSEtzbDJ3YmN1cFc5ZjBlYzVCbGx4MHdDbDVIbE82RE5PLTFnNFpvVjF2cnlHbmlNVkJ1ZnYxWkdqdWtCeW0wV3JXOWQ4UXluWGs0bkFEUEFtRmtKdDdlS2V0eHJCRTMzRmIwNTZzZmw2SHRsUFp5QUlQSllIZlBzN2xBdm9ETjRuenJQbFpUSXVMRE5fOA?oc=5",
-   "source": "TF1 Info"
+   "url": "https://www.rfi.fr/fr/europe/20261220-portugal-l-arrestation-d-un-journaliste-fait-pol%C3%A9mique-le-pr%C3%A9sident-demande-des-explications",
+   "source": "RFI"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Guerre en Ukraine : comment la Russie détourne ChatGPT et les réseaux sociaux pour recruter des soldats étrangers - L'Express",
+   "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-20T17:55:09+00:00",
+   "temps": "2026-12-20T20:50:45+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG9iRlVXZ2ExeEpyXzloVkdENUNZX0xvbFBhQ3hpNkx2NFNrTXBfYzhEX3FodDF5ZENfV1YtbWd6YVNNY1hkRm5kUnJGakIwcFQ5OHNYdGJtU0ptNTZGUzRieElSTFJGeTFxTG1LUFloUVdocWhDQ3k2VUt6eVJxQlVpdTlYbkxTdlJzaVZHTkp2cmJIaEZRQTRsa01LXzhTQ2hzRjY5MkR4LTFmU01UanpfbDhKWjdEOTJsUFU1azlnM0UwcmZLNWNxMW1ZeGpVRzdxM3JuSU13UHo4ZGI1d09HSWlhWlhLZDkzeGtDYw?oc=5",
-   "source": "L'Express"
+   "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-2",
@@ -32,7 +32,7 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 17.6,
    "lon": -4.0,
-   "temps": "2026-12-20T17:55:09+00:00",
+   "temps": "2026-12-20T20:50:45+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
    "source": "France 24"
@@ -44,22 +44,10 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 31.0,
    "lon": 34.9,
-   "temps": "2026-12-20T17:55:09+00:00",
+   "temps": "2026-12-20T20:50:45+00:00",
    "gravite": 1,
    "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-gadi-eisenkot-appelle-l-opposition-%C3%A0-la-responsabilit%C3%A9",
    "source": "RFI"
-  },
-  {
-   "id": "politique-4",
-   "cat": "politique",
-   "titre": "Guerre au Soudan : des frappes aériennes dans un camp du Darfour causent « des dizaines de morts », dont des enfants - Sud Ouest",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 15.5,
-   "lon": 30.2,
-   "temps": "2026-12-20T17:55:09+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVlU4YnRxR2Qtamw3VmlhSm5JeGdmUTVVUnZIQ3ptanpGdV9kbEdkSzB4NkFtdDBVLUowYTFrNTVBNktUdzJPcFU1OXJlZ3lvcGhNZXl2QktNWlZKYV91ck0yWmtjM0R4eW1xODFQWHJaSUkzalNNb243LWhIbHZINGdRampHcTB1MjFhTzN0UlgtamV3YkcxcTlZYjM5WnJyRDJweHgtN21tc0tMZXBZUU10QnI5RHNTR2hzckpPcDVRRlY2WERtQ1JMUFdNaU13enVWYldwZ0QtRGFqZkl2M0RqaFg2SW41VlVheWg2UjJXRTE0WFNVS3dSaHNLbXp0VFNQOXZ3S0JTQm4yamc?oc=5",
-   "source": "Sud Ouest"
   },
   {
    "id": "usgs-us7000u7f6",
@@ -266,18 +254,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u7b4",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "Kermadec Islands, New Zealand",
-   "lat": -29.0162,
-   "lon": -178.6966,
-   "temps": "2026-12-19T18:29:59.491000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
-   "source": "USGS"
-  },
-  {
    "id": "eonet-EONET_27088",
    "cat": "catastrophe",
    "titre": "Tempête : Tropical Cyclone Yani",
@@ -384,34 +360,127 @@
    "gravite": 2,
    "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
    "source": "NASA EONET"
-  },
-  {
-   "id": "eonet-EONET_26662",
-   "cat": "catastrophe",
-   "titre": "Incendie : Wildfire White Oak Flat, Alleghany, Virginia",
-   "resume": "Événement suivi par la NASA (EONET).",
-   "lat": 37.8422,
-   "lon": -79.862117,
-   "temps": "2026-11-20T13:16:00Z",
-   "gravite": 2,
-   "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
-   "source": "NASA EONET"
   }
  ],
  "news": [
   {
-   "cat": "Afrique",
-   "titre": "Guerre au Soudan : la France envoie 700 tonnes d'aide humanitaire - TF1 Info",
-   "source": "TF1 Info",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVpzMHdpaFYtRGxnUlhuRFFKZVdKSklMUXpDQ1NGSEtzbDJ3YmN1cFc5ZjBlYzVCbGx4MHdDbDVIbE82RE5PLTFnNFpvVjF2cnlHbmlNVkJ1ZnYxWkdqdWtCeW0wV3JXOWQ4UXluWGs0bkFEUEFtRmtKdDdlS2V0eHJCRTMzRmIwNTZzZmw2SHRsUFp5QUlQSllIZlBzN2xBdm9ETjRuenJQbFpUSXVMRE5fOA?oc=5",
-   "temps": "2026-12-20T17:35:10+00:00"
+   "cat": "Asie",
+   "titre": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVIybzQzWXRYU016UW1PLTRueUE2OUlzbkZwdWlJRldJQ1lMMXY3WTliYXJhS1ZwLWNsdnFjQTlvN3Z1YVFfVXFNYi1SMFFLNGZEYlJ5aHVkWFVidzVrRl85VGYzVDlRQ1cxOGVWX0J2SG53NkpIYm15NFp6TjBoaVVNelhnQUx0REVqZFhGOWhWRjNpM1A3ZkVfVUw5MmZxZDJ3bmI4emFTOTAzaGlQYXpLVG45R3hFZEtF?oc=5",
+   "temps": "2026-12-20T20:05:13+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Portugal: l'arrestation d'un journaliste fait polémique, le président demande des explications",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261220-portugal-l-arrestation-d-un-journaliste-fait-pol%C3%A9mique-le-pr%C3%A9sident-demande-des-explications",
+   "temps": "2026-12-20T20:03:56+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQczlFSHY4dVpyNVo4Yk9xWjV1d3l2cmhWQWlsOWxvOHpwYmdBcXZHU3lWWHFQbU11RGVJdVE4ZC1tZ0RvaUpCNDBEbTkxUjZrcDhtdmFtbnNNOWdFOWpVV0psb0RNYVVWVEVUOW5BWEhZVnk2NFFSUzkxTzVES3FZeDJhR2o5RmpGT0UzN3N5aVQ1OVd4UHd2OHdyemw0WWU2MXdqRmVPazd1SEIzZFV5c3lWbHBHV0tWRXVYSWY5amItNFV0SFAxaThqcw?oc=5",
+   "temps": "2026-12-20T19:56:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Thaïlande: 122 migrants découverts sur une île inhabitée, une enquête ouverte pour traite d'êtres humains",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-tha%C3%AFlande-122-migrants-d%C3%A9couverts-sur-une-%C3%AEle-inhabit%C3%A9e-une-enqu%C3%AAte-ouverte-pour-traite-d-%C3%AAtres-humains",
+   "temps": "2026-12-20T19:45:50+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
+   "temps": "2026-12-20T19:19:29+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon l’OMS - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX3BCeVIyWTV1VmV0UUZSSjlHLXB1MERZTUdVX1ZjVVJXb3RyNnFWYkd1NzkxVzNPOWI0eUtmSUw1ZmFtcFBTdi1HSGJMRkN1SWRnRXpheFJ4cFZOaDViX0tHVHRIRTc3TXlBSG9NRDFBSWdhLS01Y2JQYTJEQ1ZIaXE3V0o2NzYtZEVubXMydGcwSzZqUkFJU2hIMFpOVHU5WXBOMlk5UVNaTndzM3RwTlZoMUR1aEFIVHJIbVNFOFNZUFpnS3lfT1dUR2Y0cU9tTEVGZ0RoZldSVm5MeUhTUG1hamk?oc=5",
+   "temps": "2026-12-20T19:04:00+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "Le pont de Crimée attaqué, des appels à évacuer pendant la trêve - 20 Minutes",
-   "source": "20 Minutes",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2lOYi1sSzNsQVNfelFoTXVPR2VpZTlDZVNvZk9sSU56UVh0ODR0eTZMNUs1VlFMbzA3RE8zTi1MRVY1S3luaWY2bktTeHIzUEgyT21iOF94Q0QwbV9QaU43VXAzYUF2UkY3TzNDNnJ4VE9COHBVb1duS2loSTU3dDhWLUJ1ci1yeDllTHRSaXJkdUZjaEU1Y2lIVTBsS1UtNVBJcktIQy11TFBMaU96MndENXhkQlZKbHN2SGtBQnZtZDY1NWV6XzJ3?oc=5",
-   "temps": "2026-12-20T17:34:00+00:00"
+   "titre": "Moscou pourrait être visée pour la première fois par des missiles balistiques - Blick",
+   "source": "Blick",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFZUaEdNX3BfVlVWdmdKMW5tSzBWd0ZpUTdEdkJNVXJNdHFtaVU2TW9qNHVqS3FmLTNRRm90clJEckxoRlhwNmFZLVVHVDlUSW0tRWdqd2FuTGFpS2tvbThVUXRGem1xTmwxQlUzMjZnMDd0NGdQcWNLbHZtTGZ5OXp1MWR2ZDc0cFB0LUIzd1RfUQ?oc=5",
+   "temps": "2026-12-20T18:58:25+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine: arnaques téléphoniques à destination de l'Europe et de la Russie, la police ukrainienne sous le coup d'une enquête - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONXdiZW1hMGdpQTdTZjgyVzV6bHM5STVfakdDRGZYeDl4aXNDUEU2TDlHMFRfUGlhV0dRTW1kNDY4Q2xhYi00X2xEbFZiQXc4ZllaZTZ2X2xLOFJPZ1FpV1k5ZjRGd3hXaXNNR2c3bEJFWURqbG1QbUZuWjlMNGhqa0wyT0IwOTZWOHpBTlV3eHZMdHBQbFF3bW1ySnNYUjBGYkJ1NWw4VXRGNWtFc1VQcjV2cDFWU0YzLURWNU9NSDVPVWN5bWRXVXplWHRUZDRiSTNMRFNGbjFBNkliUndfUUJxWHlseG9YRjVkU3RTS0hqQlIwN05HTE81TVNBZHdlQnc?oc=5",
+   "temps": "2026-12-20T18:50:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+   "temps": "2026-12-20T18:42:43+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Handball: les Bleues écrasent l'Allemagne et remportent leur deuxième Euro",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro",
+   "temps": "2026-12-20T18:40:53+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html",
+   "temps": "2026-12-20T18:34:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+   "temps": "2026-12-20T18:30:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
+   "temps": "2026-12-20T18:25:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+   "temps": "2026-12-20T18:17:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Bangladesh, les forces de sécurité déployées face au possible retour de l'ex-Première ministre",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-au-bangladesh-les-forces-de-s%C3%A9curit%C3%A9-d%C3%A9ploy%C3%A9es-face-au-possible-retour-de-l-ex-premi%C3%A8re-ministre",
+   "temps": "2026-12-20T17:57:18+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+   "temps": "2026-12-20T17:56:50+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Quatre séries flashback à binger",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/top-2026-quatre-series-flashback-a-binger_294900",
+   "temps": "2026-12-20T17:50:02+00:00"
   },
   {
    "cat": "Asie",
@@ -421,11 +490,11 @@
    "temps": "2026-12-20T17:30:00+00:00"
   },
   {
-   "cat": "Afrique",
-   "titre": "«700 tonnes d’aide humanitaire française» envoyées vers le Soudan, annonce Emmanuel Macron - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ1FrdmJ0OTI2Q3I0WUpacXl4dThRdUZKU0JmUUt5dFV4UXJiTk5lRlh3SVVZTEdPeWg4cFZ6Rlc0aVd4N2VPelR0dGRLMXJFZDlrUXpUcHhDbldfeTFWaXhaSnVUY2pVMEhyZ1dHTUloZ2tWNVQ0SUJMLUpHSWxYdkhiUi03d2hQVFBWWE52a1pKSUZtQjdJU2FxYTF4cXE1WTlEeXgyaGtjUjdZMV9mNVFMNmIzaDhyX1lHQjZWYjVKX2dkb251WWNzdWI2cXM?oc=5",
-   "temps": "2026-12-20T17:15:18+00:00"
+   "cat": "International",
+   "titre": "Lycéen éborgné à Tours: des images accablent les policiers, Laurent Nuñez dénonce des propos «inappropriés»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261220-lyc%C3%A9en-%C3%A9borgn%C3%A9-%C3%A0-tours-des-images-accablent-les-policiers-laurent-nu%C3%B1ez-d%C3%A9nonce-des-propos-inappropri%C3%A9s",
+   "temps": "2026-12-20T17:18:59+00:00"
   },
   {
    "cat": "Europe",
@@ -439,21 +508,21 @@
    "titre": "Gaza : des drones israéliens font trois morts, selon les secours palestiniens",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html",
-   "temps": "2026-12-20T17:11:49+00:00"
+   "temps": "2026-12-20T17:11:48+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "L’ex-Premier ministre Netanyahu annule son discours « important » sur l’Iran - The Times of Israël",
+   "source": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHZMUlFhbjFBYkptdEFoRjlVcHFvOFN1M0JoellxaTc4TjRmczNFaXBGYUI1cW91MlN4Y0ZveVRJZjVvM1J6dTZMbHl1Tm1qNFV0bGhzREhIcTlROXY1bHhRQXN4MlVtMjNlQVh4R0dTZlMtMmYxc1RIaVZiN05zQ1dVSTJpVERHQlp5NERCOTBUbnNJcERLa2VwWTlDY3VSNW55YlF0R0Naa0VlbGtWTW5laW85UQ?oc=5",
+   "temps": "2026-12-20T17:07:49+00:00"
   },
   {
    "cat": "International",
    "titre": "« Nelson Mandela apparaît, tenant la main de son épouse. Apothéose de sanglots » : le jour où Anne a pleuré de joie",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/intimites/article/2026/12/20/nelson-mandela-apparait-tenant-la-main-de-son-epouse-apotheose-de-sanglots-le-jour-ou-anne-a-pleure-de-joie_6823771_6190330.html",
-   "temps": "2026-12-20T17:00:07+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Ordre de Poutine : à Kyiv, Noël se termine à 23 h 01 - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNjV3UUdiamwtRjdPY0VvVzN4YzVqLUdoZmNBMmlsemVoQnVFZkhBU0hjYUNnTDZoNUtkYWtjZU5DZHRiNjZBQV90U1B5YWNpaVZTc0hIM210NTRkbzBfUUVOREVzQ0R1cGNXaU85cTcwd2JZWWZVd2dFRFkwTUJNYWZhc0tRVGlpQkZSQ2pLb1psRnJJTGhEN0U3U0xOLWh6S2ozb3ZRbWI4MFY2T0JHUFBxcExjRWVHMXVGMGY5Znl4UGtLS0dsMEN5R3N1ZmpjdUEw?oc=5",
-   "temps": "2026-12-20T16:53:21+00:00"
+   "temps": "2026-12-20T17:00:00+00:00"
   },
   {
    "cat": "International",
@@ -477,13 +546,6 @@
    "temps": "2026-12-20T16:38:30+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : comment la Russie détourne ChatGPT et les réseaux sociaux pour recruter des soldats étrangers - L'Express",
-   "source": "L'Express",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG9iRlVXZ2ExeEpyXzloVkdENUNZX0xvbFBhQ3hpNkx2NFNrTXBfYzhEX3FodDF5ZENfV1YtbWd6YVNNY1hkRm5kUnJGakIwcFQ5OHNYdGJtU0ptNTZGUzRieElSTFJGeTFxTG1LUFloUVdocWhDQ3k2VUt6eVJxQlVpdTlYbkxTdlJzaVZHTkp2cmJIaEZRQTRsa01LXzhTQ2hzRjY5MkR4LTFmU01UanpfbDhKWjdEOTJsUFU1azlnM0UwcmZLNWNxMW1ZeGpVRzdxM3JuSU13UHo4ZGI1d09HSWlhWlhLZDkzeGtDYw?oc=5",
-   "temps": "2026-12-20T16:34:40+00:00"
-  },
-  {
    "cat": "International",
    "titre": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
    "source": "France 24",
@@ -505,13 +567,6 @@
    "temps": "2026-12-20T16:30:08+00:00"
   },
   {
-   "cat": "Afrique",
-   "titre": "Le Havre. 700 tonnes de produits nutritionnels envoyés au Soudan - lecourriercauchois.fr",
-   "source": "lecourriercauchois.fr",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTZxQ0JjUHZfS01TU3FBQTJOajBqbEZqVHNRWm9RYjN5bTRvcmY2ekhHdmt1Q2hsdDkxRU1Mdzl6aHpMTlR0Uk03RmlKMlRmdnk2c21DUGlWc3RPNTg0MnJzY001WlBOc19ST2tqRTlPM0pqQk1LSWdNYnA5R1hkVWhEcm5GZFJSOWlDMEFlQU5GZlY0VU1UTFcxX29qMGtRUkd6WXpfZjE0Wm9Ec1BnVGV5SnA?oc=5",
-   "temps": "2026-12-20T16:30:00+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
    "source": "France 24",
@@ -526,11 +581,11 @@
    "temps": "2026-12-20T16:25:44+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine recevra 9,8 milliards d’euros de l’UE cette semaine, annonce Volodymyr Zelensky - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQTF9Mb3R5OHJ3V292bExXbi1kaldpS1VvMHZoMWhHRmFyTkwxQUpZS2U4d3ZfRFI4LU9hX2U1X0RCWHAyVTNjNUpvTFpDVm1BQmZpanhKSkY3VHZPb3lVX0YxTGI5bEJjVl9tWGxqSUl1ckJ6U3JXbFZkUDV4eDV1OFhwNjRrSzc3X1J0aXRWdTRKR3ZUOVVHYWQ4TGJzTVg2ZnBWYTRJOHprbm41Tm5mNHZzSVJ1SDFYZXh6Rkphb0R5RUhMOXd2cjhxM0Y5enlQWG1ja2lZcmZYOVhoeUpocWl1OVRxbmpjTFFXU1g1UWRmNlRKcEdFdHpMbXB3Znppd3Rfa1RMcVRuQndQWTlzOGFYeTA5V1czeEV1VW9xWlBNUFA3Z3pEajBYVF9KeWIwcTdrWEcxSWkwcDh3LU1Uekt2M2wzYm8?oc=5",
-   "temps": "2026-12-20T16:25:28+00:00"
+   "cat": "Europe",
+   "titre": "TRIBUNE ] L’Union européenne, une absente dans la campagne présidentielle ? - Boulevard Voltaire",
+   "source": "Boulevard Voltaire",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVNHbUZjZEMzTTZGY0YzM2RudzRkNUZUSlMtTXN1SEJwUHBJUE5CT2pSZE1KRWhJR3B4cHFQZllEeGxZRkpHbmlNMi12S2tZa2NfZVlOUk1kVDhMcXpMa05VTzFKa3VXUlBqbFhjQkVOYUdGaXd0bTBVNEZJSGVJdjVVU0pIMnlPcVdHNDI1NWhsalA1YVVJN1JWbw?oc=5",
+   "temps": "2026-12-20T16:20:00+00:00"
   },
   {
    "cat": "International",
@@ -544,7 +599,7 @@
    "titre": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
-   "temps": "2026-12-20T16:15:15+00:00"
+   "temps": "2026-12-20T16:15:14+00:00"
   },
   {
    "cat": "Moyen-Orient",
@@ -603,11 +658,11 @@
    "temps": "2026-12-20T15:39:07+00:00"
   },
   {
-   "cat": "Afrique",
-   "titre": "Guerre au Soudan : des frappes aériennes dans un camp du Darfour causent « des dizaines de morts », dont des enfants - Sud Ouest",
-   "source": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVlU4YnRxR2Qtamw3VmlhSm5JeGdmUTVVUnZIQ3ptanpGdV9kbEdkSzB4NkFtdDBVLUowYTFrNTVBNktUdzJPcFU1OXJlZ3lvcGhNZXl2QktNWlZKYV91ck0yWmtjM0R4eW1xODFQWHJaSUkzalNNb243LWhIbHZINGdRampHcTB1MjFhTzN0UlgtamV3YkcxcTlZYjM5WnJyRDJweHgtN21tc0tMZXBZUU10QnI5RHNTR2hzckpPcDVRRlY2WERtQ1JMUFdNaU13enVWYldwZ0QtRGFqZkl2M0RqaFg2SW41VlVheWg2UjJXRTE0WFNVS3dSaHNLbXp0VFNQOXZ3S0JTQm4yamc?oc=5",
-   "temps": "2026-12-20T15:15:25+00:00"
+   "cat": "Moyen-Orient",
+   "titre": "L'Iran va de nouveau fermer ses administrations pour économiser ses ressources énergétiques - La Tribune",
+   "source": "La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUXZOYXZrbGJnTFdHb3VLaGFlZ29ZcUk5UUtGb0t0RDZtSlBIV0dLbldmcEJhVlJLR1d6QmhBZENsbS1fcy1wb1Z2UDlJSzBRU0dRR19aaW56Mm53MUVxclZQM0dRX2xlb0tGN09rdlNLcWluWlpkYjJuc1hwV084SHpzS0ZOSU5MWUJfdXpYeklTX0cwUGQ2N0lQcTBCc2x5c2g2aE9wM3NRSTdIT0duVEZobWtsSDlfV1RjS2ZZTGpzbnhPUUVHdjhNNVFIbmdfZDJQUXlmRHE5aFd1eFRfOXR5QllwVnlGcWRlNXlWV3pmeUE?oc=5",
+   "temps": "2026-12-20T15:15:18+00:00"
   },
   {
    "cat": "International",
@@ -643,97 +698,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/20/a-kramatorsk-dans-l-est-de-l-ukraine-le-recit-en-photos-d-une-journee-avec-les-chasseurs-de-drones_6823758_3210.html",
    "temps": "2026-12-20T15:00:03+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Guimet embarque Digne-les-Bains pour un voyage en Chine ancienne à la Maison Alexandra-David-Néel - La Provence",
-   "source": "La Provence",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWUJZRUVMWWUzcGZZTHVsaVV2eFZCWkptWl9Cc2FBYXpKU281dEpqRnd1NzFIbjdoUWhSVUdRQUtqVnVtZzVpRXJTSzZLbVd5WHVSME5vSnF6TDRqODBXRmtuT2Y1RVVITnM3RHQyNUVVOFZ0R29UbjN3OXZzSTU1R2lILVhjRkVTZUVTR2hNN21hb3IwMWRMOGlwVlRyV05tWHhUakVHVk8yQTdqQUtnSm9ILTNOSlRpN0J2eWVNZEdVai1xd1RNajE4YkZVUVVBODc2bFh3dEY3R1RZOXlSRlJzTmNCajV1dVlwTHQwYlRaQi1Ca3V2Qg?oc=5",
-   "temps": "2026-12-20T15:00:00+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : une aide pour l’école du Patriarcat latin - Libnanews",
-   "source": "Libnanews",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZbF9YMXhScTM1YmZXWWs1NVRwUHdpSWpnVzNCaDJSTWNEWGw2ckZfNUFVOVh0LWhJVzdwZlNaUWI1UTlZdDJ4Ri00RXFKbTJoTWNiYzl0Vms4ZG5VdzRnOW9aNXhZeXdOZ1d5Vm5Ec1VqVFJxTXVn?oc=5",
-   "temps": "2026-12-20T14:55:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html",
-   "temps": "2026-12-20T14:50:32+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUVBiMXdTcGVRZGF0Q3pWZGVnbkozemJHeGtQNFZCRnhwdGM0dzlpUDl1cVJZWGVVV29WT2VveVYxYURJXzBrU1dQdGlkWXA0ekwxbVBrcWRfWHl2YThXeTNTN0ZmQklaa08xdFBjam1JazMxMzk1aVp2TE42NEozRDFRV0pZUnRqbFNfS1N1YzA1ZWVjcGp1bzljVmRBWW96SmpiUTVlZU1DZDM3eWdjMzZSOUxSemlOb0NvYVdYdFVLMVhFcDd6T0d3X2h3b3BpbFBaRk1BWVNzbDBoNmVTU1hzSEhfYUpwVy1KRHowdmN1WW42MHMyNTFnMXU4b3ZkZlE?oc=5",
-   "temps": "2026-12-20T14:50:32+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La France en visite diplomatique espère retisser des liens dégradés avec Israël",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-france-en-visite-diplomatique-esp%C3%A8re-retisser-des-liens-d%C3%A9grad%C3%A9s-avec-isra%C3%ABl",
-   "temps": "2026-12-20T14:46:24+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : Un nourrisson palestinien meurt de froid, portant à quatre le nombre d’enfants décédés depuis le début de l’hiver - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeVhSVzJOYkxVZE9MSkJKSEpRWWxwdmRmcmZ5S1ZHazNRaGotOFd6cjhCWjFYc2RLT0FpWHFSQXFmWTdJM2tscmFKU2U5a1hVelB6MEk4WFVVaFVZZFBFR0xNRTc2UUhTdnBaSnduWHFoU0NZQWZ1NnZrRjlRZ1Boakk1NndvZ1ltNkoxTXhqSWFVSlpYejY4RGF5VE1TQjlUaExTMXFFZ2dpeV9ReXJxQzVfeGdlV1ZwUFJ2d0pJQ2lnT1A0a1J5RURaWnNzSThGWWhQUTlVWUZMTjRuUk5HRW1GZnVRZm5VNDR4aEZCUWxvVmlBVkVPejNpejFmN0Y2RHlhQVVic3o?oc=5",
-   "temps": "2026-12-20T14:45:42+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Iran : les administrations fermées mardi pour «économiser l'énergie», déjà la troisième coupure nationale en décembre - Europe 1",
-   "source": "Europe 1",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVUV1X0RyLVlYQkZIT3hfNmNJZUNCc213QVNGNnNVR2hjckJDWXRsWURCVlpyUkxQN19icnJ3TDVobkpTaFRfVy1PbDhkeVBZdzhoZXg2T2ZfSW9fSWFBdnhIRTd5ZEx5UGtWZnZIWTh6ZE8zQ05FR0pELTQ5bkxHemtPRE1NQUxoMm1wUkI1ZkVmdVZJaE9OaFZ1ZGY2UUtJYTNaNm1aRGRZRF96aG1jSGhjQjZUbU5NOHA4SGkyV013dzhERXRTMG9KckE1SjFHQk9qQXRMZ2tCYTdaN2RkbXBEV242bkZ4U2tiZQ?oc=5",
-   "temps": "2026-12-20T14:43:52+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
-   "temps": "2026-12-20T14:42:12+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L'Ukraine revendique une nouvelle attaque \"massive\" sur le pont de Crimée",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e",
-   "temps": "2026-12-20T14:39:48+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Tunisie : les Journées cinématographiques de Carthage célèbrent le cinéma africain et arabe",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-tunisie-les-journ%C3%A9es-cin%C3%A9matographiques-de-carthage-c%C3%A9l%C3%A8brent-le-cin%C3%A9ma-africain-et-arabe",
-   "temps": "2026-12-20T14:39:33+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le Bangladesh déploie des forces de sécurité après des violences meurtrières qui ont fait huit morts",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/le-bangladesh-deploie-des-forces-de-securite-apres-des-violences-meurtrieres-qui-ont-fait-huit-morts_6823754_3210.html",
-   "temps": "2026-12-20T14:37:58+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Maison Lenôtre dévoile ses bûches de Noël et son \"Village enneigé\"",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-maison-len%C3%B4tre-d%C3%A9voile-ses-b%C3%BBches-de-no%C3%ABl-et-son-village-enneig%C3%A9",
-   "temps": "2026-12-20T14:37:39+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Mexique, les zapatistes marchent aux côtés des familles de disparus",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/20/au-mexique-les-zapatistes-marchent-aux-cotes-des-familles-de-disparus_6823753_3210.html",
-   "temps": "2026-12-20T14:36:56+00:00"
   }
  ],
  "avertissements": []
