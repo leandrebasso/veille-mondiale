@@ -1,65 +1,101 @@
 {
- "updated_at": "2026-12-19T23:14:12+00:00",
+ "updated_at": "2026-12-20T01:56:20+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Guerre en Ukraine: la fausse carte du front montrée à Vladimir Poutine - BFM",
+   "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-19T23:14:12+00:00",
+   "lat": 31.0,
+   "lon": 34.9,
+   "temps": "2026-12-20T01:56:20+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0tlUjFTYTB1N21lQWhqTVdUNjJLRzliZGNpUi1tLVN6aW82SDlfWEcyQzBDVG5HeW5TUEhxRUNiQVdpVWUxRE1qWlZ4andyZFVoVnZqZ2llQW1KUF9JTmU1R25nRUlpbk1GUmxfRHFDSy10djRqNXM2cEVEYUhFeEJoZ0h5V0dyekdmUmRYMW9EaF9kdGJRVE1MN09haXdIcDFwVUpnNnFQLWZKZkNrdHV1WV9lQVNMclI4VnBSTGp0ckpQUXJBd0xyajR5UTNJNU10RmRPSnMybnlX?oc=5",
-   "source": "BFM"
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+   "source": "RFI"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
+   "titre": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.0,
-   "lon": 34.9,
-   "temps": "2026-12-19T23:14:12+00:00",
+   "lat": 39.5,
+   "lon": -98.4,
+   "temps": "2026-12-20T01:56:20+00:00",
    "gravite": 1,
-   "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
-   "source": "France 24"
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
+   "source": "AP - Susan Walsh"
   },
   {
    "id": "politique-2",
+   "cat": "politique",
+   "titre": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-20T01:56:20+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-3",
    "cat": "politique",
    "titre": "Guerre en Iran : les démocrates veulent enquêter sur les décisions de Donald Trump - L'Express",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 32.4,
    "lon": 53.7,
-   "temps": "2026-12-19T23:14:12+00:00",
+   "temps": "2026-12-20T01:56:20+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMXg3SGFCZDlWa0RYeVBMZ3pINlEyWUh4VUJvZlA4RHlBaC1ZWkR1SlJUaURrZUtxODZFaVdMcXU2ZHNMUU0wTlM4VUZQMkduWV9xM1BIb0FVVTZGdWVTM2ZucGJ2WGxMRW5FZFJLZ3VDVUtGUVZIWENTREVlSFZldWpLclk2QTFxdm1TTTFzNnEyY1h5SHZZZjFrMHJNSUdNMHJ5akt0U3dvRVhsb2tHRjEtNU95WTVTZHBERGk3VkRyTE4zNzNIbWI1c0l1VWd3LVJnRVlVMDl0by1rVktvUA?oc=5",
    "source": "L'Express"
   },
   {
-   "id": "politique-3",
+   "id": "politique-4",
    "cat": "politique",
    "titre": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 31.4,
    "lon": 34.4,
-   "temps": "2026-12-19T23:14:12+00:00",
+   "temps": "2026-12-20T01:56:20+00:00",
    "gravite": 1,
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
    "source": "France 24"
   },
   {
-   "id": "politique-4",
+   "id": "politique-5",
    "cat": "politique",
    "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 60.0,
    "lon": 90.0,
-   "temps": "2026-12-19T23:14:12+00:00",
+   "temps": "2026-12-20T01:56:20+00:00",
    "gravite": 1,
    "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
    "source": "RFI"
+  },
+  {
+   "id": "usgs-us7000u7ci",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,8",
+   "resume": "South Sandwich Islands region",
+   "lat": -60.9289,
+   "lon": -23.2279,
+   "temps": "2026-12-20T01:00:18.662000+00:00",
+   "gravite": 5.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u7cg",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "43 km au sud de Guisa, Cuba",
+   "lat": 19.8674,
+   "lon": -76.6138,
+   "temps": "2026-12-20T00:32:44.682000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u7bx",
@@ -230,18 +266,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u77a",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "17 km au ouest-sud-ouest de Charikar, Afghanistan",
-   "lat": 34.9484,
-   "lon": 69.0005,
-   "temps": "2026-12-18T23:21:32.707000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
-   "source": "USGS"
-  },
-  {
    "id": "eonet-EONET_27088",
    "cat": "catastrophe",
    "titre": "Tempête : Tropical Cyclone Yani",
@@ -376,11 +400,39 @@
  ],
  "news": [
   {
-   "cat": "Ukraine",
-   "titre": "Aide à l'Ukraine: les avis divergent au sein de l'Europe - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTHFqV1NLVkg3SVk1d3FXeEhaeVJXZkJYVnZUdkNUOVlfSW5WNDdtbENaNUlmSWNsYXhjekhnenZJS2l6WkFabjc5QkhiMjFTYlBmU0lhZUZzVHVFemljdWZzZU1GZWZldGs1eUxqMWp3ZlZ4amJQZmpXNk5Hazl1SG10WUxFTl8zOGhyWHVLX2dWaV9pYTAxck5GZGZMRGlFVExDZnRQSklleTlvQzEyZENzeHBrWXVySVk5Vm1zbFJ5U01UdkxRaG93?oc=5",
-   "temps": "2026-12-19T22:54:00+00:00"
+   "cat": "International",
+   "titre": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+   "temps": "2026-12-20T01:46:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+   "temps": "2026-12-20T00:03:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
+   "source": "AP - Susan Walsh",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
+   "temps": "2026-12-20T00:00:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine",
+   "temps": "2026-12-19T23:57:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "A table ! Le chef Nicolas Cloiseau présente ses bûches de Noël",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl",
+   "temps": "2026-12-19T23:40:16+00:00"
   },
   {
    "cat": "Amériques",
@@ -390,18 +442,11 @@
    "temps": "2026-12-19T22:46:38+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Ukraine-Des bombardements russes font deux morts à Zaporijjia - Boursorama",
-   "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZGZJTVVlNGZCbllxYUdCcVJVNl9tYjBOMncwNjkyZjhQejVyUzZMVlctZUhWRjFydmJFMHFvRlZtQ0RfbXB2VmR4RDdMMGlrRVVTWFlMNW0tUkpma3hjanBOTlRla2s3ZkVncXNlRDBxdHNocVB5WmsyXzQwb05lYjBqcHY4ajg1cjBmVkF6VXZGZWN4c3htc0ExbUR2SjdZc0hScFNHMVJuazdKNFVEZWc1MUNtOEtRdzh2VkZuOU11alVUdDNOMWFPcWJidW5STGN1bzNvbVgxcTRUWWwxM2lKOEdoOVNG0gHuAUFVX3lxTE5rekVEZ3FzSG9DdUU5eVRSa1k4b2ROdlZfVEs5cWJmRHFpY043RzU3Y2hxOFdWU0NGUVk5MTEtZEFvQVoxb0VLZGlOcUQxa01meWtBMWRTRUs2TEljcXp3TFdiM3otWVdEUEozZEFNR1RULU9GMGpUWkNLdENmbFBwUHBqNWh4T2ZZTWdFQ2lkSDhyanRQT2czZHJ4eXYtYzlfYmw3MTRtT1VjaFlfOXBsUnYwX3lpeHpPd25NM2dIcXhDT0R0VjRGelJoZzlYQndqU0tneFZkbkJSdkpKSDNxYzhuWTczY2wxaDZ0M3c?oc=5",
-   "temps": "2026-12-19T22:42:29+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine: la fausse carte du front montrée à Vladimir Poutine - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0tlUjFTYTB1N21lQWhqTVdUNjJLRzliZGNpUi1tLVN6aW82SDlfWEcyQzBDVG5HeW5TUEhxRUNiQVdpVWUxRE1qWlZ4andyZFVoVnZqZ2llQW1KUF9JTmU1R25nRUlpbk1GUmxfRHFDSy10djRqNXM2cEVEYUhFeEJoZ0h5V0dyekdmUmRYMW9EaF9kdGJRVE1MN09haXdIcDFwVUpnNnFQLWZKZkNrdHV1WV9lQVNMclI4VnBSTGp0ckpQUXJBd0xyajR5UTNJNU10RmRPSnMybnlX?oc=5",
-   "temps": "2026-12-19T22:31:30+00:00"
+   "cat": "International",
+   "titre": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte",
+   "temps": "2026-12-19T22:26:45+00:00"
   },
   {
    "cat": "International",
@@ -468,7 +513,7 @@
   },
   {
    "cat": "International",
-   "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+   "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
    "temps": "2026-12-19T20:05:37+00:00"
@@ -486,13 +531,6 @@
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
    "temps": "2026-12-19T19:34:05+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : Trois membres d’une famille auraient été tués lors d’une frappe israélienne - The Times of Israël",
-   "source": "The Times of Israël",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWp5c1l3Q011QWhVOWxlSUJVSTFMZlB4RUlvU1RIUVhIUHB4bGNlUmRfZ3NXcFdPNDFLMFNtUHhRYXZucFNlbzFRV3V6LXFVSV9tNjJvbVM0bl9fekktY1NKNEJFd0VKTmJ2b2xMTHNrZ3hTeWdrY2JlU3hZdUhmaTAxVzBESWFmOUI5LWFqbjI5Xzg2a3pTb0c1bnRwWkRzTy1EVHpzUHNaUdIBrwFBVV95cUxQVmNqVl9aTFFQaDRpQzlnM2dTS3R5SVFfaVkzdlRPWGlpTWJXcFVERkU3bUUtQ2xHbDVqUUMwX2NMR0lxQUZZVVhkdUU1ZjVZUy01X0JfcDluZUNXU3Y1R0VUR1VoQjk0ZFVERU95V2N3WWszY0dUWFp6YUZpenJxLVUxOERsejVWZndzWFJkRVBXeTBtMGtWSGZtMEJPRjBkblRHdjhSYmk3RkVzSFdN?oc=5",
-   "temps": "2026-12-19T19:08:59+00:00"
   },
   {
    "cat": "International",
@@ -523,13 +561,6 @@
    "temps": "2026-12-19T18:18:43+00:00"
   },
   {
-   "cat": "Amériques",
-   "titre": "VIDÉO. Amérique du Sud : El Niño provoque des catastrophes climatiques - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0wxdHYzaUxfOEN5bElZUG9OcGxoSFo4eGktcVlZaDFmaVlIZkVMY1RyS2JabG5vbVJsOXJWWmpXdHQ0QW1uZ0xqdHZhQWM0WXZSbjJWQzF6SGJFbFNfRGlNVmJxTEFKU01zQ3JHUzhtNTV3eEtPcUZ5cE02VUhMd1MwbFN1bEw1dFZ6WUJEVm1LcnlTNklETzFZempJaEM4ek5yaTdHMGZRaTdhNjBBZXhZM3ZLUnByS2lGdVFZbw?oc=5",
-   "temps": "2026-12-19T17:48:00+00:00"
-  },
-  {
    "cat": "International",
    "titre": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
    "source": "RFI",
@@ -541,7 +572,7 @@
    "titre": "Rassemblement pour Gaza - France Palestine Solidarité",
    "source": "France Palestine Solidarité",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdy0zLU93eWdlVnBVVkhabUZZNU1iNlFNVmpKZXRxel9FVWFDN2JkSHlKYW5BRUpHUW1fRDVtbHFGWjJ5TldWa3E0M3dKZWxCWTRmcEV1U2lPWTh3a2NROTNySDB6NkVQMWVVSGhyTQ?oc=5",
-   "temps": "2026-12-19T17:34:14+00:00"
+   "temps": "2026-12-19T17:34:01+00:00"
   },
   {
    "cat": "Ukraine",
@@ -587,13 +618,6 @@
   },
   {
    "cat": "International",
-   "titre": "Football: en plein match, le gardien algérien Farid Chaâl porte secours à un joueur congolais victime d’un malaise",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
-   "temps": "2026-12-19T16:58:08+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "En Cisjordanie, les opérations israéliennes se poursuivent après une alerte sécuritaire",
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-en-cisjordanie-les-op%C3%A9rations-isra%C3%A9liennes-se-poursuivent-apr%C3%A8s-une-alerte-s%C3%A9curitaire",
@@ -622,6 +646,13 @@
   },
   {
    "cat": "Moyen-Orient",
+   "titre": "Gaza : deux bébés meurent de froid en deux jours - Sud Ouest",
+   "source": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWlgwZy0wVFRxV1ZQSldNaU1ZdDBvMEhGV0RKQkJab1JFZkx0Nl9HWWRaenoyYUxiRkExTTVRdnVNbFJrMlpGNFdpZW5qZFktbE1KMmNLTG1qd0VWdVF0NDJNTVJZaC1LWGxkZ1VHallnUTdoMWZjV19XSy1IU1c2cGtmb2VaM3E3YlFhU2xzSk9ZNEpoUzVMTTRObG1yc1Z2WTdfNlBlbUVhY0JKNGF2Y1JNWlhlZw?oc=5",
+   "temps": "2026-12-19T16:23:15+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
    "titre": "Guerre en Iran : les démocrates veulent enquêter sur les décisions de Donald Trump - L'Express",
    "source": "L'Express",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMXg3SGFCZDlWa0RYeVBMZ3pINlEyWUh4VUJvZlA4RHlBaC1ZWkR1SlJUaURrZUtxODZFaVdMcXU2ZHNMUU0wTlM4VUZQMkduWV9xM1BIb0FVVTZGdWVTM2ZucGJ2WGxMRW5FZFJLZ3VDVUtGUVZIWENTREVlSFZldWpLclk2QTFxdm1TTTFzNnEyY1h5SHZZZjFrMHJNSUdNMHJ5akt0U3dvRVhsb2tHRjEtNU95WTVTZHBERGk3VkRyTE4zNzNIbWI1c0l1VWd3LVJnRVlVMDl0by1rVktvUA?oc=5",
@@ -632,7 +663,7 @@
    "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
-   "temps": "2026-12-19T16:00:16+00:00"
+   "temps": "2026-12-19T16:00:12+00:00"
   },
   {
    "cat": "Afrique",
@@ -670,20 +701,6 @@
    "temps": "2026-12-19T15:38:13+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
-   "temps": "2026-12-19T15:36:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
-   "temps": "2026-12-19T15:34:47+00:00"
-  },
-  {
    "cat": "Afrique",
    "titre": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise - France 24",
    "source": "France 24",
@@ -703,6 +720,13 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/stories/love-etc-ex-bot-l-ia-odieuse-qui-vous-aide-a-oublier-votre-ex-toxique_296191",
    "temps": "2026-12-19T14:49:41+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "IA sur le champ de bataille, missiles nucléaires... Vladimir Poutine dévoile ses ambitions pour l'armée russe face à l'Ukraine - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSi11bERyY25tMXZLLTFHeUlYR3JhRnBXbWJXaXZfNEE0RzdlRE9qaGpQVFJ2MWd3cGl1ajNLaEZxTlBxLXhQR0lQUC1Lb3N0anUyeEhKdzh6NFBueldLVGtJRFFfbDBaTmlvZDJFOWhOdXYxZTRBMHBPSGdYb0N2UGFtY09QOHhBQlVTWnBSX1U5SkVMVVpUbFJQemd3bjBET1otWFZTdzJGQWJrVDRHd2kxbjB3TDdzakFGbmJldzZCeU5kZHNxanlKYTB5elM1eXVpUk52Mmh1STNDNENsZlhkXzJDYWtmNzZQSUJrcjluaVRoNkh3SXBiLUd1YTNUb21Z?oc=5",
+   "temps": "2026-12-19T13:10:00+00:00"
   },
   {
    "cat": "International",
