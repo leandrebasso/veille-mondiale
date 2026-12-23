@@ -1,53 +1,101 @@
 {
- "updated_at": "2026-12-23T15:18:45+00:00",
+ "updated_at": "2026-12-23T20:45:29+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+   "titre": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-23T15:18:45+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-23T20:45:29+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
-   "source": "RFI"
+   "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante",
+   "titre": "Guerre en Ukriane: Volodymyr Zelensky promet de \"répondre par la pareille\" à toute violation de la trêve de Noël par la Russie - BFM",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 9.1,
-   "lon": 8.7,
-   "temps": "2026-12-23T15:18:45+00:00",
+   "lat": 60.0,
+   "lon": 90.0,
+   "temps": "2026-12-23T20:45:29+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/23/au-nigeria-la-campagne-pour-l-election-presidentielle-prend-une-tournure-sanglante_6824885_3212.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPelVETW9aVFRuMHUxZTkzd0puVU9ZdUVyWDdHM2lGM0RhSGxSbzlsZ3NudlF3X3R3b0NXWGFuZGpNN21NaHc1YlNDTmFxYVN1anpkeGRGakR6R296MHdJRS12bVNYSEE0TXhwcExuVVdXU29EdkhCSlcyWFhnY1N5c21pbDVEdTFqQUF6Mm5ZV2hUU2RsOVo1R2hxNGJXQXRWd0RfUy1iai02SUxOVkk2QnhueWd2aVB1VXZaRmJUOGxKdF9XanYwRmV4ZGVtRGFId1BjS09GVFItU3l2M0JFZWV4TmxvU19IMGZIZjR3b3NEbVRjYmFHYk5iUlo4anJ6OUFuUjNJanJ5WDlnUE5NRk1fNlN1bENEQ2lkeVZ2WHk?oc=5",
+   "source": "BFM"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : à Kiev, les bombardements de la nuit ont fait quatre morts - Le Monde.fr",
+   "titre": "Nigeria : la justice confirme le rejet de la candidature de l'opposant Abubakar à la présidentielle - France 24",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-23T15:18:45+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-23T20:45:29+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQRzZ3OHY3X3Rvb1hubzNfX2xSUzVGUmN1NHFIXzl1VEh2UGdvaFo2ek5DN29aYkZRS08wZ0otYjBnbm5sbl9waU4yUlhHWWlUdTJVeEEweW9vOWtJSVlyY0Q5Z0tDUmRRcm9OeWJaeFRDNHR3c2ZxXzZVMFVKckZWS1pBODFEWWViUFZXVTBRbkRZbTQtbkJlNUg3MWFORG1leXVTN0hiUnVDTkdUTG1LMGluZWdSWEt1cnB2RWFMb2Y0ZXk5YmIyQzItdEdvSDhCSm50N0FQSFNmUlZFdEJvS0JmdVd3Nm1TXzJ1MFlmUmJ1Nkd6LTQta3dBYVlrYmhueTNHWDY0SWdwQTBCYXZNUEhOUkNZRVRldUR2eFctTk5sOHdwQkhMZm9SMFBBYWR3UWNpcFFkUQ?oc=5",
-   "source": "Le Monde.fr"
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONjBCYjEwLUhOekF6NktvVUNSNm1DdzN4U2xhRmltTHR1dE5iU2x3TU9Hc2FwNEtxaXF4Q1N4eVNoZDVHWGVHUGwxSWRuYnlVNGFOM2Y3dmVCNGFfdGk3MWJmbEhDZXFjUndHa28tWlludXVsbGx3T2dMalA4bEJVclFMcGFtS0pzVHdCTXVlSFJvdERyTExlYk81QWp4WFM4dmwtZHFtU0gzR0o2TDk0cm00bVluYktEbzhfR1E3SUlMbXN6ZlhQMXUwaG9JazFVNnMyM1VSNkRyQXBFMWtNNmtBNk9QYkxUM3loTGhDVEJPQQ?oc=5",
+   "source": "France 24"
   },
   {
    "id": "politique-3",
    "cat": "politique",
-   "titre": "Afghanistan: des frappes pakistanaises font plusieurs morts dans la province de Paktika",
+   "titre": "\"Les États-Unis franchissent une ligne rouge\": la Chine, l'Europe et le Japon s'opposent à Washington et à sa nouvelle offensive sur les semi-conducteurs - BFM",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 33.9,
-   "lon": 67.7,
-   "temps": "2026-12-23T15:18:45+00:00",
+   "lat": 39.5,
+   "lon": -98.4,
+   "temps": "2026-12-23T20:45:29+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-afghanistan-des-frappes-pakistanaises-font-plusieurs-morts-dans-la-province-de-paktika",
-   "source": "REUTERS - Stringer"
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPNFA3MG9ZQXhDM0JwT28xekFyMjJSdlU0M2dXZ0ttXzlXQmV0ZTJYcjNNdkR4TXdhb2ZsenJGNkVVMVVwT2ZZcTd0Vm1BRjJNMGxfYlBfYmZRZ3BlRm5nNWlLSFlBZ1dKX01OQnF1RWQ5T1luQ2ZSdFVveVJ1aWV4N0lYUVU1Sk92RllhNlA3Y2l4Wk5sNDV0QmcwUFROd2hhRzZHQzB1dmNXc1M4OVVqQ2lsbTNnZDYzc2U2dDlmbDZiRWlXanBDYTBialdaNHZBaVhoRjUtZ2xSNzVkU213YnUxREpqcmpmRHdhVFl4WnZFemhQQWZzWjhRRzdTNmZFejN3MkRUYTRpcG5hTVVkZDYtZnV0MHNxd0NaTzJpN0VmSEhxaWlnaU5xV1ZNMTNnVkNkUkRR?oc=5",
+   "source": "BFM"
+  },
+  {
+   "id": "politique-4",
+   "cat": "politique",
+   "titre": "Iran : un an après le soulèvement populaire, la répression s’intensifie - UN News",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-23T20:45:29+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pd0NpZkJjcGQxZzlpWFVVYWJIMGNkX0hpbktYZFJUR1ZvYzJFaVdJUlkwREVOSHRaYnFEUVIwWTBIUXRQTW8wZ0NFYkduV0hpUlp4NmR0UQ?oc=5",
+   "source": "UN News"
+  },
+  {
+   "id": "politique-5",
+   "cat": "politique",
+   "titre": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 21.9,
+   "lon": 95.9,
+   "temps": "2026-12-23T20:45:29+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "usgs-us7000u83r",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,3",
+   "resume": "South Sandwich Islands region",
+   "lat": -57.7781,
+   "lon": -25.2217,
+   "temps": "2026-12-23T16:21:55.041000+00:00",
+   "gravite": 5.3,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u83i",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,9",
+   "resume": "71 km au sud-sud-est de Copiapó, Chile",
+   "lat": -27.9537,
+   "lon": -70.026,
+   "temps": "2026-12-23T15:57:04.809000+00:00",
+   "gravite": 4.9,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u837",
@@ -146,438 +194,354 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u7y7",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,2",
-   "resume": "229 km au sud-est de Hihifo, Tonga",
-   "lat": -17.2391,
-   "lon": -172.1082,
-   "temps": "2026-12-22T20:21:08.767000+00:00",
-   "gravite": 5.2,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7y1",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "152 km au ouest-sud-ouest de Santa Genoveva de Docordó, Colombia",
-   "lat": 3.902,
-   "lon": -78.6952,
-   "temps": "2026-12-22T19:55:01.062000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7xj",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,4",
-   "resume": "120 km au sud de Akureyri, Iceland",
-   "lat": 64.6137,
-   "lon": -17.7905,
-   "temps": "2026-12-22T17:43:31.332000+00:00",
-   "gravite": 5.4,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7x8",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "Carlsberg Ridge",
-   "lat": -1.3491,
-   "lon": 67.6018,
-   "temps": "2026-12-22T16:37:59.594000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7x6",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "2 km au ouest-nord-ouest de Agrón, Spain",
-   "lat": 37.0406,
-   "lon": -3.8537,
-   "temps": "2026-12-22T16:32:35.699000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -12.5,
-   "lon": -148.6,
+   "lat": -13.6,
+   "lon": -149.0,
    "temps": "2026-12-22T06:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=3&eventtype=TC",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104329",
-   "cat": "catastrophe",
-   "titre": "Inondation — Democratic Republic of Congo",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -4.4557,
-   "lon": 15.2291,
-   "temps": "2026-12-20T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104328",
-   "cat": "catastrophe",
-   "titre": "Inondation — Italie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 44.3996,
-   "lon": 11.2476,
-   "temps": "2026-12-17T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104328&episodeid=5&eventtype=FL",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=4&eventtype=TC",
    "source": "GDACS"
   }
  ],
  "news": [
   {
    "cat": "International",
-   "titre": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+   "titre": "ONU: la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
    "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
-   "temps": "2026-12-23T15:09:36+00:00"
+   "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+   "temps": "2026-12-23T20:38:25+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "El Niño au Pérou : 54 morts dans une nouvelle coulée de boue dans les Andes - Libération",
+   "source": "Libération",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWFRxUVZudXRKdDU3SFdZY2tKU1I3NThiY1ctbjc1UlFQdkhQSVpROTFybzUya3NTaHVITW4zdjE5LWpHbFp0ZFVZV29wNkdOeENHbGt2UTRySndYaUplRHBqcVFsTFo5bm9VUElNSmJ5Rjg5dzkxZDMzOGdzSl9oRkhtdlNrWFhjVFA0WjNYR3lrNnBMWm1hWWlCQlVNQWZlb0FiV1pOMmdxQ3UwN0xEM2RlUmhfQnJXOUNhbGhsQ05iRTAzR2VnSERvRmpLajZLQlJPYkdGNnc4Sm1jbTgydmF2eW1YOE5KOGltVjk1VUs?oc=5",
+   "temps": "2026-12-23T20:12:57+00:00"
   },
   {
    "cat": "International",
-   "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
-   "temps": "2026-12-23T15:07:53+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Sahel, l’UE tente de “reprendre pied”, sans la France",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/geopolitique-au-sahel-l-ue-tente-de-reprendre-pied-sans-la-france_297705",
-   "temps": "2026-12-23T15:01:15+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Au Sahel, l’UE tente de “reprendre pied”, sans la France - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDV4LVZ6bzZLbTBTdFBLT0dBUnd2QTV0YjFqVm1iOTk4ZnpPSnU0M3NCNmN1N3lHcnBFQmRrNmRUaWtTVkc1Wm11RmFiQXNOVDVhWDVDRmJDOG90VUFRTmg1dVlYR19XVDZvSVZRREd6QVVLd25wVU5aU01hMHBFLWZ4VVBGWV9YUlFNZlNCanlXSlVFTmhFdHQwRG9vbHl0WE9TNnZZbEJYNWtscnotWUJSQlBjemNONVE?oc=5",
-   "temps": "2026-12-23T15:01:15+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante",
+   "titre": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/23/au-nigeria-la-campagne-pour-l-election-presidentielle-prend-une-tournure-sanglante_6824885_3212.html",
-   "temps": "2026-12-23T15:00:07+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Diplomatie. L'Union européenne et Israël s'accordent sur une « feuille de route » pour renouer leur coopération - Le Dauphiné Libéré",
-   "source": "Le Dauphiné Libéré",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQV9ncXQ1MzBfSXdXdF8zbGhGQ3h5WWo4Mm5WamI5OER5TXBpdTBucGx2bm1BSEotOXFKNlQ3SkoxYU1SMm9RcXhlRTdESDlCTkV6UTJGWm5YTThNZ2FGbzRUWXdqTGFWRC0zMDhjSzZjOVE0a2JjTmtuNjVYdUFKc1hKQ1JrLWlwcnJkTm84X3VsSTl4OW1mVklwamJSb0pLeUdwMHpBWk13R3czZ0FQOTEzUFBFdEZrb0F6WG5xSkFpVTdYVTBzTlpFTVVGdF9VZFYwcTZ4QTZYMWc?oc=5",
-   "temps": "2026-12-23T14:58:46+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "\"Ils veulent effacer notre mémoire\" : la Russie détruit des navires du XVIIIe siècle en Ukraine",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261223-effacer-m%C3%A9moire-russie-d%C3%A9truit-navires-xviiie-siecle-ukraine-unesco-patrimoine",
-   "temps": "2026-12-23T14:56:05+00:00"
+   "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+   "temps": "2026-12-23T19:50:26+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "\"Ils veulent effacer notre mémoire\" : la Russie détruit des navires du XVIIIe siècle en Ukraine - France 24",
+   "titre": "Guerre en Ukriane: Volodymyr Zelensky promet de \"répondre par la pareille\" à toute violation de la trêve de Noël par la Russie - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPelVETW9aVFRuMHUxZTkzd0puVU9ZdUVyWDdHM2lGM0RhSGxSbzlsZ3NudlF3X3R3b0NXWGFuZGpNN21NaHc1YlNDTmFxYVN1anpkeGRGakR6R296MHdJRS12bVNYSEE0TXhwcExuVVdXU29EdkhCSlcyWFhnY1N5c21pbDVEdTFqQUF6Mm5ZV2hUU2RsOVo1R2hxNGJXQXRWd0RfUy1iai02SUxOVkk2QnhueWd2aVB1VXZaRmJUOGxKdF9XanYwRmV4ZGVtRGFId1BjS09GVFItU3l2M0JFZWV4TmxvU19IMGZIZjR3b3NEbVRjYmFHYk5iUlo4anJ6OUFuUjNJanJ5WDlnUE5NRk1fNlN1bENEQ2lkeVZ2WHk?oc=5",
+   "temps": "2026-12-23T19:38:12+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L’Union européenne et Israël arrêtent une feuille de route pour relancer leurs relations - Libnanews",
+   "source": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbTFic0lodHdoNDZrc3h1UzVha251RHdBeFhsRGJPZFpWME1pWHAzeEY1R3p6UDhEcHBxZm1UdWFFMUNOczhxdy1pZ1N6c1VuNnlDWEZuOXVmTmlPcno0Sy1KYWs2VmpBMFVtYldSaXZUMHNDd2JyU2loRHV2UGxwdjNySlFnQmY5bUZwUFM4VlpEZFlySS1oc3pCZmIwdHl3WC12STFsa0ZfQlhKMllR?oc=5",
+   "temps": "2026-12-23T19:20:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "TCHAD : la protection des enfants reste un défi majeur",
    "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTmN5dmVFU3dNZV9VQUlWZGJvdXI0QWs0XzZSTWNwNXZmUm9uU3lUcmREMnNQakY2SXgxV0ZmYU9PWHJBaVBkRk5yb1ZQYkNRQ1FrX3J4UXlKZXhkc3F4ZlFoN3BJLWNmaE5ITE5Fc0tsR2RZZ0dOZGFjd0Nod21lT3VwNXV4dy03cUVsbkJRZFl1RDIxRVptUnhoUUhUWDdvWUxQeklRZTVkSi1TRFBlN1BmY2N2bDRQczZIeTVCOEhRVHRvQzdPX0lnYlU?oc=5",
-   "temps": "2026-12-23T14:56:05+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
+   "temps": "2026-12-23T19:03:36+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi",
+   "temps": "2026-12-23T19:02:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Semaine du 24 au 30 décembre 2026",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/horoscope/semaine-du-24-au-30-decembre-2026_295386",
+   "temps": "2026-12-23T19:01:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
+   "temps": "2026-12-23T18:58:10+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+   "temps": "2026-12-23T18:50:57+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les cinq meilleurs jeux vidéo indépendants de l’année 2026",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/top-2026-les-cinq-meilleurs-jeux-video-independants-de-l-annee-2026_296454",
+   "temps": "2026-12-23T18:50:08+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky promet de \"répondre\" à toute violation de la trêve de Noël par la Russie - ladepeche.fr",
+   "source": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdjl2YXlHbVA3dmhjOWlNQUZyTl9CeEN5MW0yT09pVkZoOGFVLXN2YWU5clMzZkVmYk5GUmFvNkRrU3ZuNDJicVNWZ0NtcXl1Q2FJWHF1cUgxWGk5SzQ4MFhpSUFQOVJRYlA5ZVBRcHJLNDVjWmdzUlRlejFLa0F1QzBOZHJYYzhJS19pUURobVJoeHVzZVFHZTlnaUY0SmgtY0pGdWIwdHZzblB5SGREbzhXM1VLY3R2UThQRzVibTJHb25od0dZVGl1aHhRQ3VPZU5tWERDSmY2VlNYYklQQTRscTIxcWJVd3lILVVOS3kwMTBhal83cUt5dw?oc=5",
+   "temps": "2026-12-23T18:47:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ce qu’il faut retenir de la première rencontre entre Donald Trump et Gadi Eisenkot, le nouveau premier ministre israélien",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html",
+   "temps": "2026-12-23T18:26:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
+   "temps": "2026-12-23T18:23:53+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Nigeria : la justice confirme le rejet de la candidature de l'opposant Abubakar à la présidentielle - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONjBCYjEwLUhOekF6NktvVUNSNm1DdzN4U2xhRmltTHR1dE5iU2x3TU9Hc2FwNEtxaXF4Q1N4eVNoZDVHWGVHUGwxSWRuYnlVNGFOM2Y3dmVCNGFfdGk3MWJmbEhDZXFjUndHa28tWlludXVsbGx3T2dMalA4bEJVclFMcGFtS0pzVHdCTXVlSFJvdERyTExlYk81QWp4WFM4dmwtZHFtU0gzR0o2TDk0cm00bVluYktEbzhfR1E3SUlMbXN6ZlhQMXUwaG9JazFVNnMyM1VSNkRyQXBFMWtNNmtBNk9QYkxUM3loTGhDVEJPQQ?oc=5",
+   "temps": "2026-12-23T18:23:51+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Malawi : les mines artisanales, nouvel espoir de l'économie",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
+   "temps": "2026-12-23T18:23:27+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "De Berlin à Amsterdam, des “séances de larmes” contre la masculinité toxique",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1",
+   "temps": "2026-12-23T18:21:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Bangladesh, Sheikh Hasina, ex-première ministre condamnée à mort par contumace, prévoit de faire son retour samedi",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html",
+   "temps": "2026-12-23T18:09:43+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Grèce, le procès du « Predatorgate » se poursuit et fragilise encore le gouvernement",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/en-grece-le-proces-du-predatorgate-se-poursuit-et-fragilise-encore-le-gouvernement_6824910_3210.html",
+   "temps": "2026-12-23T17:55:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre",
+   "temps": "2026-12-23T17:44:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les cinq meilleurs films avec Clint Eastwood (à revoir au coin du feu)",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/stories/cinema-les-cinq-meilleurs-films-avec-clint-eastwood-a-revoir-au-coin-du-feu_297703",
+   "temps": "2026-12-23T17:40:13+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
+   "temps": "2026-12-23T17:39:55+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Aux États-Unis, la météo perturbe les transports la veille des fêtes de Noël",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-aux-%C3%A9tats-unis-la-m%C3%A9t%C3%A9o-perturbe-les-transports-la-veille-des-f%C3%AAtes-de-no%C3%ABl",
+   "temps": "2026-12-23T17:31:53+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "\"Les États-Unis franchissent une ligne rouge\": la Chine, l'Europe et le Japon s'opposent à Washington et à sa nouvelle offensive sur les semi-conducteurs - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPNFA3MG9ZQXhDM0JwT28xekFyMjJSdlU0M2dXZ0ttXzlXQmV0ZTJYcjNNdkR4TXdhb2ZsenJGNkVVMVVwT2ZZcTd0Vm1BRjJNMGxfYlBfYmZRZ3BlRm5nNWlLSFlBZ1dKX01OQnF1RWQ5T1luQ2ZSdFVveVJ1aWV4N0lYUVU1Sk92RllhNlA3Y2l4Wk5sNDV0QmcwUFROd2hhRzZHQzB1dmNXc1M4OVVqQ2lsbTNnZDYzc2U2dDlmbDZiRWlXanBDYTBialdaNHZBaVhoRjUtZ2xSNzVkU213YnUxREpqcmpmRHdhVFl4WnZFemhQQWZzWjhRRzdTNmZFejN3MkRUYTRpcG5hTVVkZDYtZnV0MHNxd0NaTzJpN0VmSEhxaWlnaU5xV1ZNMTNnVkNkUkRR?oc=5",
+   "temps": "2026-12-23T17:27:17+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Inde, les mineurs paient le prix fort de l'essor du charbon",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail",
+   "temps": "2026-12-23T17:22:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Après la rencontre Trump-Eisenkot, Washington optimiste sur la relance du dialogue entre la Syrie et Israël",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261223-apr%C3%A8s-la-rencontre-trump-eisenkot-washington-optimiste-sur-la-relance-du-dialogue-entre-la-syrie-et-isra%C3%ABl",
+   "temps": "2026-12-23T17:18:41+00:00"
   },
   {
    "cat": "Moyen-Orient",
-   "titre": "Génocide à Gaza : l’Espagne boycotte l’Eurovision 2027 à cause de la présence d'Israël - L'Humanité",
-   "source": "L'Humanité",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVF9EWHhVYzlnWEkzSURBYUFVRzFGYUtscEdweXFJd3l1bnNoQ1RZRXE3NmZzeEQ0YWpQM0JJcWR1Z2R4WFBPY1F3TFBoYXNZVHQ2MWxDai1tOUp3cDJrTWlRM0NMa2gya2VaZ010SU5VVHR3eTdaaVJmS0JnY1BrMXNkVjAzMkNtdC1TVC1Pem1fMmNRbDV6NGdDLVVTZzZ0dVpTb0dxcUZsNzdVci0xYVQtZWtJTHdOQ3RDTVdidHBtd094WTdZSTZYZjR6MTE4VXBzbVJLTDI?oc=5",
-   "temps": "2026-12-23T14:52:54+00:00"
+   "titre": "VRAI OU FAUX. Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYU94Xy0zaWdReGNHUjdDMkd3X0RQbm5QcTJIWGdzckhUUkVPaGxxaGdmYlQxR1QzNzZMUzd3dDlOWC1KTWJ4Nl95ekMyWTUwRWNVei1mUncwTFB5Q09RTldZZXUtWU42TW9Wd2RFVWhTMGhQOVVVSTNMZkMwcDVRWXplNVFsWklDZ3lhclExSS1YbW5FLWxwalFiWG9wZWVtWVA4eUE1LTlNcHBKdy1BTnl1VkhuWGFqZWRscUxTVHhBY2xEcnpiOHN4ZXRwa21CWEZhT1otQVJndktzT0tzNlRZRVlxZDdkZlpLd21IQQ?oc=5",
+   "temps": "2026-12-23T17:16:58+00:00"
   },
   {
    "cat": "International",
-   "titre": "Espagne : sur quoi le PP et Vox se sont mis d'accord ?",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-sur-quoi-le-pp-et-vox-se-sont-mis-d-accord",
-   "temps": "2026-12-23T14:52:01+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "À Jérusalem, des étudiants israéliens se rasent le crâne en soutien à un camarade palestinien",
+   "titre": "La Corée du sud poursuit sa décentralisation à marche forcée",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/video/video-a-jerusalem-des-etudiants-israeliens-se-rasent-le-crane-en-soutien-a-un-camarade-palestinien_297704",
-   "temps": "2026-12-23T14:50:11+00:00"
+   "url": "https://www.courrierinternational.com/article/politique-la-coree-du-sud-poursuit-sa-decentralisation-a-marche-forcee_297708",
+   "temps": "2026-12-23T17:13:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html",
+   "temps": "2026-12-23T17:05:23+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Fissures sur les maisons : Andeville demande à l'État de reconnaître la sécheresse 2026 comme catastrophe naturelle - Oise Hebdo",
+   "source": "Oise Hebdo",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2lPY05jaDg1clNLMVRORmRmNGowd0E0ZHY1RDVYNnpQZGx5aHppWlpqUkJpWVhlajJrcXVIc1JWMWQzSFlUeldpSUwxNF9tN0Fad3Q5d2JURE1MSUpZcmJFU1g1bzRCZU1lSk5fa3NMaEhXcHI1WmhibjV0d2ZIRHdxM3NfOW04b09vZ3lkWmZhSkpMYnRRUV8yNW5YTVBNUWR4cmJPZTlWWEt4bUgzaXF6WkhkZ1VoLUtheEo1ZndKUEZh?oc=5",
+   "temps": "2026-12-23T17:02:46+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Juge qui se récuse, avocats poursuivis pour corruption : l’affaire Kemi Seba s’enlise en Afrique du Sud",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html",
+   "temps": "2026-12-23T17:00:14+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "La Caraïbe serait piégée dans un bras de fer entre la Chine et les États-Unis - Outre-mer La 1ère",
+   "source": "Outre-mer La 1ère",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZE1FX1VHdVRaWEtFTkwtMDFZU3F5aFdVR0tHUDRWTi1ERDlrY0kxUWRZVjNsSVoxZXFaa0N6OWhqWmt3a1IycWFHbVRkWjZ6YmplY194N01GRWNNLWhOQ0xwT2hOME1oX0p1S1pLdDZWbEt0cG1xbVNmZVJqY1NXTFZITUlXM1JzaGIwbDk2Z3lhNEl6aEYyUXpZYjE3c2FNNW9BRmx2Z2pPT3dyZW1tNGd4Y2dyZ2gtX3UxMm01UEgxajdKRUxGbXR3?oc=5",
+   "temps": "2026-12-23T17:00:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Espagne : la conservatrice Alvarez de Toledo élue présidente du Congrès",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
+   "temps": "2026-12-23T16:59:54+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sénégal : Battling Siki, premier Africain champion du monde de boxe",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-battling-siki-premier-africain-champion-du-monde-de-boxe",
+   "temps": "2026-12-23T16:59:19+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Au Paraguay, 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
+   "temps": "2026-12-23T16:54:37+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "DÉCRYPTAGE. Sécheresse 2025 et maisons fissurées : pourquoi Auch est refusée pour la première fois en catastrophe naturelle malgré des dégâts provoqués par le retrait-gonflement des sols - ladepeche.fr",
+   "source": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQbTZpY2RYcmswbjQyWncydU5lZUthSTB0aEtEUEVqYkkwUXczWVNOVDk1OVJ0ejlfdHBmb05nWWZmcmZxYU1FMklWX0hVd2s4YVFJakQwLXJNWUJ4VlFqTmZURFZobGZBeEVKQTJ4ZU9vbVJIeGhyRWN4enplZ3ZvRkVyTEdUNFpUbVhrRTRNaG1tTEU1dEVjd1BWUnZWOWJnZlB1bVh4RXNLNUFwcUxYemtYMThRa04zU0d3M1dsTE5JbnJuaDJJdjJrWHhFVzdpTGg3Z256cGlLSUNkT2NvZ0FEeW9QU2ZPclYxeGlqNmo5V2NoUld0aHUtM3pXOU5GX1FnMjkwazhDdTAwcEtsdHl5Z3R1dW5abEFndktkN09nR28?oc=5",
+   "temps": "2026-12-23T16:48:00+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Relations Sahel-Europe. \"Nous, on nous multiplie par zéro\" : les Etats de l'AES dénoncent le \"mépris\" de l'Union européenne - africaradio.com",
+   "source": "africaradio.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlY5MDg1NlNyTGFuNVExWktfME5qQUNib2lBSW1BRFEwYnpZNjIwMl9Jek05U0tvVFZQZ01Ja3BwWi1keWs5OWVHZ0dfVjdMcHpEYkUwdERfQTkxVTE5OGRoYUlaRUMtMlF3azRpT0JhUjJON1BobTBZYUtEWXJuTHBNa05xS21Mb0NiTHBuSU05WWdXMXdxeU1oOEJhVjFPa3lyU2F6SGt5NHgwQjA2TVc5UnVrcW5GVm1VOE45ZVhjeFlaeV9EenY3Y3hjMlhIM3A4cU45aDMzVTVHMHY5bW9zckxpZDAzV0JMaGxzWUdSQQ?oc=5",
+   "temps": "2026-12-23T16:42:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Horsch Leeb 9.280 FD : L’offensive de la fertilisation en Amérique du Sud - FARM Connexion",
+   "source": "FARM Connexion",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmoyOHd1cjNKLUdBT0J1ekZjUGI1WC1CYnRCcFZDSkNaOFkzQWRlTzFhbWlxd09NYXRYZVdFdzRCRGluVGRzR1FaVnh3SWRtQXhUaTAxZUJGNTdMbVM2ci1mVU16azNMVXAyVjFOU0xidzNXeVFvdjVET3hneXJVQ3A0TXY0N3dHTTkyYUVpWHJNenFJdktMLVZOck4yM190aHZGZTA4bFU3Sm5HM3gwcnZMQQ?oc=5",
+   "temps": "2026-12-23T16:41:45+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "SpaceX se rapproche des fusées entièrement réutilisables",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables",
+   "temps": "2026-12-23T16:40:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "À Rio de Janeiro, les contrôles à l’entrée des plages font polémique",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/bresil-a-rio-de-janeiro-les-controles-a-l-entree-des-plages-font-polemique_297709",
+   "temps": "2026-12-23T16:38:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’UE et Israël s’accordent sur une feuille de route pour relancer leur coopération",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/l-ue-et-israel-s-accordent-sur-une-feuille-de-route-pour-relancer-leur-cooperation_6824901_6325529.html",
+   "temps": "2026-12-23T16:34:48+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Iran : un an après le soulèvement populaire, la répression s’intensifie - UN News",
+   "source": "UN News",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pd0NpZkJjcGQxZzlpWFVVYWJIMGNkX0hpbktYZFJUR1ZvYzJFaVdJUlkwREVOSHRaYnFEUVIwWTBIUXRQTW8wZ0NFYkduV0hpUlp4NmR0UQ?oc=5",
+   "temps": "2026-12-23T16:31:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+   "temps": "2026-12-23T16:24:36+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "EN DIRECT, guerre en Ukraine : à Kiev, les bombardements de la nuit ont fait quatre morts - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQRzZ3OHY3X3Rvb1hubzNfX2xSUzVGUmN1NHFIXzl1VEh2UGdvaFo2ek5DN29aYkZRS08wZ0otYjBnbm5sbl9waU4yUlhHWWlUdTJVeEEweW9vOWtJSVlyY0Q5Z0tDUmRRcm9OeWJaeFRDNHR3c2ZxXzZVMFVKckZWS1pBODFEWWViUFZXVTBRbkRZbTQtbkJlNUg3MWFORG1leXVTN0hiUnVDTkdUTG1LMGluZWdSWEt1cnB2RWFMb2Y0ZXk5YmIyQzItdEdvSDhCSm50N0FQSFNmUlZFdEJvS0JmdVd3Nm1TXzJ1MFlmUmJ1Nkd6LTQta3dBYVlrYmhueTNHWDY0SWdwQTBCYXZNUEhOUkNZRVRldUR2eFctTk5sOHdwQkhMZm9SMFBBYWR3UWNpcFFkUQ?oc=5",
-   "temps": "2026-12-23T14:50:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Peluche qui parle, robot : l'IA gagne les rayons de jouets en Chine",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-peluche-qui-parle-robot-l-ia-gagne-les-rayons-de-jouets-en-chine",
-   "temps": "2026-12-23T14:49:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Clint Eastwood : les relations du cinéaste avec la France",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-les-relations-du-cin%C3%A9aste-avec-la-france",
-   "temps": "2026-12-23T14:47:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Guerre en Ukraine : de nouvelles alertes retentissent à Kiev, frappée par la Russie",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-de-nouvelles-alertes-retentissent-%C3%A0-kiev-frapp%C3%A9e-par-la-russie",
-   "temps": "2026-12-23T14:45:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261223-france-laurent-nu%C3%B1ez-demande-aux-pr%C3%A9fets-de-renforcer-la-s%C3%A9curit%C3%A9-pendant-les-f%C3%AAtes",
-   "temps": "2026-12-23T14:44:52+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Chine, une année record pour la livraison de colis : “Un nouveau cap a été franchi”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/le-chiffre-du-jour-en-chine-une-annee-record-pour-la-livraison-de-colis-un-nouveau-cap-a-ete-franchi_297706",
-   "temps": "2026-12-23T14:30:10+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "En Chine, une année record pour la livraison de colis : “Un nouveau cap a été franchi” - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa0FqWmc1VmlsaXNMSFJRN3pKUHNSbFBzQ1NVanFRR0V0T19uUFpaWFRfNzAzQ1ZTWng5VlRET2VqLWRJMi14ejV1WGJ0QklrMTdOYlNObVRYN3ZHWHZVd0U5cHFhWXl1X1YtSzdxSEplUmIwX29ET3U1T0FPUFd2NjNIMzl1b1k3RGhnTjM4S2lHR01DY3FsMl9qMnZYbmpZX3NfODM0dE5ZU290SVZRek1uZ21GV3pCdXhFbHFWMGh1Zm5VODZWN19sWXdwZ1JGN0o2aXNGVnNHM3dvU1VSV25aRDYwOEk4?oc=5",
-   "temps": "2026-12-23T14:30:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’Espagne va boycotter l’Eurovision pour la deuxième année consécutive, annonce la télévision publique",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/23/l-espagne-va-boycotter-l-eurovision-pour-la-deuxieme-annee-consecutive-annonce-la-television-publique_6824881_3246.html",
-   "temps": "2026-12-23T14:28:24+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Arabie saoudite : mais où est passé Mohammed ben Salmane ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/politique-arabie-saoudite-mais-ou-est-passe-mohammed-ben-salmane_297699",
-   "temps": "2026-12-23T14:21:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ukraine : un ballet qui raconte l'histoire de \"Carol of the Bells\" se prépare pour Noël",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-ukraine-un-ballet-qui-raconte-l-histoire-de-carol-of-the-bells-se-pr%C3%A9pare-pour-no%C3%ABl",
-   "temps": "2026-12-23T14:14:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En politique comme au cinéma, Clint Eastwood ne suivait que sa propre ligne",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/disparition-en-politique-comme-au-cinema-clint-eastwood-ne-suivait-que-sa-propre-ligne_297696",
-   "temps": "2026-12-23T14:12:35+00:00"
-  },
-  {
-   "cat": "Conflits",
-   "titre": "Deux morts dans une frappe américaine contre un bateau soupçonné de trafic de drogue - Le Devoir",
-   "source": "Le Devoir",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZXbENacExjaHJmeHZHZWxOTnUtZlZvSGN6c3p2WFJkTEFsTFJCMW9waXFGYV9KUFliZzFOVjhpXzV1VnNCaXVFLVlGOXc3dHYtdnFXQldERkx3Ujhfa2VSNEhFOHhEbzNxMGlpVkxJRHJSRGhOeWtpV2p6b1R0SENucWp4RkhnX25OUDNWdXdrbFB3T05udWlOWDRBR0I1a0pmMFVjOVdKRnY3aTBJ?oc=5",
-   "temps": "2026-12-23T14:10:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Ville de Paris met à l’abri près de 200 jeunes personnes migrantes",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/23/la-ville-de-paris-met-a-l-abri-pres-de-200-jeunes-personnes-migrantes_6824880_3224.html",
-   "temps": "2026-12-23T14:08:35+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Espagne : première session du Parlement nouvellement élu",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-premi%C3%A8re-session-du-parlement-nouvellement-%C3%A9lu",
-   "temps": "2026-12-23T14:07:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Clint Eastwood : le géant de Hollywood est mort à 96 ans",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-le-g%C3%A9ant-de-hollywood-est-mort-%C3%A0-96-ans",
-   "temps": "2026-12-23T14:04:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ebola : le Kenya annonce la fin de la première épidémie du virus sur son sol",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/afrique/20261223-ebola-kenya-annonce-fin-premi%C3%A8re-%C3%A9pid%C3%A9mie-virus-sol",
-   "temps": "2026-12-23T13:57:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Philippines: l'ancien humoriste Vicente Sotto confirmé vice-président après la destitution de Sara Duterte",
-   "source": "REUTERS - Noel Celis",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-philippines-l-ancien-humoriste-vicente-sotto-confirm%C3%A9-vice-pr%C3%A9sident-apr%C3%A8s-la-destitution-de-sara-duterte",
-   "temps": "2026-12-23T13:51:49+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Impôts et cotisations des entreprises : la France est 2ème de l'Union européenne, avec 25,2 % de la richesse créée prélevée - JeChange",
-   "source": "JeChange",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVjRZN3hVbDJZZk50Z3B3VlQ2S2U0eVQ2M0sxaTZEYW9rYTc3UmFRS1JmSktwVGVNcUY1YS10YnViQnVmaUNvZWVnalJaWDJEOTZnUGpDVG9IeXlDTHJfTnM1NWt4N21BMmo4Zlo5QTdMYnVfSXZ6VHlvZTRaQUdIUTY5clM2QXVDYUJNYkVqcjZnNjdoc0JvczVjWTdGTElKLWh3aDBVQzg3RVBvM0NRVkJNeEgxUDllV1dfeHJucnlBZw?oc=5",
-   "temps": "2026-12-23T13:31:00+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Trois cas de coronavirus en Chine, dont un mortel : faut-il craindre une nouvelle pandémie ? - Le Point",
-   "source": "Le Point",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmNWS0twU2lwRjYwa3o4QnBOUl9XZlZqUGNsYWItemFSUUVUSm15dHh1VDBUbmJYbmExQXBDZ2hOeTVaMV9xSjA3cmY2Y28tdE91TXc0Y3BaZWJ6MUo2ZUxFemd3SHhMeTNFZThxWGlPSkhxeHJsQmNZZlkzd2o5YUhrcVBkb2o4U3hQSjJnWXJOUzVTWkZpazYxOVNKdnU3UWl4VHVheXIybnNkVFl0WTNiRlBvQQ?oc=5",
-   "temps": "2026-12-23T13:30:00+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "La viande de chien interdite en Corée du Sud dès février 2027 - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzMxc05vUWRDbDZLTHVId2NwWHlpcGR1WUM5T0t6XzhRQVdGVi1LZkx5bmZPMEZGTGlQMUdWMUZiUmpFcUgzbEJzTTFHUEg5WXIwRlVjc2MwNVEweWxHZ0ZaQW51Z2tpQmVRajYydUVUZnVSSHgwM1IzOU1mbldXS1lrWkNoeUNtQjd0S3o2T1dfRHIxbU9rMm1aRDRUekxHWEpGWm9rTHE2SkIzMDF4dFV5OHRhUW9kNmM5N1JlSQ?oc=5",
-   "temps": "2026-12-23T13:27:50+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Afghanistan: des frappes pakistanaises font plusieurs morts dans la province de Paktika",
-   "source": "REUTERS - Stringer",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-afghanistan-des-frappes-pakistanaises-font-plusieurs-morts-dans-la-province-de-paktika",
-   "temps": "2026-12-23T13:20:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En images : du cow-boy solitaire à l'antihéros légendaire, Clint Eastwood en huit rôles clés",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire",
-   "temps": "2026-12-23T13:17:24+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
-   "temps": "2026-12-23T13:00:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "« Donald Trump pensait voir sa puissance consacrée au sommet du G20, mais l’heure est venue de son déclin »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/23/donald-trump-pensait-voir-sa-puissance-consacree-au-sommet-du-g20-mais-l-heure-est-venue-de-son-declin_6824874_3232.html",
-   "temps": "2026-12-23T13:00:02+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Guatemala, le difficile retour des migrants expulsés des Etats-Unis",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/23/au-guatemala-le-difficile-retour-des-migrants-expulses-des-etats-unis_6824875_3210.html",
-   "temps": "2026-12-23T13:00:01+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Soudan : près de 380 000 personnes déplacées par l’escalade du conflit au Nil Bleu - UN News",
-   "source": "UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WbmlNWmJ2WGZpdjF3em4ySl9VTzF0MUxvb09fd1RzMTJjSmpUVG5nbXVTZEVweTd4c19vaTZNdDNSQkpER0JxOHZSeEpaUjVpTkZYWkdLOA?oc=5",
-   "temps": "2026-12-23T12:53:43+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Brexit : ces chiffres qui montrent que l'Europe souffre aussi - Les Echos",
-   "source": "Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1A2bThBTWIwNFFpUjhBYTkxbkpnU3FCMnY4dzhOdFJJM1hVc1Q1NElNMk85bWNCd3BsRVFFMXRuY1F6cXFPbkx4OHN2VUhIVFJLM2N2ZkFQNDRtNk1pcjZmUE9Dbm1DLW9obWFTRWtEQS1DT0l3cUNta3ZaZGwwMEh1VUFHcXJVTEZveXdocGtKUGZMYWR6bENEOGFlN3JtMm56VlV3?oc=5",
-   "temps": "2026-12-23T12:52:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pourquoi le Bangladesh plonge-t-il de nouveau dans une spirale de violences politiques?",
-   "source": "AP - Rajesh Kumar Singh",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-pourquoi-le-bangladesh-plonge-t-il-de-nouveau-dans-une-spirale-de-violences-politiques",
-   "temps": "2026-12-23T12:51:55+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-   "temps": "2026-12-23T12:30:11+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "En Chine, trois cas de coronavirus MERS et de nombreuses zones d'ombre - L'Express",
-   "source": "L'Express",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOFc4blF2RzhFTXZkX1oxWDNvVFJfblFVb3Y1MFZsMTAwbnlqeFpiWHBLMEluNnZpY1BLTnZueDBqWExQRm1yYWNRME5vVVBfc01WUktNYmJYczk3emUyQXBaaWJ1d28zUnk0MGUydnFlVzJEOEhORHZZNEd6bjAxZ3V6Q1JUUUQ1SG5HOE9DcGdUcUpDR0gxQlU0Si0zaGxMQW9JVTE5OFBDMXBNVjd0YXJjTElDeE9xUThRWG1GaW1xSW9nUXVJMEdfSmhRbVZD?oc=5",
-   "temps": "2026-12-23T12:28:33+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Des hommes armés tuent 25 personnes dans le nord du Nigeria - franceinfo",
+   "titre": "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande - franceinfo",
    "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXdqcTlxZnZyZW12SEFoZHJpazd5NVdET0ZuU0ZYOWRnYnU3WnhNci1DM1ZNVFhoZjRncGlDS3ZIX3lNZmpiWEhuVUNEcFp0LWlLNzhBeE9PWmNFM0hmRkxOd1E4ckJDNUYwTFZhbkRVS1p2RU5HdnktMVhUVlJDek1GX091N3VIQmRoQ3kweXJjNVltSFVxajJLcXVEdTV1TjZFem8yaGpWWVR6TzNzM01tTldYcUFGWTM0ag?oc=5",
-   "temps": "2026-12-23T12:22:27+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSU0tXzI3T3ZHOV8yLTNrSUZ2ejhaeTFGUlIyZDI1VnQxOHRDN2dKRHlneXhKQnd5RDdnaV9uMFZpRU5MclhZWVllVWowbTJHVHNMT2s0c05aWHY0M3U1T1dBM0xzVktsUVFiNHJDRnQ1NE1tV3RSd2NPLVYzWHBCRHJ1dEJHY3N5QkU0MEtIRGcxSlRndUtFS3pDQkNOWldtQ0hsQVA4d1JYY1Nuc3JEUkowd0k0UmtmT254aXBQRVUtb0tQMm1yeE9sZ0c3ODJ4OU14dU5LdDBRSUVuSUo4bm13QXhtSnA2Q056X3ctTFhIMVZ2RXFtU0t1aUoySWtwellkMVNJN3pzem1tMXNNMmxJZEdCTDI2Um1aTzBQSFdDU3NtUGJ4ZE5CVTdjbjZKZWt1bG9oUEo3MHhOZHlqeA?oc=5",
+   "temps": "2026-12-23T16:22:51+00:00"
   },
   {
    "cat": "International",
-   "titre": "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
+   "titre": "La Russie renforce sa présence à Mochtchny, île stratégique du golfe de Finlande",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/geopolitique-la-russie-renforce-sa-presence-a-mochtchny-ile-strategique-du-golfe-de-finlande_297698",
+   "temps": "2026-12-23T16:19:04+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Alliance des États du Sahel : les dirigeants réunis à Ouagadougou pour définir leurs priorités - Atlasinfo",
+   "source": "Atlasinfo",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1J1QW42ckpOalNwWkZXSkNCeDBoLWQ2RVN5UFA5RFV5ajBTRmx3NlJKeWUyOXZnNnRPSGRraVJxbmhfT1VRbndtM1hBdlRvOEQxRk5EZnhUOU1yZDhFM2lJRm9pUm5vcVJzTU1DUmlrZXhaNDhfbXpCc1pDcVhydmlXREY0aU1Kb3VuTFRTRzVVSDRkTC1TOGRodDFkSXNiX3A4azd1bjRQQWtLNm9JWXVocw?oc=5",
+   "temps": "2026-12-23T16:16:45+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
-   "temps": "2026-12-23T12:05:36+00:00"
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html",
+   "temps": "2026-12-23T16:07:47+00:00"
   },
   {
    "cat": "International",
-   "titre": "J’ai rencontré Clint Eastwood, il avait la sagesse d’une vie bien remplie",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/hommage-j-ai-rencontre-clint-eastwood-il-avait-la-sagesse-d-une-vie-bien-remplie_297598",
-   "temps": "2026-12-23T12:05:13+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Le point sur les trois cas de coronavirus MERS découverts en Chine - Regards protestants",
-   "source": "Regards protestants",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbk5Ja3JXak5EcjRDRFNNVXBWUkY0bENpMDJrSUJGMWNqaTY3X2JLYkhJeHBXTTNFcmtuVGRyYnFQcHVyQms1aWZEWmpjSl9jQUVkUjQtRk5UX0RsSmlHWFVseGxIdVA1Unk4MUZXYXlwbVMwOGhIclJhYm00OGhjc192dl9vSGFCRlhTRlp2U2JkUDdVcC1yLXV4NDJvbnJzeDRtUkt3RHRjcDZyaTYzblV2V3lEZw?oc=5",
-   "temps": "2026-12-23T12:02:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Gaza: 43 Palestiniens évacués lors de la visite de Jean-Noël Barrot à Kerem Shalom",
-   "source": "REUTERS - Amir Cohen",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261223-gaza-43-palestiniens-%C3%A9vacu%C3%A9s-lors-de-la-visite-de-jean-no%C3%ABl-barrot-%C3%A0-kerem-shalom",
-   "temps": "2026-12-23T11:53:30+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Russie envisage d’élever le tarif d’accès à l’Internet étranger",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/societe-la-russie-envisage-d-elever-le-tarif-d-acces-a-l-internet-etranger_297284",
-   "temps": "2026-12-23T11:51:12+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sheikh Hasina, menacée de pendaison au Bangladesh, va-t-elle vraiment oser rentrer ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/politique-sheikh-hasina-menacee-de-pendaison-au-bangladesh-va-t-elle-vraiment-oser-rentrer_297597",
-   "temps": "2026-12-23T11:45:06+00:00"
+   "titre": "Pérou : au moins 34 morts dans une nouvelle coulée de boue dans les Andes",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-p%C3%A9rou-au-moins-34-morts-dans-une-nouvelle-coul%C3%A9e-de-boue-dans-les-andes",
+   "temps": "2026-12-23T16:03:06+00:00"
   }
  ],
  "avertissements": []
