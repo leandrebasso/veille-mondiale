@@ -1,41 +1,53 @@
 {
- "updated_at": "2026-12-22T21:38:50+00:00",
+ "updated_at": "2026-12-23T01:42:57+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Guerre en Ukraine : la Russie célèbre son « amitié indéfectible » avec la Corée du Nord en inaugurant une statue à Koursk - Le Parisien",
+   "titre": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-22T21:38:50+00:00",
+   "temps": "2026-12-23T01:42:57+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMnRFS3luRThmWFRyc3psX3NuSzViOUFoU1hHWW1xN3hVcVdUSE94OWp1QkRiUGxLWUdiVmtTblhKMEFKVGg2VlYtaEc4RUJMOXVVR0NxN25lVVZHeDViaThYSlI5MExSc1FMMl9wblhINUNPd0hDNmlOc04xc0czZi1razZuSjFlZEUyR0gzUUtXNEU2X0pWOWo5VmM2ZThxX3RvU01vM3E2OTUyRlhMemxibk1qY2s2UE5JNGY0S3lLeDl0TnR1SElUUjlOa183T0VFUlBlY192SEVTQ19VLTBzWjJiRElEc2l0Ry1PVnVfNElpQXEyczVWYTZ3U0VNNnBuQUJaWXpPWTY2b3F5aWJNVFpZQmdyUTJnOXd4U0hlQmc?oc=5",
-   "source": "Le Parisien"
+   "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+   "titre": "Ukraine en direct : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia - France 24",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 42.8,
-   "lon": 12.5,
-   "temps": "2026-12-22T21:38:50+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-23T01:42:57+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWxCZ3lsR01yYVc2eVlmdHBZTHprWE9tMjd4b0VfMnlPcW0yT2hsSkJDUURYMzh0MUZIYUZwTURTZ0VLQzh2NXgxcjlxWlVmeWVyNG5VRF9sdHlySVQ2TWhFR1J1dVQ4LTFvdTdsYUd6XzlVWkxiekRONFZSak5yTmJ4b1Y0T1JIWkd0dVNjQzA3M1RVeGMzWm9XdzgzUFEtVnRXN2RjX3E5aElTZEg3SU83a1UwUkhTNlhCXy1KQ0VYYm5KNU5sNTYwUnZ3YlZ5ajU0?oc=5",
+   "source": "France 24"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
+   "titre": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-22T21:38:50+00:00",
+   "lat": 21.5,
+   "lon": -79.5,
+   "temps": "2026-12-23T01:42:57+00:00",
    "gravite": 1,
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
-   "source": "France 24"
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise",
+   "source": "RFI"
+  },
+  {
+   "id": "politique-3",
+   "cat": "politique",
+   "titre": "L'Iran accuse les États-Unis d'être à l'origine d'une rare frappe de drone en Irak - Noovo Info",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 39.5,
+   "lon": -98.4,
+   "temps": "2026-12-23T01:42:57+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2JhcmF4ZC1GclZURTBPU3pDbjd6WklJTXh1SFpEdlJyUW92UkRHdGlOWlR4cmZhMTJVbjlGMnozSjZXNWZfNWZUQ2FBNlZnSjZHaWVXNjB4Q2w3cHlhazNzWEFyWFRKTXFqazk3Y0ltSDFneF8tYzJwR0xDMXRnRk1iMWU5cldGRkNhS0FkVXJBVXZyMjkzcTZ4TS0tOVUxUmdWOG1wLTBFUkVFUVpoYXFBVDMxdHl5a0NKZFQ4WWN2RWpLcms5cERDY1Rmc1VWc3RPb0VTZzlyNThfSmhyMVowS2VyaW1mZ0xz?oc=5",
+   "source": "Noovo Info"
   },
   {
    "id": "usgs-us7000u7y7",
@@ -134,6 +146,18 @@
    "source": "USGS"
   },
   {
+   "id": "gdacs-1001357",
+   "cat": "catastrophe",
+   "titre": "Cyclone tropical — Polynésie française",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": -11.6,
+   "lon": -148.0,
+   "temps": "2026-12-22T06:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=2&eventtype=TC",
+   "source": "GDACS"
+  },
+  {
    "id": "usgs-us7000u7uc",
    "cat": "seisme",
    "titre": "Séisme de magnitude 4,9",
@@ -170,25 +194,135 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u7tf",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,9",
-   "resume": "176 km au sud-est de Vilyuchinsk, Russia",
-   "lat": 51.8132,
-   "lon": 160.2466,
-   "temps": "2026-12-22T01:16:19.029000+00:00",
-   "gravite": 4.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
-   "source": "USGS"
+   "id": "gdacs-1104329",
+   "cat": "catastrophe",
+   "titre": "Inondation — Democratic Republic of Congo",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": -4.4557,
+   "lon": 15.2291,
+   "temps": "2026-12-20T01:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL",
+   "source": "GDACS"
+  },
+  {
+   "id": "gdacs-1104328",
+   "cat": "catastrophe",
+   "titre": "Inondation — Italie",
+   "resume": "Épisode suivi par GDACS, niveau vert.",
+   "lat": 44.1132,
+   "lon": 9.96,
+   "temps": "2026-12-17T01:00:00",
+   "gravite": 1,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104328&episodeid=5&eventtype=FL",
+   "source": "GDACS"
   }
  ],
  "news": [
   {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : la Russie célèbre son « amitié indéfectible » avec la Corée du Nord en inaugurant une statue à Koursk - Le Parisien",
+   "cat": "International",
+   "titre": "Un adolescent tué et des dizaines de Palestiniens arrêtés lors de raids israéliens en Cisjordanie occupée",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/un-adolescent-tue-et-des-dizaines-de-palestiniens-arretes-lors-de-raids-israeliens-en-cisjordanie-occupee_6824668_3210.html",
+   "temps": "2026-12-23T00:39:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+   "temps": "2026-12-23T00:07:19+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html",
+   "temps": "2026-12-22T23:56:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Cisjordanie occupée, les premières décisions de Gadi Eisenkot suscitent la colère des colons",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261222-en-cisjordanie-occup%C3%A9e-les-premi%C3%A8res-d%C3%A9cisions-de-gadi-eisenkot-suscitent-la-col%C3%A8re-des-colons",
+   "temps": "2026-12-22T23:43:05+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "« L’archipel sera pris pour cible » : la Corée du Nord menace le Japon après le renforcement de ses capacités militaires - Le Parisien",
    "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMnRFS3luRThmWFRyc3psX3NuSzViOUFoU1hHWW1xN3hVcVdUSE94OWp1QkRiUGxLWUdiVmtTblhKMEFKVGg2VlYtaEc4RUJMOXVVR0NxN25lVVZHeDViaThYSlI5MExSc1FMMl9wblhINUNPd0hDNmlOc04xc0czZi1razZuSjFlZEUyR0gzUUtXNEU2X0pWOWo5VmM2ZThxX3RvU01vM3E2OTUyRlhMemxibk1qY2s2UE5JNGY0S3lLeDl0TnR1SElUUjlOa183T0VFUlBlY192SEVTQ19VLTBzWjJiRElEc2l0Ry1PVnVfNElpQXEyczVWYTZ3U0VNNnBuQUJaWXpPWTY2b3F5aWJNVFpZQmdyUTJnOXd4U0hlQmc?oc=5",
-   "temps": "2026-12-22T21:30:10+00:00"
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcWttQldKMDQwekYtMnlOSzNvdUJyTkRfM09BYzB1dUZQQ21fcDJwTDBzVVdfMjlxSC02Um9yTkNSVVhuNENTSFZOWEJOMEZVWUtzRy1iam0wQ1hURkdaQnhmaE90N293Um8wV1g0QUxoTFgxc0k2OHo1SWpkeHE4VUZqOHdSeFl6UHplaEVWNjByZHpZR3RyRG9EcjRpN0dCVndlMk5DLXBDMGZsX09HcXdTaDd0Z25RTHltUFVZSmw3MlJtNlV5Q0VNSFBmRkx0TkZZYUcxUGR2R00yVkVwbGRPb0hDRDJ5ODE0ajdZZTJxT0VpZC1ndHdhYTNxRXpoZHpKMGx2ZDdCZWRaTHRGVkFsbHo3dEd0dnZNR0t3cm8?oc=5",
+   "temps": "2026-12-22T23:24:37+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Grèce, le scandale de l’espionnage illégal fait chanceler le gouvernement de Kyriakos Mitsotakis",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261222-en-gr%C3%A8ce-le-scandale-de-l-espionnage-ill%C3%A9gal-fait-chanceler-le-gouvernement-de-kyriakos-mitsotakis",
+   "temps": "2026-12-22T23:18:48+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ukraine en direct : bombardements russes meurtriers à quelques heures de la trêve de Noël",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
+   "temps": "2026-12-22T23:16:15+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine en direct : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWxCZ3lsR01yYVc2eVlmdHBZTHprWE9tMjd4b0VfMnlPcW0yT2hsSkJDUURYMzh0MUZIYUZwTURTZ0VLQzh2NXgxcjlxWlVmeWVyNG5VRF9sdHlySVQ2TWhFR1J1dVQ4LTFvdTdsYUd6XzlVWkxiekRONFZSak5yTmJ4b1Y0T1JIWkd0dVNjQzA3M1RVeGMzWm9XdzgzUFEtVnRXN2RjX3E5aElTZEg3SU83a1UwUkhTNlhCXy1KQ0VYYm5KNU5sNTYwUnZ3YlZ5ajU0?oc=5",
+   "temps": "2026-12-22T23:16:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La Moldavie accueille de plus en plus de Transnistriens qui fuient la crise économique",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261222-en-transnistrie-la-crise-%C3%A9conomique-pousse-les-habitants-%C3%A0-travailler-en-moldavie",
+   "temps": "2026-12-22T23:15:36+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "La Corée du Nord menace le Japon après le renforcement «imprudent» de ses capacités militaires - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYUttelJoVVRaemp2THJfTnJKc2g2aHM2WjFGQ1FGNTdVVlBGYjFCTkFBWmdQMHFhX2UtSDhoaFFNR2F0R2dicE9pVmdUN19FTU54YkgxbGVSb0JyR3V3M3FISkJiSHphOUpuUnQ4dXpxeVRDNjRkZmlEZS1GVGhVV2d3Y3JleUpucng4OTZOY0xFVW5JeVZQb0E3QTBtamt6RXR3X2lyTEtqRTFqRUFDTzBHQmJ5U2pnQ0MtWk1rYzdQY1REZnVIdWVxRTVEdWljV0IwbDJ3?oc=5",
+   "temps": "2026-12-22T22:36:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+   "temps": "2026-12-22T22:27:51+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise",
+   "temps": "2026-12-22T22:26:07+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Pérou: au moins 23 morts dans une nouvelle coulée de boue, la deuxième meurtrière en une semaine - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVjc3VXJRNG81eXZqUVlteld0NlNDSjNqaC02ODRPUmViQ3dPckZOWXlMMFA0V2MyNFhoQ2tLUWVBc2dTQmFiWWdOak90eU1rTi0td1ZZWWwxNmR3alBDZjM0ZHNta2NhdDRVaUIwSHZod3JLd3dPYzlXVnZLa1F4cG92TmxDWFRlZ3hiZmRSZkptVnE2YlEyT09iU281NDV4UXFRNVd1Y2lOVWJzZHNycWNGWVcta29ibllMeTg2cFgwSTJpeVQ3cmNfM1NIWEdSb2RMUlJrOTVPa3pFNnE1SGxpSnlobHN1eTlQYjBsMDc2RklrYnhiNzhLTQ?oc=5",
+   "temps": "2026-12-22T22:21:36+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+   "temps": "2026-12-22T21:51:59+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Cosmétiques : l’Union européenne va restreindre certains microplastiques dans nos gels douche et shampooings dès 2027 - Purepeople",
+   "source": "Purepeople",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNM0luUEx6YUZjeG1iTGk4NG9iN1c5SEhvV2hqeWNuanpmZG50U3VJTVpleDUzUGpMLTBpTzJPelZldzlVSnZ4WkwwOHlJNEZOeXRTOHJJNXpfeE9OQ0s1ZFhMeHZpSFdtUlRVSXhldC1uUi1TN1VnZ0tIZi0wWmNvR0l3LVZDbWdMeThCVTZoTTRYNHd2MmV4N211U2lLTmp3TmJmX3F3RHB3MzQzZkJfU3VPdm5iRGhicGJxNl83YWdmUV84aFU0cV82VHpNbTVSd2I3dFpzT2ExS0JVTlRuT0hDa3k4V19SSzZBNVlhM1g?oc=5",
+   "temps": "2026-12-22T21:47:00+00:00"
   },
   {
    "cat": "Amériques",
@@ -198,18 +332,11 @@
    "temps": "2026-12-22T21:25:07+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky annonce avoir discuté avec Donald Trump avant les trêves de fin d'année - ladepeche.fr",
-   "source": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNmx0cmJFYXJTTlhFdFJCSTNfNml3U0drS3JKUlhsSDNxUUlJZnBvREk1YTI0QTlTcy0xQ19RQTFDeVFOMDU5OTdLQXdVcnNVVEVQUl8wVEs0Ym4xMHhCTS1Fc2szcW51MXE4Zk1FQ2NOcU0yYWliaU1ZYzBqbTdFbmdWMzJDLVl3RXdOOGMwSDhzOGRLRUhoOHJZQXlHWXY5ZDhhYlNlNFJmeUJfUWotR2NYREdzMUN6MklMLXc3Q2daMEFEUUg3T3F4Y2tzNHpzc3AtbllUV2QtUXRqRGNOcWlKckNHUUNrSTFtY3pJenpLazZENTkxNzZtRWxQODV4S3Nz?oc=5",
-   "temps": "2026-12-22T21:18:00+00:00"
-  },
-  {
    "cat": "International",
-   "titre": "Serbie: le maire de Belgrade à son tour interpellé pour suspicion de corruption",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261222-serbie-le-maire-de-belgrade-%C3%A0-son-tour-interpell%C3%A9-pour-suspicion-de-corruption",
-   "temps": "2026-12-22T21:14:28+00:00"
+   "titre": "Sénégal : un accord avec le FMI salué par le président Faye et critiqué par l'opposant Sonko",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko",
+   "temps": "2026-12-22T21:23:46+00:00"
   },
   {
    "cat": "International",
@@ -226,13 +353,6 @@
    "temps": "2026-12-22T20:55:29+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : six morts dans des frappes russes sur Zaporijjia - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWY0Q0lFLU9ZcWNUMTJ5OGFRb2lhWklvYUNwOEg5T0VGUUlCY3JZY2FSMUZ0M1F0Tm5OVG9XOUp1UExLelFPb05IWGpnTmtVOU03Y29vNlZ5V2w5XzRRd2FmaC1oV1RrUW5SYjBqNkYyaHl1MFV5NXBVRFRtUXR2ajE4cGszbWtINkt4SnZmM0k2c2owTktkRXd6YVBQYVI5SWVxNHZ0VU5nY2RfMWRqZ25rNA?oc=5",
-   "temps": "2026-12-22T20:51:58+00:00"
-  },
-  {
    "cat": "Amériques",
    "titre": "L'année 2026 en Amérique latine : nouveau cycle économique et persistance des confrontations politiques - IRIS - Institut de relations internationales et stratégiques",
    "source": "IRIS - Institut de relations internationales et stratégiques",
@@ -240,11 +360,18 @@
    "temps": "2026-12-22T20:45:59+00:00"
   },
   {
-   "cat": "Afrique",
-   "titre": "L’ONU prévoit une famine dans trois zones du Soudan du Sud d’ici mars 2027 - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTR2bTUyTndsM29ZUDk5eERKSndpMjgxNFJYbVdpQ0E5RlN1RjNjdjV3VHZQYlBtMDJGX193bUdhX2hBd2xsbno2NUlKMXNrWGxydmdxdDgwQy1ud3ptamdqT0VHMVBXTXpQWmJXNlVYemF5d3VfT29yN2dNNEZicy1yT2ZZanJ6OEYySnhSSUJXLVlBMzNRZGZWUHQtUEM1TmI2akVPa1JaeEttdjBBQW9LOGU5STBVVGc?oc=5",
-   "temps": "2026-12-22T20:39:15+00:00"
+   "cat": "Ukraine",
+   "titre": "Cette statue d’un soldat nord-coréen inaugurée en Russie en dit long sur leur alliance contre l’Ukraine - Le HuffPost",
+   "source": "Le HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeW1xSlU5cmFuNmJXdnJCNWRyclh5VXdTYmVZdHhzdDQzc3dhQ3YwMTdob1FBeXlhNkNfYW1NTzJDZlMtU1RRdTdKWEtGSGFwYzkxSHRfa0xjRXJVVXZXdWZxSDZtSkpBelFGS3FUaWdOM2VPOTJvdm9kQ1U0ZFNmODRtOER0cmM4MS0yMmk1cDI2d0FCelQ2ZGFpNzlVczd2eFdaaDNjLUdENjEzOU90dzI0Q1RhMTc0N1ZsTkowZUE4Nm10YVpmU0NJa2pwcGJSTlFIMVVaSk91di1RRnNtbnVUdTRkcjRIcFZkOWd5ZVJ2UWEwYjdCYmVfVQ?oc=5",
+   "temps": "2026-12-22T20:45:08+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine: six morts dans des frappes russes sur Zaporijjia - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQWw4NUFPM3gxRm1QM1kyWHVPaDJmYmJrWVNhb3dybWc3VHhrcmRZZWItQXp3VDBVNFBkc0FSZXRqQTJiN2trYk9wX010a2JrX0xrYlJVT0Y5SGRISUtiZmp1cWFGYUF3c2lIaGlkSzVRNEVoNEZkSERncTRiZkZzMU5SemlZc0FaZXBNbmk3VnZsQmIyNUpHODgxOUk4cmlmQ29KektzZUZIT1RadENRX0p3ZTJjTWctbE9HbVptZWVCdmN4TmRLRVc1ZndxN2xWR2djYQ?oc=5",
+   "temps": "2026-12-22T20:35:26+00:00"
   },
   {
    "cat": "Asie",
@@ -289,6 +416,20 @@
    "temps": "2026-12-22T20:07:22+00:00"
   },
   {
+   "cat": "Moyen-Orient",
+   "titre": "L’Iran, la sécurité d'Israël et la Syrie au menu des discussions entre le Premier ministre israélien Gadi Eisenkot et Donald Trump - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ1pQRVU2c2ZrOGR1aDBDSVlTcTVtdkdzLWJRdHY4WkpyM0lIMzJFRU5YZW9WZnJOQVNkdTVrbkgzNmlqV3VzcjR0VkFIaEVGWjk0RlhWbUhjLWprLUhtUGcxSjVENWs4VF9lTkVNQU1uOGM2Mk1Ra1J3OXR6akRaVzQyeFBjQmZ2Rm9LUm5tTnFkc2JKR1FxWllKT3hrclNhTW5EMDBLQUJGZDlsSXM1b0VOTTUzNGJ1S1ZMWkFaOFFPc2xOeHlUUWZONXB4OW96aTRocS1VSjRjVEo3ZlEzeDF3MUVsZG9hVEZQNW56YjhEb3JNMmNqNUJfV2ZQUUlHV2ZneDFEZzlSdXU4QWNj?oc=5",
+   "temps": "2026-12-22T20:01:00+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV3ZUaHBXZU95UUJvYkpyVEVuTm5ka3ZTODgxQ2lJdTdTN045ZHpVMjhJZHBQWUM4b2sxMktGekdJR2RodU5yLVlZTzZ2eW9PY0NPNmpRb1dNem43RkpRejI5MWVoQW9iTW1LSVFqTmtLNzVNazZGLXctOVpQelcxNThNY0JwZTQtTDJEcVJNYXFkMFhzdnZjR0I3N0paNWcxTGJUVlg4YjhVcXdkV2NpZm9xQVJRNEZMOTJoal9CMnY1LVRybi1aT2NZZXFjTThy?oc=5",
+   "temps": "2026-12-22T20:00:00+00:00"
+  },
+  {
    "cat": "International",
    "titre": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
    "source": "Le Monde",
@@ -297,14 +438,7 @@
   },
   {
    "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
-   "temps": "2026-12-22T19:55:38+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Seizième vol d'essai du Starship: nouveau pari réussi pour l'entreprise SpaceX",
+   "titre": "Seizième vol d'essai du Starship: nouveau pari réussi pour SpaceX",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex",
    "temps": "2026-12-22T19:47:40+00:00"
@@ -315,13 +449,6 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/top-2026-les-cinq-meilleurs-jeux-video-d-action-et-de-rpg-de-l-annee-en-dehors-de-gta-vi_294297",
    "temps": "2026-12-22T19:43:13+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Netanyahu aurait ordonné à Tsahal de se préparer à attaquer l’Iran sans les US ; Zamir aurait fait échouer le plan - The Times of Israël",
-   "source": "The Times of Israël",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY2E0amZxVGdNT0d2Skp1RDUtNW9pbDFfODdCTXFmU2I5djdPaVZFV052V3VuWC1LTUdIYnUxaG03QkEwRXY4NkQ5MDRYTUhzX1lSTlQwb1BxR2FtWEdvUGNLMzc1V0RHV1ZSUTBKVTYtQlFZckY3R3RhR2Z4RFQ4LV9lby1jaFdzc3hNUW9lSXN4d1FtWUJIYTVBeE1qelZCc2pOWmE1VERtQVZtVTBFbi02QmhJT29PWXlveEVCOVBrOFFmRl9EclIwdHpnbWVjS1pZSDIzeV9Fa25rNXFQSTJJdWxISjB4c2pYSA?oc=5",
-   "temps": "2026-12-22T19:37:49+00:00"
   },
   {
    "cat": "International",
@@ -345,6 +472,13 @@
    "temps": "2026-12-22T19:09:31+00:00"
   },
   {
+   "cat": "Moyen-Orient",
+   "titre": "Netanyahu aurait ordonné à Tsahal de se préparer à attaquer l’Iran sans les US ; Zamir aurait fait échouer le plan - The Times of Israël",
+   "source": "The Times of Israël",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY2E0amZxVGdNT0d2Skp1RDUtNW9pbDFfODdCTXFmU2I5djdPaVZFV052V3VuWC1LTUdIYnUxaG03QkEwRXY4NkQ5MDRYTUhzX1lSTlQwb1BxR2FtWEdvUGNLMzc1V0RHV1ZSUTBKVTYtQlFZckY3R3RhR2Z4RFQ4LV9lby1jaFdzc3hNUW9lSXN4d1FtWUJIYTVBeE1qelZCc2pOWmE1VERtQVZtVTBFbi02QmhJT29PWXlveEVCOVBrOFFmRl9EclIwdHpnbWVjS1pZSDIzeV9Fa25rNXFQSTJJdWxISjB4c2pYSA?oc=5",
+   "temps": "2026-12-22T19:09:00+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Au Grand-Bornand, dans “le cœur battant du phénomène biathlon”",
    "source": "Courrier international",
@@ -357,13 +491,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
    "temps": "2026-12-22T18:59:59+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Slovénie: l'adoption d'une loi excluant des associations de la vie politique fait craindre une dérive autoritaire",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261222-slov%C3%A9nie-l-adoption-d-une-loi-excluant-des-associations-de-la-vie-politique-fait-craindre-une-d%C3%A9rive-autoritaire",
-   "temps": "2026-12-22T18:58:22+00:00"
   },
   {
    "cat": "International",
@@ -384,14 +511,7 @@
    "titre": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html",
-   "temps": "2026-12-22T18:30:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Russie: le détournement satirique d'un site administratif, pour demander... à se faire fusiller",
-   "source": "AP",
-   "url": "https://www.rfi.fr/fr/europe/20261222-russie-le-d%C3%A9tournement-satirique-d-un-site-administratif-pour-demander-%C3%A0-se-faire-fusiller",
-   "temps": "2026-12-22T18:26:13+00:00"
+   "temps": "2026-12-22T18:30:07+00:00"
   },
   {
    "cat": "International",
@@ -415,6 +535,13 @@
    "temps": "2026-12-22T18:16:36+00:00"
   },
   {
+   "cat": "Moyen-Orient",
+   "titre": "L'Iran accuse les États-Unis d'être à l'origine d'une rare frappe de drone en Irak - Noovo Info",
+   "source": "Noovo Info",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2JhcmF4ZC1GclZURTBPU3pDbjd6WklJTXh1SFpEdlJyUW92UkRHdGlOWlR4cmZhMTJVbjlGMnozSjZXNWZfNWZUQ2FBNlZnSjZHaWVXNjB4Q2w3cHlhazNzWEFyWFRKTXFqazk3Y0ltSDFneF8tYzJwR0xDMXRnRk1iMWU5cldGRkNhS0FkVXJBVXZyMjkzcTZ4TS0tOVUxUmdWOG1wLTBFUkVFUVpoYXFBVDMxdHl5a0NKZFQ4WWN2RWpLcms5cERDY1Rmc1VWc3RPb0VTZzlyNThfSmhyMVowS2VyaW1mZ0xz?oc=5",
+   "temps": "2026-12-22T18:13:37+00:00"
+  },
+  {
    "cat": "International",
    "titre": "La Namibie menacée par une nouvelle crise de l'eau",
    "source": "France 24",
@@ -423,105 +550,11 @@
   },
   {
    "cat": "International",
-   "titre": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions, sur fond de tensions accrues entre les deux Etats",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html",
-   "temps": "2026-12-22T18:06:17+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Le laptop twee, un nouveau genre entre nostalgie des années 2000 et fatigue numérique",
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280",
    "temps": "2026-12-22T18:00:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
-   "temps": "2026-12-22T18:00:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
-   "temps": "2026-12-22T17:38:50+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
-   "temps": "2026-12-22T17:31:45+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "L’Union européenne annonce le versement de 9,82 milliards d’euros à l’Ukraine - سانا",
-   "source": "سانا",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mMVhTVm9kWkRpeEYtXzNfbzdOdmJKU1BkX2p0TWlpWjRnZU9kWkdnMzYxLXRFV3ZfeVkyMThJc1ViQ0xhZUtCbVlrNTg0aW1Tb1Uw?oc=5",
-   "temps": "2026-12-22T17:28:54+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Le Nigeria ferme partiellement sa frontière face à l'afflux de nomades arabes chassés du Niger - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOHJsdlZfUkNaLVdjbkM1cmxQVWdYeWdDTWh2bGRMaktVLUJ2WkQwd01CZ1lWaE5IcEFYRW1NY3FWYnF2VjBBZ1pJd0dIdWZpS0lLb1RVYkZPSDZaWXoxcXI5anZtVHRKclRXZktEUDZSd1VTZjVYd2RJbVBHVWVLYXB5U2tpd0dYcFVEN2VfM3FBTWNud1A4M2FaVnJvc0pUUFZVN3dFOEJwUkZZbkRaQ3JZTHFWWnVtQnlEWmM4d1llX0hoY2VXQ2dMSWt1ZDVUMXBNRWM3SQ?oc=5",
-   "temps": "2026-12-22T17:26:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pollution du Mapocho au Chili: «Le système politique est très permissif en matière environnementale»",
-   "source": "REUTERS - Pablo Sanhueza",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-pollution-du-mapocho-au-chili-le-syst%C3%A8me-politique-est-tr%C3%A8s-permissif-en-mati%C3%A8re-environnementale",
-   "temps": "2026-12-22T17:24:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Japon, Rakuten en pleine crise après une gigantesque fuite de données",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/economie-au-japon-rakuten-en-pleine-crise-apres-une-gigantesque-fuite-de-donnees_297279",
-   "temps": "2026-12-22T17:21:02+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
-   "temps": "2026-12-22T17:13:58+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Soudan du Sud : au moins 25 personnes « ont été immédiatement tuées » dans des affrontements communautaires - Sud Ouest",
-   "source": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblYwdFFEU3FtdG00TW9nVHJ3OU9EZU5PM2RPOU82UU9uSkdHMFVRNE5XOW9uMkxYLUVocnpOVzVtaTV4b3Fya1dUeFZMOWQxcDZDZW5HLWx4V0ZCZFZZbkU0Q24zTjM3UkZQRFBxV2hQWlh6a05lem95NzBnNWwtdThUdzl4dWNLdWZoNnIwdGlSTVZfeGlyc1FmdVIzRGFKc0N6WlRLTExHUnR6czdWcHVmU05yY2dpZ2kzWHZvM3FiZ0lxSDZGMndTZko5V0x5RlkxaWw2N1E0aDd2SWs1aEFYQXJ2UUU?oc=5",
-   "temps": "2026-12-22T17:11:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L'AFD au pouvoir en Saxe-Anhalt, un laboratoire pour l'extrême-droite ?",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261222-l-afd-au-pouvoir-en-saxe-anhalt-un-laboratoire-pour-l-extr%C3%AAme-droite",
-   "temps": "2026-12-22T17:07:59+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
-   "temps": "2026-12-22T16:59:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Non, Israël ne s'apprête pas à interdire le christianisme",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/moyen-orient/20261222-non-isra%C3%ABl-ne-s-appr%C3%AAte-pas-%C3%A0-interdire-le-christianisme",
-   "temps": "2026-12-22T16:50:46+00:00"
   }
  ],
- "avertissements": [
-  "GDACS",
-  "NASA EONET"
- ]
+ "avertissements": []
 }
