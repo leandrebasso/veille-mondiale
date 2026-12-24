@@ -1,40 +1,40 @@
 {
- "updated_at": "2026-12-23T20:45:29+00:00",
+ "updated_at": "2026-12-24T00:53:28+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
+   "titre": "Guerre en Ukraine : SpaceX reconnaît avoir limité l’accès à Starlink mais assouplit ses restrictions - Le Parisien",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-23T20:45:29+00:00",
+   "temps": "2026-12-24T00:53:28+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNY28zQXMyVzlZdFVSdE9xNEc4enNlWUFGeFVlQ3QtZlBFTzJHcjJjam0yWm9peDZzS1NWbDU3eUM0Sk0wZnNGaHBWaXlQTFlOZy1CR25majY3MDlRS0FqOVM3c3c0Yl9iYW15QUNHeVVjTTVQOEg3Y09qVTNlVW5NOEpTOGFUZk05WkFMMy1nRVBIdFNEdzlhQ0xYSWhUNExrRF94ZFRzNl8xUEsxN09PNEl6N19vX0JqdXFkMWdPX3RMOThuWGsycW5ZQXlTMlp5Y3RxM3VTSU1QVV9YS0k5RVpYREMzYklaVlNEOW1uMDJpNjJKQ295VlBoTE1Oc1FLMkphY21PaGZXampMUnBOMlNXSnhsdw?oc=5",
+   "source": "Le Parisien"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Guerre en Ukriane: Volodymyr Zelensky promet de \"répondre par la pareille\" à toute violation de la trêve de Noël par la Russie - BFM",
+   "titre": "Cisjordanie occupée: à Taybeh, les chrétiens dans la peur d'une nouvelle attaque de colons",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 60.0,
-   "lon": 90.0,
-   "temps": "2026-12-23T20:45:29+00:00",
+   "lat": 31.2,
+   "lon": 36.8,
+   "temps": "2026-12-24T00:53:28+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPelVETW9aVFRuMHUxZTkzd0puVU9ZdUVyWDdHM2lGM0RhSGxSbzlsZ3NudlF3X3R3b0NXWGFuZGpNN21NaHc1YlNDTmFxYVN1anpkeGRGakR6R296MHdJRS12bVNYSEE0TXhwcExuVVdXU29EdkhCSlcyWFhnY1N5c21pbDVEdTFqQUF6Mm5ZV2hUU2RsOVo1R2hxNGJXQXRWd0RfUy1iai02SUxOVkk2QnhueWd2aVB1VXZaRmJUOGxKdF9XanYwRmV4ZGVtRGFId1BjS09GVFItU3l2M0JFZWV4TmxvU19IMGZIZjR3b3NEbVRjYmFHYk5iUlo4anJ6OUFuUjNJanJ5WDlnUE5NRk1fNlN1bENEQ2lkeVZ2WHk?oc=5",
-   "source": "BFM"
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261223-cisjordanie-occup%C3%A9e-%C3%A0-taybeh-les-chr%C3%A9tiens-dans-la-peur-d-une-nouvelle-attaque-de-colons",
+   "source": "RFI"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Nigeria : la justice confirme le rejet de la candidature de l'opposant Abubakar à la présidentielle - France 24",
+   "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé - France 24",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 46.6,
    "lon": 2.4,
-   "temps": "2026-12-23T20:45:29+00:00",
+   "temps": "2026-12-24T00:53:28+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONjBCYjEwLUhOekF6NktvVUNSNm1DdzN4U2xhRmltTHR1dE5iU2x3TU9Hc2FwNEtxaXF4Q1N4eVNoZDVHWGVHUGwxSWRuYnlVNGFOM2Y3dmVCNGFfdGk3MWJmbEhDZXFjUndHa28tWlludXVsbGx3T2dMalA4bEJVclFMcGFtS0pzVHdCTXVlSFJvdERyTExlYk81QWp4WFM4dmwtZHFtU0gzR0o2TDk0cm00bVluYktEbzhfR1E3SUlMbXN6ZlhQMXUwaG9JazFVNnMyM1VSNkRyQXBFMWtNNmtBNk9QYkxUM3loTGhDVEJPQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjFRS2JLMW9FU3ZGU3hmN0otTTlMSjBoeVRJOFJHOFRORFRfSWtLV0ZRNUJJTDdxX19vaEVSZWFDRGhvNHBsOGtNZUxxRjVsRTk3YkZIcWVuSXhtaTFuLWRPMkdwOVhGeDMzdlZZQWY5Rm9MbUR0QXRTdy04elBKODNLSkdIdlFfRXg5a01TcmQ5WnRzR29GQUpTMWZoVkwzUjJ6enhZU2FQTWJPOGNBck1pLUQ2Smc?oc=5",
    "source": "France 24"
   },
   {
@@ -44,34 +44,46 @@
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 39.5,
    "lon": -98.4,
-   "temps": "2026-12-23T20:45:29+00:00",
+   "temps": "2026-12-24T00:53:28+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPNFA3MG9ZQXhDM0JwT28xekFyMjJSdlU0M2dXZ0ttXzlXQmV0ZTJYcjNNdkR4TXdhb2ZsenJGNkVVMVVwT2ZZcTd0Vm1BRjJNMGxfYlBfYmZRZ3BlRm5nNWlLSFlBZ1dKX01OQnF1RWQ5T1luQ2ZSdFVveVJ1aWV4N0lYUVU1Sk92RllhNlA3Y2l4Wk5sNDV0QmcwUFROd2hhRzZHQzB1dmNXc1M4OVVqQ2lsbTNnZDYzc2U2dDlmbDZiRWlXanBDYTBialdaNHZBaVhoRjUtZ2xSNzVkU213YnUxREpqcmpmRHdhVFl4WnZFemhQQWZzWjhRRzdTNmZFejN3MkRUYTRpcG5hTVVkZDYtZnV0MHNxd0NaTzJpN0VmSEhxaWlnaU5xV1ZNMTNnVkNkUkRR?oc=5",
    "source": "BFM"
   },
   {
-   "id": "politique-4",
-   "cat": "politique",
-   "titre": "Iran : un an après le soulèvement populaire, la répression s’intensifie - UN News",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 32.4,
-   "lon": 53.7,
-   "temps": "2026-12-23T20:45:29+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pd0NpZkJjcGQxZzlpWFVVYWJIMGNkX0hpbktYZFJUR1ZvYzJFaVdJUlkwREVOSHRaYnFEUVIwWTBIUXRQTW8wZ0NFYkduV0hpUlp4NmR0UQ?oc=5",
-   "source": "UN News"
+   "id": "usgs-us7000u87h",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "27 km au nord-nord-ouest de Port-Olry, Vanuatu",
+   "lat": -14.8093,
+   "lon": 166.9776,
+   "temps": "2026-12-23T22:20:51.743000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
+   "source": "USGS"
   },
   {
-   "id": "politique-5",
-   "cat": "politique",
-   "titre": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 21.9,
-   "lon": 95.9,
-   "temps": "2026-12-23T20:45:29+00:00",
-   "gravite": 1,
-   "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html",
-   "source": "Le Monde"
+   "id": "usgs-us7000u87a",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "Kermadec Islands, New Zealand",
+   "lat": -30.1158,
+   "lon": -178.4153,
+   "temps": "2026-12-23T21:58:43.595000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u85u",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,1",
+   "resume": "124 km au sud de Kokopo, Papua New Guinea",
+   "lat": -5.4651,
+   "lon": 152.2608,
+   "temps": "2026-12-23T20:12:15.246000+00:00",
+   "gravite": 5.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u83r",
@@ -170,30 +182,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u804",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "7 km au sud-est de El Cacao, Panama",
-   "lat": 7.406,
-   "lon": -80.3572,
-   "temps": "2026-12-23T00:45:13.918000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u7zv",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "62 km au nord-ouest de Abra Pampa, Argentina",
-   "lat": -22.3661,
-   "lon": -66.1691,
-   "temps": "2026-12-23T00:05:05.160000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
@@ -208,8 +196,148 @@
  ],
  "news": [
   {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : SpaceX reconnaît avoir limité l’accès à Starlink mais assouplit ses restrictions - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNY28zQXMyVzlZdFVSdE9xNEc4enNlWUFGeFVlQ3QtZlBFTzJHcjJjam0yWm9peDZzS1NWbDU3eUM0Sk0wZnNGaHBWaXlQTFlOZy1CR25majY3MDlRS0FqOVM3c3c0Yl9iYW15QUNHeVVjTTVQOEg3Y09qVTNlVW5NOEpTOGFUZk05WkFMMy1nRVBIdFNEdzlhQ0xYSWhUNExrRF94ZFRzNl8xUEsxN09PNEl6N19vX0JqdXFkMWdPX3RMOThuWGsycW5ZQXlTMlp5Y3RxM3VTSU1QVV9YS0k5RVpYREMzYklaVlNEOW1uMDJpNjJKQ295VlBoTE1Oc1FLMkphY21PaGZXampMUnBOMlNXSnhsdw?oc=5",
+   "temps": "2026-12-24T00:49:00+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : des Thaïlandais sont «volontairement» partis combattre en Russie, affirme Bangkok - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX1FWaGdlZDlNUk9XOEZfb0tZaDFpaHdIR3ZfSW5jbHV2T2RtSmp5MjlaN2ttQ194WmwxR2JPdGtNTG5lYmd6eEtQSUpvTXhBc0ViY0NVODZ3enp2d0VDLWxxeG5ZdDhLTlJLTzJxbnppb3N1QmtPM3pMYUpXN0NPVXU4eUFfdG5wVk9CUEVBcDYtZ0dwOVQ4U1JJQm5lWll4NjFERDdieVVVckhQVE9MWlBBVVdQWVpvaUhFV3pLVEV1Ujg0c2hlTXpYdThRT2MybjRGWmwxZ3dBQ28?oc=5",
+   "temps": "2026-12-24T00:45:14+00:00"
+  },
+  {
    "cat": "International",
-   "titre": "ONU: la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+   "titre": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe",
+   "temps": "2026-12-24T00:24:15+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
+   "temps": "2026-12-23T23:50:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cisjordanie occupée: à Taybeh, les chrétiens dans la peur d'une nouvelle attaque de colons",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261223-cisjordanie-occup%C3%A9e-%C3%A0-taybeh-les-chr%C3%A9tiens-dans-la-peur-d-une-nouvelle-attaque-de-colons",
+   "temps": "2026-12-23T23:10:02+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+   "temps": "2026-12-23T22:42:56+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjFRS2JLMW9FU3ZGU3hmN0otTTlMSjBoeVRJOFJHOFRORFRfSWtLV0ZRNUJJTDdxX19vaEVSZWFDRGhvNHBsOGtNZUxxRjVsRTk3YkZIcWVuSXhtaTFuLWRPMkdwOVhGeDMzdlZZQWY5Rm9MbUR0QXRTdy04elBKODNLSkdIdlFfRXg5a01TcmQ5WnRzR29GQUpTMWZoVkwzUjJ6enhZU2FQTWJPOGNBck1pLUQ2Smc?oc=5",
+   "temps": "2026-12-23T22:42:56+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+   "temps": "2026-12-23T22:29:57+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMGZrYWVtRFpndU1nekx2X29iWmZDOEJBZ0dhVXRfdkhsS0ZkSjYyT3FQQ21wUDFnal82d29EYVVsaGxsZ3BTX1RoOU5xaU9aenZLTlA3RmtqQWxKSU5VZC1qalV2TmxzY0ZOWE0zeS1GVUdyZ3N0dHJHR3pwZTU4bjBPVXpNVDJiNVlMb3FXWFhvVkR5NVZQdkJGaFZ1TVBqTUFRR3lfRnFac2tsMGlDYl9PT3dVeGVVbXJ4eHV5cHdyOGxNcy1vUzcwS1huZnMyRFNFZ19LU084MUpZczIycGxybWQ2VnljQXl0Y0hsWGhXMndSWTc2ZTJHQU9nVHFLWVpJ?oc=5",
+   "temps": "2026-12-23T22:29:15+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Des produits incontournables des repas de Noël menacés par le changement climatique",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/environnement/20261223-des-produits-incontournables-des-repas-de-no%C3%ABl-menac%C3%A9s-par-le-changement-climatique",
+   "temps": "2026-12-23T22:21:16+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+   "temps": "2026-12-23T22:07:51+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc29peTQ2b2NFWnZmTnhYcHR1VGhmWDNxVFNLNHVGNFFFZm9RUC1jQnlWMHRMTWdVNmE1cjR4bTNDcWwxQXJWS1BBVnF1dmJET1FfdFd0djlWc2dHdDRMdVlEV1p5Szg3WkhwWWF0OUY0bmsxWkZxZ0YzWFFNWnJ6dnQ4R0dqUHJsZnhuaU1YNzg2dURxbWtCTDhkSzd1S2lKOEFwMGZuaTFDd0tlUEtnWml5SG8td2swNDhTdTI1QkhkWWFVUXd6QXJaU3RvQXNlSlBIVWw2V0lEVTNiVW82NE5WNzB6WHNTcjJvc1czNA?oc=5",
+   "temps": "2026-12-23T22:07:51+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+   "temps": "2026-12-23T21:44:19+00:00"
+  },
+  {
+   "cat": "Conflits",
+   "titre": "Guerre en Ukraine : SpaceX reconnaît avoir limité certaines connexions militaires - Le Figaro",
+   "source": "Le Figaro",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmItVERWQllaSnVUMFdzQW1pb2dNd2NsSFpBd0hUeDEwRzRoZnNJWlBfWmprN1dMMkc5YWktNFpLV2JGQ3UwV29PbjEtUlA1WXMyOEV6VkU1M2dvYThMX3Z1aUZOa1lKdUJJd1VsV1BmWnl3QkVKMENMWnlWTDFoNkN3eXlmUVA4OF9jXzZ2QWJLRWFueHRVVXl0OWNZdWNYUDdlWHQ1ektid1BrVC1VdU5nVVNEX29ObE5hYXRJZnpBS1F5?oc=5",
+   "temps": "2026-12-23T21:39:20+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Droits de douane : la trêve entre la Chine et les États-Unis prolongée jusqu’au 10 juillet - Sud Ouest",
+   "source": "Sud Ouest",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbGZma0hYWW1qVWZWVHQ3WTRjSEJuTkh1S0lXemFpLXR2TzM3Zi1LaURYaHZRSVNFX2RkR255TFlzVVBVaUUyUmlSRmk2ejF6YXVuMkI0MDJjdmZpWGdQVklPbUpKWjVmbTA0YlE3aUpNNFNoQUZuMGpxV1N5WnhRank1WkV3SE5rYVl2Sl94OHoydkg2dmdINEc0RUtqdERhLW4wSFdzNnhlX2ZoTXd0N1B5b2xpZUlDVjB3YUJFVkxyNkdCUV9QVlJPSzlPeHdEdzZ0UVR0S0VqTWwwSUJGQWM1RjRFbWNFWm1tdlJzSU1rMlJXY1E?oc=5",
+   "temps": "2026-12-23T21:14:55+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+   "source": "via REUTERS - Mark Schiefelbein",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+   "temps": "2026-12-23T21:13:04+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027 - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOVhFMk5TbndiNmpGanJDU1VxemhZbW10QnpqTE5HRFpsdEtKWnNXY3FKOW1FRExVb3NMWExtdVZGMHlDbFl1QWJKaWJySmxxLUl2dWhvOVUwM2lwc2NwS3Fpd2VCVy1tV2NpdTNJRExQb1g3eXZkLWVxTXV0QkliSHIzMlNTSmRxUE93c3BtaEdCQW9aZ2pEWGZ4RjQ3SmZ2blNNN2kxSlVLRlVIVG5ydDIwbkVjamd6TDNwaWdNLW5NNHd3N24ta25qMFMyZWUtaDRhU0tlb1lxbmZMNkFybkdkbUxpSnFVYmc?oc=5",
+   "temps": "2026-12-23T21:13:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+   "temps": "2026-12-23T21:09:35+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+   "temps": "2026-12-23T21:04:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/23/afrique-du-sud-six-morts-et-11-blesses-frappes-par-la-foudre-lors-d-un-match-de-football_6824923_3212.html",
+   "temps": "2026-12-23T20:51:36+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
    "temps": "2026-12-23T20:38:25+00:00"
@@ -220,20 +348,6 @@
    "source": "Libération",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWFRxUVZudXRKdDU3SFdZY2tKU1I3NThiY1ctbjc1UlFQdkhQSVpROTFybzUya3NTaHVITW4zdjE5LWpHbFp0ZFVZV29wNkdOeENHbGt2UTRySndYaUplRHBqcVFsTFo5bm9VUElNSmJ5Rjg5dzkxZDMzOGdzSl9oRkhtdlNrWFhjVFA0WjNYR3lrNnBMWm1hWWlCQlVNQWZlb0FiV1pOMmdxQ3UwN0xEM2RlUmhfQnJXOUNhbGhsQ05iRTAzR2VnSERvRmpLajZLQlJPYkdGNnc4Sm1jbTgydmF2eW1YOE5KOGltVjk1VUs?oc=5",
    "temps": "2026-12-23T20:12:57+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
-   "temps": "2026-12-23T19:50:26+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukriane: Volodymyr Zelensky promet de \"répondre par la pareille\" à toute violation de la trêve de Noël par la Russie - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPelVETW9aVFRuMHUxZTkzd0puVU9ZdUVyWDdHM2lGM0RhSGxSbzlsZ3NudlF3X3R3b0NXWGFuZGpNN21NaHc1YlNDTmFxYVN1anpkeGRGakR6R296MHdJRS12bVNYSEE0TXhwcExuVVdXU29EdkhCSlcyWFhnY1N5c21pbDVEdTFqQUF6Mm5ZV2hUU2RsOVo1R2hxNGJXQXRWd0RfUy1iai02SUxOVkk2QnhueWd2aVB1VXZaRmJUOGxKdF9XanYwRmV4ZGVtRGFId1BjS09GVFItU3l2M0JFZWV4TmxvU19IMGZIZjR3b3NEbVRjYmFHYk5iUlo4anJ6OUFuUjNJanJ5WDlnUE5NRk1fNlN1bENEQ2lkeVZ2WHk?oc=5",
-   "temps": "2026-12-23T19:38:12+00:00"
   },
   {
    "cat": "Europe",
@@ -283,13 +397,6 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/top-2026-les-cinq-meilleurs-jeux-video-independants-de-l-annee-2026_296454",
    "temps": "2026-12-23T18:50:08+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky promet de \"répondre\" à toute violation de la trêve de Noël par la Russie - ladepeche.fr",
-   "source": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdjl2YXlHbVA3dmhjOWlNQUZyTl9CeEN5MW0yT09pVkZoOGFVLXN2YWU5clMzZkVmYk5GUmFvNkRrU3ZuNDJicVNWZ0NtcXl1Q2FJWHF1cUgxWGk5SzQ4MFhpSUFQOVJRYlA5ZVBRcHJLNDVjWmdzUlRlejFLa0F1QzBOZHJYYzhJS19pUURobVJoeHVzZVFHZTlnaUY0SmgtY0pGdWIwdHZzblB5SGREbzhXM1VLY3R2UThQRzVibTJHb25od0dZVGl1aHhRQ3VPZU5tWERDSmY2VlNYYklQQTRscTIxcWJVd3lILVVOS3kwMTBhal83cUt5dw?oc=5",
-   "temps": "2026-12-23T18:47:28+00:00"
   },
   {
    "cat": "International",
@@ -342,13 +449,6 @@
   },
   {
    "cat": "International",
-   "titre": "Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre",
-   "temps": "2026-12-23T17:44:12+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Les cinq meilleurs films avec Clint Eastwood (à revoir au coin du feu)",
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/stories/cinema-les-cinq-meilleurs-films-avec-clint-eastwood-a-revoir-au-coin-du-feu_297703",
@@ -388,13 +488,6 @@
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261223-apr%C3%A8s-la-rencontre-trump-eisenkot-washington-optimiste-sur-la-relance-du-dialogue-entre-la-syrie-et-isra%C3%ABl",
    "temps": "2026-12-23T17:18:41+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "VRAI OU FAUX. Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYU94Xy0zaWdReGNHUjdDMkd3X0RQbm5QcTJIWGdzckhUUkVPaGxxaGdmYlQxR1QzNzZMUzd3dDlOWC1KTWJ4Nl95ekMyWTUwRWNVei1mUncwTFB5Q09RTldZZXUtWU42TW9Wd2RFVWhTMGhQOVVVSTNMZkMwcDVRWXplNVFsWklDZ3lhclExSS1YbW5FLWxwalFiWG9wZWVtWVA4eUE1LTlNcHBKdy1BTnl1VkhuWGFqZWRscUxTVHhBY2xEcnpiOHN4ZXRwa21CWEZhT1otQVJndktzT0tzNlRZRVlxZDdkZlpLd21IQQ?oc=5",
-   "temps": "2026-12-23T17:16:58+00:00"
   },
   {
    "cat": "International",
@@ -437,111 +530,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
    "temps": "2026-12-23T16:59:54+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sénégal : Battling Siki, premier Africain champion du monde de boxe",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-battling-siki-premier-africain-champion-du-monde-de-boxe",
-   "temps": "2026-12-23T16:59:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Paraguay, 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
-   "temps": "2026-12-23T16:54:37+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "DÉCRYPTAGE. Sécheresse 2025 et maisons fissurées : pourquoi Auch est refusée pour la première fois en catastrophe naturelle malgré des dégâts provoqués par le retrait-gonflement des sols - ladepeche.fr",
-   "source": "ladepeche.fr",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQbTZpY2RYcmswbjQyWncydU5lZUthSTB0aEtEUEVqYkkwUXczWVNOVDk1OVJ0ejlfdHBmb05nWWZmcmZxYU1FMklWX0hVd2s4YVFJakQwLXJNWUJ4VlFqTmZURFZobGZBeEVKQTJ4ZU9vbVJIeGhyRWN4enplZ3ZvRkVyTEdUNFpUbVhrRTRNaG1tTEU1dEVjd1BWUnZWOWJnZlB1bVh4RXNLNUFwcUxYemtYMThRa04zU0d3M1dsTE5JbnJuaDJJdjJrWHhFVzdpTGg3Z256cGlLSUNkT2NvZ0FEeW9QU2ZPclYxeGlqNmo5V2NoUld0aHUtM3pXOU5GX1FnMjkwazhDdTAwcEtsdHl5Z3R1dW5abEFndktkN09nR28?oc=5",
-   "temps": "2026-12-23T16:48:00+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Relations Sahel-Europe. \"Nous, on nous multiplie par zéro\" : les Etats de l'AES dénoncent le \"mépris\" de l'Union européenne - africaradio.com",
-   "source": "africaradio.com",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlY5MDg1NlNyTGFuNVExWktfME5qQUNib2lBSW1BRFEwYnpZNjIwMl9Jek05U0tvVFZQZ01Ja3BwWi1keWs5OWVHZ0dfVjdMcHpEYkUwdERfQTkxVTE5OGRoYUlaRUMtMlF3azRpT0JhUjJON1BobTBZYUtEWXJuTHBNa05xS21Mb0NiTHBuSU05WWdXMXdxeU1oOEJhVjFPa3lyU2F6SGt5NHgwQjA2TVc5UnVrcW5GVm1VOE45ZVhjeFlaeV9EenY3Y3hjMlhIM3A4cU45aDMzVTVHMHY5bW9zckxpZDAzV0JMaGxzWUdSQQ?oc=5",
-   "temps": "2026-12-23T16:42:00+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Horsch Leeb 9.280 FD : L’offensive de la fertilisation en Amérique du Sud - FARM Connexion",
-   "source": "FARM Connexion",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmoyOHd1cjNKLUdBT0J1ekZjUGI1WC1CYnRCcFZDSkNaOFkzQWRlTzFhbWlxd09NYXRYZVdFdzRCRGluVGRzR1FaVnh3SWRtQXhUaTAxZUJGNTdMbVM2ci1mVU16azNMVXAyVjFOU0xidzNXeVFvdjVET3hneXJVQ3A0TXY0N3dHTTkyYUVpWHJNenFJdktMLVZOck4yM190aHZGZTA4bFU3Sm5HM3gwcnZMQQ?oc=5",
-   "temps": "2026-12-23T16:41:45+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "SpaceX se rapproche des fusées entièrement réutilisables",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables",
-   "temps": "2026-12-23T16:40:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "À Rio de Janeiro, les contrôles à l’entrée des plages font polémique",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/bresil-a-rio-de-janeiro-les-controles-a-l-entree-des-plages-font-polemique_297709",
-   "temps": "2026-12-23T16:38:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’UE et Israël s’accordent sur une feuille de route pour relancer leur coopération",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/l-ue-et-israel-s-accordent-sur-une-feuille-de-route-pour-relancer-leur-cooperation_6824901_6325529.html",
-   "temps": "2026-12-23T16:34:48+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Iran : un an après le soulèvement populaire, la répression s’intensifie - UN News",
-   "source": "UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pd0NpZkJjcGQxZzlpWFVVYWJIMGNkX0hpbktYZFJUR1ZvYzJFaVdJUlkwREVOSHRaYnFEUVIwWTBIUXRQTW8wZ0NFYkduV0hpUlp4NmR0UQ?oc=5",
-   "temps": "2026-12-23T16:31:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle en 2027 : les dates avancées par l'Élysée",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
-   "temps": "2026-12-23T16:24:36+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSU0tXzI3T3ZHOV8yLTNrSUZ2ejhaeTFGUlIyZDI1VnQxOHRDN2dKRHlneXhKQnd5RDdnaV9uMFZpRU5MclhZWVllVWowbTJHVHNMT2s0c05aWHY0M3U1T1dBM0xzVktsUVFiNHJDRnQ1NE1tV3RSd2NPLVYzWHBCRHJ1dEJHY3N5QkU0MEtIRGcxSlRndUtFS3pDQkNOWldtQ0hsQVA4d1JYY1Nuc3JEUkowd0k0UmtmT254aXBQRVUtb0tQMm1yeE9sZ0c3ODJ4OU14dU5LdDBRSUVuSUo4bm13QXhtSnA2Q056X3ctTFhIMVZ2RXFtU0t1aUoySWtwellkMVNJN3pzem1tMXNNMmxJZEdCTDI2Um1aTzBQSFdDU3NtUGJ4ZE5CVTdjbjZKZWt1bG9oUEo3MHhOZHlqeA?oc=5",
-   "temps": "2026-12-23T16:22:51+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Russie renforce sa présence à Mochtchny, île stratégique du golfe de Finlande",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/geopolitique-la-russie-renforce-sa-presence-a-mochtchny-ile-strategique-du-golfe-de-finlande_297698",
-   "temps": "2026-12-23T16:19:04+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Alliance des États du Sahel : les dirigeants réunis à Ouagadougou pour définir leurs priorités - Atlasinfo",
-   "source": "Atlasinfo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1J1QW42ckpOalNwWkZXSkNCeDBoLWQ2RVN5UFA5RFV5ajBTRmx3NlJKeWUyOXZnNnRPSGRraVJxbmhfT1VRbndtM1hBdlRvOEQxRk5EZnhUOU1yZDhFM2lJRm9pUm5vcVJzTU1DUmlrZXhaNDhfbXpCc1pDcVhydmlXREY0aU1Kb3VuTFRTRzVVSDRkTC1TOGRodDFkSXNiX3A4azd1bjRQQWtLNm9JWXVocw?oc=5",
-   "temps": "2026-12-23T16:16:45+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html",
-   "temps": "2026-12-23T16:07:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pérou : au moins 34 morts dans une nouvelle coulée de boue dans les Andes",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-p%C3%A9rou-au-moins-34-morts-dans-une-nouvelle-coul%C3%A9e-de-boue-dans-les-andes",
-   "temps": "2026-12-23T16:03:06+00:00"
   }
  ],
  "avertissements": []
