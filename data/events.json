@@ -1,29 +1,77 @@
 {
- "updated_at": "2026-12-25T05:47:44+00:00",
+ "updated_at": "2026-12-25T12:40:28+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Le cessez-le-feu toujours en cours entre l'Ukraine et la Russie malgré des violations rapportées par les deux camps - BFM",
+   "titre": "Guerre en Ukraine : Dzhamaldin Pashaev, le milliardaire russe au cœur des livraisons d'armes iraniennes - Orange Actualités",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-25T05:47:44+00:00",
+   "temps": "2026-12-25T12:40:28+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPemtJUE1VeTZEVE9yWkstQXBncGxaZkI0NWVQZTJNMHpuZHpwbl9oY0RYbk56RzZQRGRiN2ZZYXdRV1YxbFFZdHpWQ3JLZjQtMDlvejAzdzdHYm9PZ2FXakFrajNuelo1bDdKSE8zWjRsM2xSX1Y2MXFWZ2VaZEdSSHdqczctOG1KR3dLeHdta0RSaU44YjJ0NXN3S0x4cmVRX1UxQk5HZEtJUTVTa29uU05aVUpIQndjaF84ajd4czhMVmpoYUtUbWdUbEV6bUg3UVVTU3hVdm1kMFloelJqQ2dvZlFUVlNlbVlGaFhQOTYyQ05UOTRCVlZNWm1palJLSnpaNmRfOVJFeFpJVXo5ME1tdWNTMXVaVmVKY0lLcw?oc=5",
-   "source": "BFM"
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1psU2JvUFlscjktbTJNeFJxYlhvU0E4R3lhMVlZbGtUSFJnSld5OEhPNVlFejNZN2lrVGNXcDlMSEJ3dEoxZDZ4QmV1SzNEeWNxS2t1T1MyUTVyeHFMVm8xNTJneFJWdG03bjZncU1UcW1lSHU3NnR5VGs1UVVMT3FXSGR3dVkya2tncjJuRzBoVDZleS03M3F1QWc2RXE4M05seE1tdHRXRXdaWGwtM3VhYXNuWlZNZzZOZmxTZmxkRmNKSXl2YmRWUEc1U1ZpTEpDaU1tNDZqZzBMN1lYRlo4SDRRN3M0STlNV1NJVzE?oc=5",
+   "source": "Orange Actualités"
+  },
+  {
+   "id": "politique-1",
+   "cat": "politique",
+   "titre": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2026-12-25T12:40:28+00:00",
+   "gravite": 1,
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+   "source": "France 24"
+  },
+  {
+   "id": "politique-2",
+   "cat": "politique",
+   "titre": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? - France 24",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-25T12:40:28+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFZzdThEbGhjQTF4RzBEVDU5amZseWV4ZnNneXhvUnVpWFBnRTY2am1DdU1ycWFSVmFVT1llenFSR1kwdkV1N3pHN1NSTDBFeEM3ak1WZVVhYlFQcGsyQldLZGtMYnhfTmc2QWVYQXZoS2tTNzdsRnFGRWhOLTU2QjhfbTlEalNVUktHWlNpWEVua3ZRM2JJMEVSaEpPVUFCbDlvMnFjcjhXVTF5REtIVFNWNA?oc=5",
+   "source": "France 24"
   },
   {
    "id": "meteo-pyongyang-grand-froid",
    "cat": "meteo",
    "titre": "Grand froid à Pyongyang",
-   "resume": "Minimales de -14 °C.",
+   "resume": "Minimales de -15 °C.",
    "lat": 39.04,
    "lon": 125.76,
-   "temps": "2026-12-25T05:47:38.630260+00:00",
+   "temps": "2026-12-25T12:40:23.432485+00:00",
    "gravite": 2,
    "url": "https://open-meteo.com/",
    "source": "Open-Meteo"
+  },
+  {
+   "id": "usgs-us7000u8gw",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "South Sandwich Islands region",
+   "lat": -56.0527,
+   "lon": -27.7758,
+   "temps": "2026-12-25T11:45:56.417000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u8fv",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,1",
+   "resume": "173 km au est-sud-est de Gizo, Solomon Islands",
+   "lat": -8.9773,
+   "lon": 158.1527,
+   "temps": "2026-12-25T09:16:36.739000+00:00",
+   "gravite": 5.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u8ep",
@@ -158,51 +206,15 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u8ac",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "83 km au est-nord-est de Puerto Ocopa, Peru",
-   "lat": -10.7401,
-   "lon": -73.6635,
-   "temps": "2026-12-24T07:40:46.161000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u8a6",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "13 km au sud-sud-ouest de Santiago Tepextla, Mexico",
-   "lat": 16.228,
-   "lon": -98.5026,
-   "temps": "2026-12-24T07:03:57.071000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u89z",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,4",
-   "resume": "Pacific-Antarctic Ridge",
-   "lat": -56.6385,
-   "lon": -141.7883,
-   "temps": "2026-12-24T05:55:15.373000+00:00",
-   "gravite": 5.4,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -14.9,
+   "lat": -15.3,
    "lon": -148.9,
    "temps": "2026-12-22T06:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=6&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=7&eventtype=TC",
    "source": "GDACS"
   },
   {
@@ -220,340 +232,340 @@
  ],
  "news": [
   {
-   "cat": "International",
-   "titre": "En images : Inde, Mexique, Russie... Les pères Noël à travers le monde",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
-   "temps": "2026-12-25T05:39:48+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-   "temps": "2026-12-25T05:33:10+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Le cessez-le-feu toujours en cours entre l'Ukraine et la Russie malgré des violations rapportées par les deux camps - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPemtJUE1VeTZEVE9yWkstQXBncGxaZkI0NWVQZTJNMHpuZHpwbl9oY0RYbk56RzZQRGRiN2ZZYXdRV1YxbFFZdHpWQ3JLZjQtMDlvejAzdzdHYm9PZ2FXakFrajNuelo1bDdKSE8zWjRsM2xSX1Y2MXFWZ2VaZEdSSHdqczctOG1KR3dLeHdta0RSaU44YjJ0NXN3S0x4cmVRX1UxQk5HZEtJUTVTa29uU05aVUpIQndjaF84ajd4czhMVmpoYUtUbWdUbEV6bUg3UVVTU3hVdm1kMFloelJqQ2dvZlFUVlNlbVlGaFhQOTYyQ05UOTRCVlZNWm1palJLSnpaNmRfOVJFeFpJVXo5ME1tdWNTMXVaVmVKY0lLcw?oc=5",
-   "temps": "2026-12-25T05:16:16+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Dernières heures de trêve pour Noël entre la Russie et l'Ukraine - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMEZ0elVUYlNpS3BCV2xHYUdRN3QxdVo1eDItVktNM2VlQ1pRd005TFg5cm1ZNFh3MFBHN0ljMVNYUEZLUFJXNXpTYjFkaUMyWXpqVWVuTW5NZjlhZUVPY0JPUWxudE1YZUFmUjlEcHpxeUJCSU9oTlJManZzQ0hGYl8ydWlnVFJ6N0dYUkwtNXhFOE9ZU2l5dHZRS0MzcWx5Zkd4QkNwTTR6eEptRHRFVWMwVVZQR1JLd2c?oc=5",
-   "temps": "2026-12-25T05:10:22+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : Mauvaise nouvelle pour les Ukrainiens, Rassvet, le \"Starlink russe\", peut être freiné mais pas arrêté - L'Indépendant",
-   "source": "L'Indépendant",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRVNFUDVrNms4ZDI2cnVMSEhVVzdIWDc2T0prd0pHOFJWSjFTbFlFZmZkVHI4NnI5UFZwMGNxSHg2U1J0RTBrekVzbkNPb09mbEwxdUVCVmRMNTNUdlliaEdSUnppNjFyek5PUEp4d3hFZjZQbUJxUkdJNmxhSFVIVlprWVZBN1Fvd1M2eUItMGxCZXNORHMwaExGTmxiVllPY3ctYTRYb1ZXUmFPSno2WnpRZ1ZwMkVnYWk4TC1USE93b3g4Y1JkbG13WVVVSkpYek1nX0VpZktxNV80ejlXNDU2UXhPUVlySU5QNi1Ra1J2aWRrZFZzS3N3?oc=5",
-   "temps": "2026-12-25T05:05:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html",
-   "temps": "2026-12-25T05:00:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les marchés de Noël, ou la nostalgie en toc d’un monde qui n’a jamais existé",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/opinion-les-marches-de-noel-ou-la-nostalgie-en-toc-d-un-monde-qui-n-a-jamais-existe_297139",
-   "temps": "2026-12-25T04:41:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Vers une nouvelle ère au Moyen-Orient, sans interventions étrangères ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/analyse-vers-une-nouvelle-ere-au-moyen-orient-sans-interventions-etrangeres_290926",
-   "temps": "2026-12-25T04:32:04+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895",
-   "temps": "2026-12-25T04:31:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La trêve de Noël “globalement respectée” par la Russie et l’Ukraine",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894",
-   "temps": "2026-12-25T04:31:25+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les Britanniques sont mordus de fromages français, et un peu inquiets",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-les-britanniques-sont-mordus-de-fromages-francais-et-un-peu-inquiets_296450",
-   "temps": "2026-12-25T04:26:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ubuntu”, “gongqing”, “popoutchik”, des mots étrangers qui nous font du bien",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vocabulaire-ubuntu-gongqing-popoutchik-des-mots-etrangers-qui-nous-font-du-bien_292091",
-   "temps": "2026-12-25T04:13:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Je suis fan de Harry Potter, mais mes deux filles détestent”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/culture-je-suis-fan-de-harry-potter-mais-mes-deux-filles-detestent_295388",
-   "temps": "2026-12-25T04:04:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz",
-   "temps": "2026-12-25T03:50:01+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Station spatiale internationale: une intervention de Noël hors les murs pour les occupants des lieux",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux",
-   "temps": "2026-12-25T03:30:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
-   "temps": "2026-12-25T02:21:55+00:00"
+   "cat": "Moyen-Orient",
+   "titre": "Le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSzRwUDAxMjFOdXhlMlBiRHFRZFdtdEp0XzlTcVB4X24tbjg1aElvR0F5WXRqaFl0VGphZGZvS0xZNlNvMC0wMXAxWkpKRm10VjVlQVdScU05YUNWT3FpVkNTWS1OdmptblJIanpxRUszYVRnOXpTbFdkOTFFenp3ZHBqeVBrdEFWMmhBU2cyai02SWcwTGJfeFlVR0dtNUk3Tk5GYVhZdm5makxJN1kyMGwyRG1xU2FNcThsT0Uya19VcHZveGtDTko5X2dPcWpxMng0eDhTVXYtcEFsWVdiZ3FQRVppQ2dHSzhWV2EzczRuTTBTb2E1dnI0WnNaNXNXMjdRZVdwTThvaTFubjIxYVNGMzVSYlJMQjBXeXpR?oc=5",
+   "temps": "2026-12-25T12:11:01+00:00"
   },
   {
    "cat": "Europe",
-   "titre": "Sur les 18 000 milliards d’euros de PIB de l’Union européenne, la part des salaires atteint 38 % - Économie Matin",
-   "source": "Économie Matin",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGZqLTR0RGl4dTZyVzltM1RZQUh1THdjVkdNakd3RkNydFJ0LWZuTlJIRHA2VWFBWlN3Z3Z6ZERQVzJVUGNSNHFLbnVicVRXQ2lqUS1OckljU1NfN2N5MGpqcmdiUWR4UFc5ZFA2bWpIQUZOR21VSXRjR0ZTUjlRX1RvYUttSlF6UERF?oc=5",
-   "temps": "2026-12-25T01:51:18+00:00"
+   "titre": "L’engin volant abattu en Finlande était « probablement » un missile russe transportant des explosifs, l’Otan et l’UE apportent leur soutien - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWVdTSHBNZGNQZkZkSnIwcHduelZBS1lwQ2pXaDZoU3JCZXNUalZwWENrbDBoOE05WE0wdnROcVEtNVZRVDl6eHdhbWRiQm0tWUdFNFNNZnVQc0c1MC1tdHF4dWhfQk1OOWpUeWFBc0JNRm5hNXV6c0tqd3ppQlVRQllseTdXQW40WVhVSUNhdnRaWTU3SXp5U0o3ZGNiNndKcGE4NGJqWmx5eDU4aE1lTXdoNUtmZVJDbXZCNUlsV1Z6bXRVTWxXaF9ZUVlhTVRRTkRrekhZSGNUS1JhWlFHSmt0LXF1M3FaX3NBektLekFVQlVldGJWeWlQcm0tWXZFUVJ6bEVNc1daWXZNaTZvX3NkZWpURlQxZDJ1NWZHWm90Mkl2SmVCdkhtMlVUcXRNUUIzenNFUQ?oc=5",
+   "temps": "2026-12-25T12:10:29+00:00"
   },
   {
    "cat": "International",
-   "titre": "Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter",
-   "temps": "2026-12-25T00:22:26+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Thaïlande: trois militants pro-démocratie emprisonnés pour crime de lèse-majesté",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9",
-   "temps": "2026-12-24T23:36:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump",
-   "temps": "2026-12-24T22:48:20+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
-   "temps": "2026-12-24T22:37:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+   "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
-   "temps": "2026-12-24T22:36:26+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Syrie: l'explosion d'une voiture fait trois morts et sept blessés à Damas",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
-   "temps": "2026-12-24T21:33:31+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
-   "temps": "2026-12-24T21:25:59+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Les devises d'Amérique latine mitigées avant Noël; Cuba sur le qui-vive - TradingView",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40a1BxaEFIYkZOeEdULVl5RXlJREt6aVFJWHZMNmROUmR5SlFDZXF4UFNUMU9NSG1OUjRvYnJjeklsZlM2dE1qNnVvX3NqRGNsbk9McV9MQ0FsR1dnTUdhbmwtQkZMS2Q5VXZPMFBlMU1teElmZk5z?oc=5",
-   "temps": "2026-12-24T20:42:14+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "MARCHÉS ÉMERGENTS-Les devises d'Amérique latine mitigées avant Noël; Cuba sur le qui-vive - Boursorama",
-   "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYmJSRDhSV01ua2hUcmZSNC1NT2JwWGVQNk00OEVuSkpsUzlocGYxU0pjQW5kTW1jQXV1QkZ2TW5kRGhpNUJxT1VMbGV2UFFfRHZMQXhUZ2hNTE5kR1FIS0l0VFUxWGxqNFQ5bnhVNkhMcXRsTlZVM2lJaW11TmZNY0pUMElLLWw1N0h1TGV3aTdGTVEtWm1RQXdnRjBGczVvWFBwSE5Gd1ZJVEVsWUxFVFk1R2hOZy1NT2o2SmwtRnFzNGI2ZW1zNkFIdDE3YVRuOThIcjZXQW5ybHlzWnYtTUpBQTVvXzBBek5sZ2hqYW1KcnM5WG0zeUZB0gH_AUFVX3lxTE02bDMzRDY3bC1oU0tvel96WG91UnM4ZmxkV2lGWXh2Zzlac0FlOFVGU20zM0NqVVBnSzdGUXZWdnd0ZWJsMHNfTEN5V1UtY1N2LUc2cnhQZjFEVklQUWVtNGlZb05hTVJ4Tk9Bai1QbndYOHEzOXBQYmswX3lyY3BwNi0yS1hMTG5VTmNwM25OUEM0cFFGN3p2UXRGcS1ITjc4bHJqZmYxTmVrbmVIeTVGX0otaVBwSEhMa1d0NjhfWGxocG8wN09WNUtmcFRhRzIwY2ZDcUIyMHJwdzRBalQ3bWVuUVg3ejFMQURyNkE5ZjVpYkltUXhldkF4anQxWQ?oc=5",
-   "temps": "2026-12-24T20:42:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
-   "temps": "2026-12-24T19:53:53+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel",
-   "temps": "2026-12-24T19:39:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
-   "temps": "2026-12-24T19:39:04+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-   "temps": "2026-12-24T19:34:27+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
-   "temps": "2026-12-24T19:23:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Des célébrations de Noël plus festives à Bethléem",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
-   "temps": "2026-12-24T19:13:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france",
-   "temps": "2026-12-24T18:56:40+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Caraïbes et Amérique latine : moins de pauvreté, mais toujours peu de croissance - guadeloupe.franceantilles.fr",
-   "source": "guadeloupe.franceantilles.fr",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnVvSExaNE5zejhxSWlxVVBSNldITTRSU01mUEo5SDE3ZFNXN0NRSTJqRjVpcFJWVzNWN0FNNmVKR1l5VGVQRWtKc0xpaVRURkJjTW9EaEZ3U0dLbUpJTDk5ckkwbDhVelVNRVJURXFsMjgwUlBEQm5fYTlPcXlvYnQxazBxUGtNckZUVnRYT191c1hGdzlhWERERlJvTTgtdUFlUkptdDNBZDF1TGIyaUxEdXg3Q2k4QzZwWmxGSmJWandkVlhjTm9TLUVLSUxoYTlmMFl5RHJ3Zk4wUUVzNVZwNA?oc=5",
-   "temps": "2026-12-24T18:54:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
-   "temps": "2026-12-24T18:29:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
-   "temps": "2026-12-24T18:08:38+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’incroyable collection de lettres d’amour des archives de Coblence",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/long-format/reportage-l-incroyable-collection-de-lettres-d-amour-des-archives-de-coblence_245029_1",
-   "temps": "2026-12-24T18:08:12+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYjdQWGdXZjYtUHkzVW1ZRERYZEhaUVYweFN3TUlCNXgteXBYTXpqLXY3QzBKVDJ0VmRXRlRaNl9WbDhCcjNfeF9aSW9LWU53X1RhdVpyNUR0UlF0ZGVKSTlxYnllblNySzgyeEJvdjdJdkU4UzdBd25ZUDRWbjQ4LW0ydUh4bzJRanJjTExwT09Pb0hYdEhTRmE0d1RGVGMyNnVDNVFVbW04X0JlLTJpSmxlYnJxWHQ5OENMdEFuLUV4UmRmS3lNRFllV2tQYnJDQnd0X1R6RENKQUV3eHFiQ1EtZFdfRUNB?oc=5",
-   "temps": "2026-12-24T17:49:59+00:00"
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+   "temps": "2026-12-25T12:04:39+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : Deux soldats de la République dominicaine, recrutés par la Russie, meurent au combat - Outre-mer La 1ère",
-   "source": "Outre-mer La 1ère",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNlZoQXhscXFaRG4xZkZHN0lYRHM4LVlNamtrNDBFdHZkbUJvdHF1QzFRY3RFMGlOVW5IWllmdUhWUVRYRm1PQ003QTMtdGdjaXlVWjR0VVNWaURhYk90SXZaaENNek5wckM2clhMMy1hQnFuUGFlcWdnRmpuemVYcTQ5U2h5Q2VtM0cyVldPaUxRODRMeWhYT25ENlNWTGk4VWxKR2c2ellvRXg5aUwzcEUtZk1GR0wza1FaWXVHbno0NFdza3dfQjRsOGFJNllya19hd0EtUGJRakpBQXB3WFhhWVRsVHJS?oc=5",
-   "temps": "2026-12-24T17:48:45+00:00"
+   "titre": "Ukraine et Russie s’accusent mutuellement d’infractions à la trêve de Noël - 20 Minutes",
+   "source": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGFSdlZURjN2S3NYdmVpanpTMG9keTRVdXd2WEZpcmJPVzN2STB6b1VaeldkZERYRVdfSk54M2VVZWlOZGF4UkhPVV9sX0FZQ0Y0eENWTzI4dF9GR0R1RVJ3QXNsb0hwbDFMNW5OenJUX1lqbWtPUGNmWk5VWF9FUkNqNndxZmVhS0FhcDNUcjFBSDZ0TGFfU0FwNC1Fb1ZKUzc0R3Rnek83SFdOQ0FXbGp2VEZHelJlcXc?oc=5",
+   "temps": "2026-12-25T11:59:00+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : Dzhamaldin Pashaev, le milliardaire russe au cœur des livraisons d'armes iraniennes - Orange Actualités",
+   "source": "Orange Actualités",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT1psU2JvUFlscjktbTJNeFJxYlhvU0E4R3lhMVlZbGtUSFJnSld5OEhPNVlFejNZN2lrVGNXcDlMSEJ3dEoxZDZ4QmV1SzNEeWNxS2t1T1MyUTVyeHFMVm8xNTJneFJWdG03bjZncU1UcW1lSHU3NnR5VGs1UVVMT3FXSGR3dVkya2tncjJuRzBoVDZleS03M3F1QWc2RXE4M05seE1tdHRXRXdaWGwtM3VhYXNuWlZNZzZOZmxTZmxkRmNKSXl2YmRWUEc1U1ZpTEpDaU1tNDZqZzBMN1lYRlo4SDRRN3M0STlNV1NJVzE?oc=5",
+   "temps": "2026-12-25T11:56:12+00:00"
   },
   {
    "cat": "International",
-   "titre": "Les Pays-Bas plongés dans le brouillard, pour combien de temps encore ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/climat-les-pays-bas-plonges-dans-le-brouillard-pour-combien-de-temps-encore_294444",
-   "temps": "2026-12-24T17:32:05+00:00"
+   "titre": "\"Harry Potter\", ou comment traduire des mots imaginaires",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
+   "temps": "2026-12-25T11:42:31+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "'L'ennemi était très proche': l'incroyable histoire de quatre soldats ukrainiens isolés pendant 320 jours dans un minuscule bunker - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVXFRMlVOaFFlOGhXT3VBTkJXX2sweTdfVTViaEN2ZmExVGJubjBabXhoemYzbVhBdllJVUtGOS1UUzE4OHNYWFNNNGxwcUIyNGFfb2ZHOThIOFBkNlE3Zk12QzBSdmQ5eFo2X1N0WGpBQWQwSEtOTEczZUZBeWY0a3d5M2VPd256cklLZUNFUkNMS2ExV0dlOUlPRk9DYW5Ed0tKVjdoclpYckx5dm9WdlFfYmpIdTdzSktPbHQtQl9HRXJ5bWxfU1BwY3k2aE1MZ18wRnlvSXlYeGs3OXFjVGVIWHVDNl9SdGttNE4xMWtUVEdFODhleWJDcWVHTTU3MWM5X3BIWk1ibnV6?oc=5",
+   "temps": "2026-12-25T11:28:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "Anne Carson, Prix Nobel de littérature 2026 : « Je crois que je suis fondamentalement une personne qui aime divertir les autres »",
+   "titre": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
+   "temps": "2026-12-25T11:26:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+   "temps": "2026-12-25T11:23:54+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’intelligence artificielle va-t-elle remplacer les journalistes?",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261225-l-intelligence-artificielle-va-t-elle-remplacer-les-journalistes",
+   "temps": "2026-12-25T11:22:30+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT - Guerre en Ukraine : Kiev et Moscou dénoncent des violations de la trêve qui doit prendre fin ce soir - TF1 Info",
+   "source": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQcjJldE5qdlBrU2ZlT08ydGdzcGlTcTJHS3YxeWxEeE1VbzNwOHM0ODAxVmNDeXduWnp3NGpFS0x2eG9IS0EtcWNjMHRpOVRCa3VLd2hLenZLMHN2c2ZlcTRnV3lZZkFtdEE2bWg5RTJEeUdfZjBvbldPVlF6V2pQQjIxVWFyYzVFZVZxeHhiOVlLVzR1RlZhNjctVTNpZWRVNm5xNUt1UkViTmJBNWpWbzVHR0V0SEYwNGFYQkpkQmFVMVY5ei1oeldQY2I0UnloZUtaSW5ETUtqYW13VjlNU1E5Ry1XdXhiMmJkdExzd1A3VHpoR2lYcHZCRWtuX0FLNWNqamhqX29jTHRPY2cybHhjODl2Snd2NE9JazF3?oc=5",
+   "temps": "2026-12-25T11:22:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/livres/article/2026/12/24/anne-carson-prix-nobel-de-litterature-2026-je-crois-que-je-suis-fondamentalement-une-personne-qui-aime-divertir-les-autres_6825119_3260.html",
-   "temps": "2026-12-24T17:30:09+00:00"
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+   "temps": "2026-12-25T11:20:55+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Soudan, Gaza, Ukraine… Le pape Léon XIV prie pour la «fin des ténèbres» lors de sa bénédiction Urbi et Orbi - CNews",
+   "source": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV1dydmFabVZleGxXTmE4U0Vuc1lSSzlFc3V0SDZ0QkhuTEdtTWt2Si1NRXVnVzVtSDNvcW1kSHBkalFLVVdyMkNhcTZxN2lURmZwNnFneUxUZF9qaEgwTXpEVmpsS2xselgyUEdhSm9WVEp5T2F3SkhET1g5U2VaMWRjZkhCMFExREtxcEFQS0ZGOW4xN2d0TDJwXzBEUWM2a1VueF9iR3dWbGctdk5Xc2FKcFRELUU?oc=5",
+   "temps": "2026-12-25T11:20:06+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Le pape pointe \"les ténèbres de l'humanité\" à Gaza, au Soudan et en Ukraine - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFQ5aVRyX0k0QTJjMkZjNVBOdUY2cU1STlo4UEtUVjBNVWk2ZzYtTWxfYWQtWTQxaEQ4MU93RkFZMFZQR1lmRk5MRVBzSkNGcVJVYzZxdlBLemtja3JpNS1tc29ySnZEcmxYakdLMVRRbjhWQ1kxLVBDVGloRFI4SnpNRnBxdUVHV2lUWmtKTjdIYjBWUV9iRU9yN2ljOEhETHlMdGR5SkRqeHUxTURYRDl4WTEzaW5QTTQzb0laRU9FYWxxajhWdQ?oc=5",
+   "temps": "2026-12-25T11:18:43+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Le pape Léon XIV prie pour les enfants \"de Gaza et d'Ukraine\" dans sa bénédiction de Noël - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNmJOTm81ZTREN21LOTBYUWlUcnlVNjhCeDRfTGJLWTBadkpJeWxMbGd3TXczX3ZZQmhGck91SEpDa0lyYmJMYkNVdVl5VjZRR2E2OHVPeWJzQXRIVWpZRk1YSk0tcVRtbDlCUUhwMlZiTFh6RHBRRVlzekQxMW02WVE2ZzNCQlhQME92ZGEyeTdQUlBObTgzc3lsejY3Y3RUWHgya1o4U0ltYW5pcmNvUmY4VWp2WWw0ZjBnaVpmZ3plN2FFMGhzUlpPT01nQ21FSUNCRVlQYUJ2aU5adURwLWVn?oc=5",
+   "temps": "2026-12-25T11:12:20+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+   "temps": "2026-12-25T11:09:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sénégal : l'Ofnac ouvre une enquête anti-corruption après les propos d'Ousmane Sonko",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-les-propos-d-ousmane-sonko",
+   "temps": "2026-12-25T11:07:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le documentaire «You can see everything» sur Elizabeth Holmes fait sensation",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-le-documentaire-you-can-see-everything-sur-elizabeth-holmes-fait-sensation",
+   "temps": "2026-12-25T11:05:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Affrontements au Bangladesh avant le retour annoncé de l'ex-Première ministre Hasina",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-affrontements-au-bangladesh-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-hasina",
+   "temps": "2026-12-25T11:04:48+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNajczNVhYWWhyTlhNVng0VFdVRnFCZzN5WVRGU1VzY09MZUhzMUg4Z3FhWnZ4Tl9aY2Jaczl4bTQxT3IwcGRfY2FmdTRZYXNjczQwT25xa3FkTGNIR01LYUZtcGpReW41WDNiVFV5UzhUbXREVHQ2Mjl3Q0dPWGVXS1NSaHNHWHBpM1R1S0ZFbmJCRVFBY2FFWURNOERWanlpMThDMXg1ako5Z3RTanpQZ0hVbWdUNjAtcWlUT1ZaVS10S0xhaFhPZzJIS0l0RFM2cWo0?oc=5",
+   "temps": "2026-12-25T11:02:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Blizzard et fortes pluies : une tempête gâche les fêtes de Noël aux États-Unis",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-blizzard-et-fortes-pluies-une-temp%C3%AAte-g%C3%A2che-les-f%C3%AAtes-de-no%C3%ABl-aux-%C3%A9tats-unis",
+   "temps": "2026-12-25T11:01:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Fêter Noël en sécurité à Madagascar : un task force contre la criminalité",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9-%C3%A0-madagascar-un-task-force-contre-la-criminalit%C3%A9",
+   "temps": "2026-12-25T11:00:12+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFZzdThEbGhjQTF4RzBEVDU5amZseWV4ZnNneXhvUnVpWFBnRTY2am1DdU1ycWFSVmFVT1llenFSR1kwdkV1N3pHN1NSTDBFeEM3ak1WZVVhYlFQcGsyQldLZGtMYnhfTmc2QWVYQXZoS2tTNzdsRnFGRWhOLTU2QjhfbTlEalNVUktHWlNpWEVua3ZRM2JJMEVSaEpPVUFCbDlvMnFjcjhXVTF5REtIVFNWNA?oc=5",
+   "temps": "2026-12-25T10:59:25+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "VÉRIF' - Un \"nouveau coronavirus mortel\" se répand-il vraiment en Chine ? - TF1 Info",
-   "source": "TF1 Info",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN05BUW9hQzJZZGZzc29iOWFfbmxiSk9CNlBhNG9MdFFWSTlYLXBTNGtFWWhqdFNtMF9nQW9vR3VzYkhfRWk3eXBQcVl1ZTltN1pMOU1ULXZ5MTI3aHdBV3N6TVlBZDVjT1FHa1lDdFhxelNyS2U3cUhiZ3NGUFhTYkp3Rl9aTmhTemxpZ2lnSDByby1pWk5La1NqbnJBNmZxYk9yX1ZHNkNkWVhheDJtSjU4M2lEcFZtaHhUN3paTjVSR29hZ2pVbVJPZ1RCQlNrRTAyejZVWkY5TTZPUWRJ?oc=5",
-   "temps": "2026-12-24T17:29:52+00:00"
+   "titre": "Et si c’était finalement la Chine qui faisait revenir les boutons dans nos voitures ? - L'Automobile Magazine",
+   "source": "L'Automobile Magazine",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYUtINkdNZk9qTFJ3RlFRaF9uYWhuek5tZTA5WTFIRk5FbzA3NGZUblZERHFyRGRBVlZBSXZ6bWpHTG45NXI3RUpzVW5hT0U0NV9YR3NhNmdTczlxYWtoTUxCZXRkZXBFMHZJTE1oam5qdVM3c0RTSEF6S3hmaVBuaXZiX3RNcWVRTDVqSXpSVDl5Tmd6c0NQOHMzdjVYS1AwNG5HdzAxQXdiZldfSklodmV1OWF5N0RwYTQ2aUxUamw0QjFnaFZITDBqWkk?oc=5",
+   "temps": "2026-12-25T10:50:00+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Soudan : l’armée affirme avoir repoussé une attaque des FSR lancée depuis l’Éthiopie - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVFp5UUpDQzhTODItaWdvTzkwc3NrLThDN1BVSFNYdVd6TkptQlRmRkloQ2RqNElCQmFrN0xPdHIweThWZFNmTktsaTVHb1M2QUc3TjRFSm81MXA1LW1MUEJtYWMtWnhvMlFqY2Jjc1VET0lILWUwQkVpaDdJTTFDNkh2MW54TDhPbUQtZjNyLW9nNUNrd0ljbERwaXZXdGhJaHJSVzNyR19rQzBaNFNEWW13T3U2YXZISlJQSk9PeFJtOE90VnhXdUZRWGEycERYS3NCem1n?oc=5",
+   "temps": "2026-12-25T10:45:29+00:00"
   },
   {
    "cat": "International",
-   "titre": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
+   "titre": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post",
+   "temps": "2026-12-25T10:40:26+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
-   "temps": "2026-12-24T17:29:44+00:00"
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+   "temps": "2026-12-25T10:35:43+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Soudan: Les FSR ont traversé la frontière éthiopienne, selon l'armée - Boursier.com",
+   "source": "Boursier.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQk4zbU9RWDV2SFpHQ0tYb3FYdHZtaEZFR0dQV1ExYWE2eExsdHJPMW5mbG9iQVRuamhGbHFVRVo0d2xpN0hFZVNNczVYV3N0enpMd1NlX2FlRV9KYnI5QjMtS1ZvZ3c2aXJjOFV4WU40aWpoTmFsZnNqM1V2OXBJaGd4VkY4UFlDQ3EwZWhEMFo0QklsaVo4bkhyazBjLWpnOUhrQV93UkNheUlZLTk2UXZMTlYtSnJwZ2xaS1JCSQ?oc=5",
+   "temps": "2026-12-25T10:35:24+00:00"
   },
   {
    "cat": "International",
-   "titre": "La mère Noël est-elle une icône féministe ?",
+   "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-m%C3%A8re-no%C3%ABl-est-elle-ic%C3%B4ne-f%C3%A9ministe-f%C3%A9minisme-femmes-culture-prime",
-   "temps": "2026-12-24T17:27:30+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+   "temps": "2026-12-25T10:33:58+00:00"
   },
   {
    "cat": "International",
-   "titre": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+   "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
-   "temps": "2026-12-24T17:19:51+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+   "temps": "2026-12-25T10:32:13+00:00"
   },
   {
-   "cat": "Amériques",
-   "titre": "Afrique et Amérique latine : les leçons d’un destin économique commun - Euronews.com",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3J6MU9ieFhTZndFLVc5Qm5DYzktaTJGdHBVWGRrQzFfZDVGYzMyTFJ6VkdUb2JtSkI0TDBwR2Z1cXFRdHRfQkRRclVmSzNqalpZN2VvUHIzMHlfdFFyWkxrNXdEX21SWk1WODUxeFZVS2RDY1VoXzMxdDFUdHZObU5GQzdvaHJIYjVKSzQyNC1MQWtvSU0zUVA0elBUZkQwVlE0?oc=5",
-   "temps": "2026-12-24T17:11:46+00:00"
+   "cat": "Catastrophes",
+   "titre": "Sécheresse : reconnaissance de l'état de catastrophe naturelle pour ces 24 communes du Nord - France 3 Régions",
+   "source": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ0RsZUJ3VTFiQ3ZyQllMRm95WDRMM3UtNzhOOWNDLXc2bVN3b3lWXzUyYlNxd1p0T1V0VHZnUXRvRTdDNEl1UmxDUUpnT1FkN3ItaGVvVGFabW1uU18wRGpSME4wMEJEWjJLTWJaU0hQNHFNZ2RuMUNBbEV0cTBRdEdFLTcwLXNDX3BTUWlXbXlsSVZwczlraHVDc0lCbXRzQUdRNzJxTVZYVkFfNWtaaW1uajJlamYtYlc0SUFnd0ZkNG1mWTlqUlptVjNIel80UXhGOEpPRUlKcFRONzBvdWpHTDVvSnJPdUY3QTg3OXdDWmg3QkhNQnU2VS1zQQ?oc=5",
+   "temps": "2026-12-25T10:20:02+00:00"
   },
   {
    "cat": "International",
-   "titre": "Les Afro-Palestiniens, une communauté centenaire de la vieille ville de Jérusalem",
+   "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+   "temps": "2026-12-25T10:17:27+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+   "temps": "2026-12-25T10:15:43+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html",
+   "temps": "2026-12-25T10:15:10+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
+   "temps": "2026-12-25T10:14:54+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un tour du monde en images des célébrations de Noël",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html",
+   "temps": "2026-12-25T10:13:32+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : L’OTAN promet de renforcer ses défenses sur son « flanc est »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-la-russie-accuse-l-ukraine-d-avoir-viole-la-treve-de-noel-plus-de-3-000-fois-des-frappes-russes-visent-plusieurs-regions-ukrainiennes_6823647_3210.html",
+   "temps": "2026-12-25T10:09:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un projet de data center proche des jardins de Monet “inquiète la France rurale”",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/reportage-les-afro-palestiniens-une-communaute-centenaire-de-la-vieille-ville-de-jerusalem_290916",
-   "temps": "2026-12-24T16:45:06+00:00"
+   "url": "https://www.courrierinternational.com/article/tech-un-projet-de-data-center-proche-des-jardins-de-monet-inquiete-la-france-rurale_297927",
+   "temps": "2026-12-25T10:08:19+00:00"
   },
   {
    "cat": "International",
-   "titre": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+   "titre": "À l’ombre du British Museum, l’étrange affaire de la vitrine brisée du magasin de cachemire",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/enquete-a-l-ombre-du-british-museum-l-etrange-affaire-de-la-vitrine-brisee-du-magasin-de-cachemire_288266",
+   "temps": "2026-12-25T10:05:07+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France - France 24",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
-   "temps": "2026-12-24T16:39:50+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHEyNFN5cjBsNzhELTNyX2Fmb3JTVVJubXNBUmpCZHJXSndVLW1BMnVfdWZKZkNfT0g3S0Nmd0U4ODQ4SjVuOE05RUVSZXJhdmhnOXg0am5mQkRDa1JlXzRIQXg0RWZXTnA2b2cyMEtxTW4zMk5feFBTUkloT1AxS0IzT2FjRm10bl9xeWlOY3pzemVwX1pnN0RiLVlzeWRHVXNrOGpuTFRoX1RmT0FVNUZiUGZuMU5ZakcxcklqMU8yNmRPRFpQeQ?oc=5",
+   "temps": "2026-12-25T10:04:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’impossible voyage en Corée du Nord d’Anne-Isabelle Tollet, qui prétend dans un livre avoir participé au marathon de Pyongyang",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/l-impossible-voyage-en-coree-du-nord-d-anne-isabelle-tollet-qui-pretend-dans-un-livre-avoir-participe-au-marathon-de-pyongyang_6825247_3210.html",
+   "temps": "2026-12-25T09:48:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: le président ordonne une enquête sur des accusations de détentions arbitraires et de tortures",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261225-rdc-le-pr%C3%A9sident-ordonne-une-enqu%C3%AAte-sur-des-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures",
+   "temps": "2026-12-25T09:45:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+   "temps": "2026-12-25T09:35:17+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "La Chine Veut Participer À La Reconstruction De Gaza Et Pose Ses Conditions - i24NEWS",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQmdqdVJqaWMyamVTZWdyOE9FcVVsZzJELXhwQzdfcGo0aEM3WG9FSUVaV3ctM1NUeE1OTGxnWGFQUXdwY3p4QTI0MVZXa3hVRV9tbzZwWi1sLU1yeFRFZFRVUEUwX3JNSUJzRC1HTGtWb0xiWEtrWXRja2t0bU9kcWMyWUwwWEZiQ253Ny1IUDhJcTA1OThvSDU3cmVsZC1iMEFLTUJubmdpMDBZOGRLZlROSTRsTG1qRk96T1QwVVN3bnM?oc=5",
+   "temps": "2026-12-25T09:24:05+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L'Albanie trace son avenir européen alors que l'Espagne célèbre quatre décennies d'adhésion à l'UE - Atalayar",
+   "source": "Atalayar",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWko5eUQwOXZ2bktRTkVaNkRfU19nakpNa0JjZGtaM1l5YVFPX1lkbEpzZWVKRWw2dUdPcTNjWXFHdGlfY0NTdXpOOTIwbmQ1Y2tOeTVLR1hTUkJ4ZjZMbTBld1RycXhIWnBmUWxSbDA0X2F2U0pnS2szU3oxdkNGUFR4LUlsODQxaHRQMHZwSW5Pd0FLOC1sOHVsbXQ0X191TWdYVnkta1U0T3lHQ091YTljSm4zRmFiZHNobzlzdGZwM0F3VW5MRWEwanhZanJIZWFpakpyQzdBQzJYeVZMZlpqd3FJLU1TZ2NEXw?oc=5",
+   "temps": "2026-12-25T09:15:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/medecine-cancer-du-pancreas-comment-le-daraxonrasib-a-fait-disparaitre-des-tumeurs_288896_1",
+   "temps": "2026-12-25T09:14:51+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Semi-conducteurs : Donald Trump va signer un texte renforçant les restrictions contre la Chine - La Tribune",
+   "source": "La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVDU4aE9ZU2UzU2RLVjl2TXEzamhhWE5KaEcyTnZsVDlkYXNPMXdaUWNqeUlOSUZXZXFJbmJ2Q2pIdFNZemIwLTMzRzMwazBZMDNlU0V5RlB1c0hYNlJJamhZNGxYQUJDNENhSmVuem1idE5RWXNtd3ZPeDRNb3k1bHExcWd2clZQN0dvRkxpenh4S3hoQWRCQjJob1hjMmQzTHdGV1RWVnVKTlVKcWtSMDU5RXc0c1lYYkJmdjRRNjR0dkFOMGpVbzdJSmZWeGpHaWkydWE2dFdacGtvVlE?oc=5",
+   "temps": "2026-12-25T09:10:00+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "DIRECT. La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbzNWYUxmNllwRGlGUVI5NWl0R0VWN0dDSTI1SmF3YjIwTVVqZkpsTGp5eWpYZEtibFFWMUcxVzY2Uk9qMW5JdWdJV3d2ZTloX09Dc3RHdlNmUU83OTBIaWVmZ05WUTlxamI3WW1xdzRQM2Nqa1EtdGVwR1RTQm02cjliNVJlLXNTaXRjWnNiUUVkV2Jadkl3SldNTHJ4bTl2SjA1d0kyVEp5STlVSWozM2tydEpkLU5HLUdnSXB3TWNzNl9UWm5HTTFiejZUTEZOTmd2WkZEUE1oay1fU09uNm5DSGJBb3lT?oc=5",
+   "temps": "2026-12-25T09:06:21+00:00"
   }
  ],
  "avertissements": []
