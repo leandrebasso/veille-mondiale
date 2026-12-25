@@ -1,29 +1,17 @@
 {
- "updated_at": "2026-12-25T00:07:11+00:00",
+ "updated_at": "2026-12-25T05:47:44+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+   "titre": "Le cessez-le-feu toujours en cours entre l'Ukraine et la Russie malgré des violations rapportées par les deux camps - BFM",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-25T00:07:11+00:00",
+   "temps": "2026-12-25T05:47:44+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
-   "source": "Le Monde"
-  },
-  {
-   "id": "politique-1",
-   "cat": "politique",
-   "titre": "Au Pakistan, un attentat suicide visant des funérailles fait au moins 27 morts",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 30.4,
-   "lon": 69.3,
-   "temps": "2026-12-25T00:07:11+00:00",
-   "gravite": 1,
-   "url": "https://www.courrierinternational.com/article/terrorisme-au-pakistan-un-attentat-suicide-visant-des-funerailles-fait-au-moins-27-morts_297796",
-   "source": "Courrier international"
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPemtJUE1VeTZEVE9yWkstQXBncGxaZkI0NWVQZTJNMHpuZHpwbl9oY0RYbk56RzZQRGRiN2ZZYXdRV1YxbFFZdHpWQ3JLZjQtMDlvejAzdzdHYm9PZ2FXakFrajNuelo1bDdKSE8zWjRsM2xSX1Y2MXFWZ2VaZEdSSHdqczctOG1KR3dLeHdta0RSaU44YjJ0NXN3S0x4cmVRX1UxQk5HZEtJUTVTa29uU05aVUpIQndjaF84ajd4czhMVmpoYUtUbWdUbEV6bUg3UVVTU3hVdm1kMFloelJqQ2dvZlFUVlNlbVlGaFhQOTYyQ05UOTRCVlZNWm1palJLSnpaNmRfOVJFeFpJVXo5ME1tdWNTMXVaVmVKY0lLcw?oc=5",
+   "source": "BFM"
   },
   {
    "id": "meteo-pyongyang-grand-froid",
@@ -32,10 +20,34 @@
    "resume": "Minimales de -14 °C.",
    "lat": 39.04,
    "lon": 125.76,
-   "temps": "2026-12-25T00:07:06.434471+00:00",
+   "temps": "2026-12-25T05:47:38.630260+00:00",
    "gravite": 2,
    "url": "https://open-meteo.com/",
    "source": "Open-Meteo"
+  },
+  {
+   "id": "usgs-us7000u8ep",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "93 km au sud-sud-ouest de Atocha, Bolivia",
+   "lat": -21.6658,
+   "lon": -66.6767,
+   "temps": "2026-12-25T03:29:13.181000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u8ek",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "17 km au ouest-sud-ouest de Orkney, South Africa",
+   "lat": -27.0567,
+   "lon": 26.5181,
+   "temps": "2026-12-25T02:47:09.136000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u8dl",
@@ -182,54 +194,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u89s",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "15 km au nord-nord-est de Netrakona, Bangladesh",
-   "lat": 25.0111,
-   "lon": 90.7791,
-   "temps": "2026-12-24T05:23:15.754000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u89g",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,1",
-   "resume": "88 km au sud-est de Shinmachi, Japan",
-   "lat": 34.6553,
-   "lon": 141.0788,
-   "temps": "2026-12-24T04:06:29.632000+00:00",
-   "gravite": 5.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u890",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "254 km au sud-sud-est de Amahai, Indonesia",
-   "lat": -5.4834,
-   "lon": 129.7653,
-   "temps": "2026-12-24T02:04:11.887000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u88z",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "9 km au ouest-nord-ouest de Ōzu, Japan",
-   "lat": 33.5463,
-   "lon": 132.461,
-   "temps": "2026-12-24T01:55:45.185000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
@@ -252,27 +216,148 @@
    "gravite": 1,
    "url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
    "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104324",
-   "cat": "catastrophe",
-   "titre": "Inondation — Bolivie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -17.4012,
-   "lon": -66.1676,
-   "temps": "2026-12-15T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
-   "source": "GDACS"
   }
  ],
  "news": [
   {
+   "cat": "International",
+   "titre": "En images : Inde, Mexique, Russie... Les pères Noël à travers le monde",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
+   "temps": "2026-12-25T05:39:48+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+   "temps": "2026-12-25T05:33:10+00:00"
+  },
+  {
    "cat": "Ukraine",
-   "titre": "Ukraine/Russie : la trêve ne tient qu'à un fil ? - 24/12 - BFM",
+   "titre": "Le cessez-le-feu toujours en cours entre l'Ukraine et la Russie malgré des violations rapportées par les deux camps - BFM",
    "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjlBbUViZzcwa0J3S3Z0bkNEcXF5LWotRzhfMHNRS0pBNVhZMjZPVXlqOFBqem1vZlE0YldYbEcwdmoxSV96ZGpMZTdRZDFBNDRubDZndDJTWWVtN1B4MWhrS2ptcjNLSm83UFd3T2ZwdWxCa1lqVU1qS3JWUS00U2Z6djdLLWRHSTI2cThTZi1vbFB2UnVKSkNJZ3RDOEZwbW4weGhBdEdrSEI3Rm45VVV6WVFQTUo1aUdOSnpKR0l3ZGtnbWpnNko4Yw?oc=5",
-   "temps": "2026-12-24T23:02:21+00:00"
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPemtJUE1VeTZEVE9yWkstQXBncGxaZkI0NWVQZTJNMHpuZHpwbl9oY0RYbk56RzZQRGRiN2ZZYXdRV1YxbFFZdHpWQ3JLZjQtMDlvejAzdzdHYm9PZ2FXakFrajNuelo1bDdKSE8zWjRsM2xSX1Y2MXFWZ2VaZEdSSHdqczctOG1KR3dLeHdta0RSaU44YjJ0NXN3S0x4cmVRX1UxQk5HZEtJUTVTa29uU05aVUpIQndjaF84ajd4czhMVmpoYUtUbWdUbEV6bUg3UVVTU3hVdm1kMFloelJqQ2dvZlFUVlNlbVlGaFhQOTYyQ05UOTRCVlZNWm1palJLSnpaNmRfOVJFeFpJVXo5ME1tdWNTMXVaVmVKY0lLcw?oc=5",
+   "temps": "2026-12-25T05:16:16+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Dernières heures de trêve pour Noël entre la Russie et l'Ukraine - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMEZ0elVUYlNpS3BCV2xHYUdRN3QxdVo1eDItVktNM2VlQ1pRd005TFg5cm1ZNFh3MFBHN0ljMVNYUEZLUFJXNXpTYjFkaUMyWXpqVWVuTW5NZjlhZUVPY0JPUWxudE1YZUFmUjlEcHpxeUJCSU9oTlJManZzQ0hGYl8ydWlnVFJ6N0dYUkwtNXhFOE9ZU2l5dHZRS0MzcWx5Zkd4QkNwTTR6eEptRHRFVWMwVVZQR1JLd2c?oc=5",
+   "temps": "2026-12-25T05:10:22+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : Mauvaise nouvelle pour les Ukrainiens, Rassvet, le \"Starlink russe\", peut être freiné mais pas arrêté - L'Indépendant",
+   "source": "L'Indépendant",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRVNFUDVrNms4ZDI2cnVMSEhVVzdIWDc2T0prd0pHOFJWSjFTbFlFZmZkVHI4NnI5UFZwMGNxSHg2U1J0RTBrekVzbkNPb09mbEwxdUVCVmRMNTNUdlliaEdSUnppNjFyek5PUEp4d3hFZjZQbUJxUkdJNmxhSFVIVlprWVZBN1Fvd1M2eUItMGxCZXNORHMwaExGTmxiVllPY3ctYTRYb1ZXUmFPSno2WnpRZ1ZwMkVnYWk4TC1USE93b3g4Y1JkbG13WVVVSkpYek1nX0VpZktxNV80ejlXNDU2UXhPUVlySU5QNi1Ra1J2aWRrZFZzS3N3?oc=5",
+   "temps": "2026-12-25T05:05:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html",
+   "temps": "2026-12-25T05:00:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les marchés de Noël, ou la nostalgie en toc d’un monde qui n’a jamais existé",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/opinion-les-marches-de-noel-ou-la-nostalgie-en-toc-d-un-monde-qui-n-a-jamais-existe_297139",
+   "temps": "2026-12-25T04:41:06+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Vers une nouvelle ère au Moyen-Orient, sans interventions étrangères ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/analyse-vers-une-nouvelle-ere-au-moyen-orient-sans-interventions-etrangeres_290926",
+   "temps": "2026-12-25T04:32:04+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895",
+   "temps": "2026-12-25T04:31:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La trêve de Noël “globalement respectée” par la Russie et l’Ukraine",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894",
+   "temps": "2026-12-25T04:31:25+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les Britanniques sont mordus de fromages français, et un peu inquiets",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-les-britanniques-sont-mordus-de-fromages-francais-et-un-peu-inquiets_296450",
+   "temps": "2026-12-25T04:26:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ubuntu”, “gongqing”, “popoutchik”, des mots étrangers qui nous font du bien",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/vocabulaire-ubuntu-gongqing-popoutchik-des-mots-etrangers-qui-nous-font-du-bien_292091",
+   "temps": "2026-12-25T04:13:14+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Je suis fan de Harry Potter, mais mes deux filles détestent”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/culture-je-suis-fan-de-harry-potter-mais-mes-deux-filles-detestent_295388",
+   "temps": "2026-12-25T04:04:08+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz",
+   "temps": "2026-12-25T03:50:01+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Station spatiale internationale: une intervention de Noël hors les murs pour les occupants des lieux",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux",
+   "temps": "2026-12-25T03:30:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
+   "temps": "2026-12-25T02:21:55+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Sur les 18 000 milliards d’euros de PIB de l’Union européenne, la part des salaires atteint 38 % - Économie Matin",
+   "source": "Économie Matin",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGZqLTR0RGl4dTZyVzltM1RZQUh1THdjVkdNakd3RkNydFJ0LWZuTlJIRHA2VWFBWlN3Z3Z6ZERQVzJVUGNSNHFLbnVicVRXQ2lqUS1OckljU1NfN2N5MGpqcmdiUWR4UFc5ZFA2bWpIQUZOR21VSXRjR0ZTUjlRX1RvYUttSlF6UERF?oc=5",
+   "temps": "2026-12-25T01:51:18+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter",
+   "temps": "2026-12-25T00:22:26+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Thaïlande: trois militants pro-démocratie emprisonnés pour crime de lèse-majesté",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9",
+   "temps": "2026-12-24T23:36:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump",
+   "temps": "2026-12-24T22:48:20+00:00"
   },
   {
    "cat": "International",
@@ -287,20 +372,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
    "temps": "2026-12-24T22:36:26+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Donald Trump s'est félicité du cessez-le-feu entre la Russie et l'Ukraine, qu'il affirme avoir initié - Orange Actualités",
-   "source": "Orange Actualités",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZjN0QVRHM3VhX2hNMVVhRGxSWHc3YVdqT2ZpVldsRUNwcGJmTjhqdHRia1BtTEk3VzRGYlZsTll2eTZxR0tjOW9vQUhHWW5HTWRKU2tnXzFpakl3X0U3NGZhbjFuRDhkVU5HaGJ0czBONDU1SHlnR1p0M08yT0taalpYZE4zWDVTZnFWMzZNVEJUTUlsWUFzMGEzOENGWElseFFRa3E1YTQ0N3pYSzA2clpFLTg4d29sTnN6SUg5MmhyT05ubk9DQmt2dkFaM3ZpZUNKR056MGZzMjdWTGFqSm9BMlZqTXVjVHBGWmh3?oc=5",
-   "temps": "2026-12-24T22:26:00+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "MAZAMET. Mazamet jusqu'en Chine : une carte de France raconte le rayonnement de la cité lainière - letarnlibre.com",
-   "source": "letarnlibre.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVRsSHFQaktPSmo1MlV2VUZpYTJwenFoc3E4RnE0empybmN3bXUzMzRnMGRRWHRoSXJFTXRtUzlFQzY0LVlrOWZIYUc5bnM4NDJoeTBMcUNTMWFIbGVqYWdpV1Z0RkFEaUMyOHNOUkltUXdrUmZNOC1GYnZqcWxPem1zaTZGa0VWbDRGMExHS1ZGZjdUNEk5YnFlZ01aYW9kWWZmbG40MlVWSktCZlBUN0FNazdlbEZKWEhUVmswMGxPOHRPcWotaU91UHJVMnY4ZUFn?oc=5",
-   "temps": "2026-12-24T21:38:00+00:00"
   },
   {
    "cat": "International",
@@ -331,25 +402,11 @@
    "temps": "2026-12-24T20:42:14+00:00"
   },
   {
-   "cat": "Moyen-Orient",
-   "titre": "De New York à Pékin en passant par Gaza : les célébrations de Noël à travers le monde en images - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLUowR1dLMkNzY21jS2lfVXptRzJiVTlUTUxFQktIck9uUWtCRlZqR3NJdTF3bXoxMlhEV01UdnZpa0hqeGgxbGI4UkN0M2FMMXd3YWs3UnVsT3VJVm54a1gyTUdfX3ZFU0VqVHlWWEpsdlpJVG13VktxN21UUGgtb1lQZ3FQMTlBM3hESVg1eUx3enBleGROTElUZTVPcVNxaDhUU0tXOXhDdTN5OGU2S3poTTZkQ0JfdzFYUUFBdXpCbV9Odmt0ZHFfRFE3eTJqSi1vMFA5ZWtrTUFyMmRzekl3d3ZTaHlqSFZpR0IzZFJZQjVORVBfVWdCbVZ3QQ?oc=5",
-   "temps": "2026-12-24T20:34:18+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
    "source": "France 24",
    "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
    "temps": "2026-12-24T19:53:53+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Hong Kong: la préoccupante situation de l'ex-patron de presse Jimmy Lai",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-hong-kong-la-pr%C3%A9occupante-situation-de-l-ex-patron-de-presse-jimmy-lai",
-   "temps": "2026-12-24T19:45:02+00:00"
   },
   {
    "cat": "International",
@@ -429,6 +486,13 @@
    "temps": "2026-12-24T17:49:59+00:00"
   },
   {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : Deux soldats de la République dominicaine, recrutés par la Russie, meurent au combat - Outre-mer La 1ère",
+   "source": "Outre-mer La 1ère",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNlZoQXhscXFaRG4xZkZHN0lYRHM4LVlNamtrNDBFdHZkbUJvdHF1QzFRY3RFMGlOVW5IWllmdUhWUVRYRm1PQ003QTMtdGdjaXlVWjR0VVNWaURhYk90SXZaaENNek5wckM2clhMMy1hQnFuUGFlcWdnRmpuemVYcTQ5U2h5Q2VtM0cyVldPaUxRODRMeWhYT25ENlNWTGk4VWxKR2c2ellvRXg5aUwzcEUtZk1GR0wza1FaWXVHbno0NFdza3dfQjRsOGFJNllya19hd0EtUGJRakpBQXB3WFhhWVRsVHJS?oc=5",
+   "temps": "2026-12-24T17:48:45+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Les Pays-Bas plongés dans le brouillard, pour combien de temps encore ?",
    "source": "Courrier international",
@@ -471,13 +535,6 @@
    "temps": "2026-12-24T17:19:51+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Surveillance aérienne, autorisation, code couleur: quand les autorités prennent très au sérieux l’arrivée du Père Noël",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/g%C3%A9n%C3%A9ral/20261224-surveillance-a%C3%A9rienne-autorisation-code-couleur-quand-les-autorit%C3%A9s-prennent-tr%C3%A8s-au-s%C3%A9rieux-l-arriv%C3%A9e-du-p%C3%A8re-no%C3%ABl",
-   "temps": "2026-12-24T17:14:48+00:00"
-  },
-  {
    "cat": "Amériques",
    "titre": "Afrique et Amérique latine : les leçons d’un destin économique commun - Euronews.com",
    "source": "Euronews.com",
@@ -497,111 +554,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
    "temps": "2026-12-24T16:39:50+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine",
-   "temps": "2026-12-24T16:36:33+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine - Yahoo Actualités",
-   "source": "Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWFHSmNoajllWVkxRG5LUDdzaUVKYWFBU01Mb0t6UndrN2lzdU1JYTJJX3hLQVhkbDJzZkhxM09aZktNalVmTFlzbUFvV1Z3VEVJdzl0VjFYdVphSzRVaTZOTTJSWkJwRHNKQTFmS3ZSNnY0V1RndC0wMTdKLXFMWHVsUkNDYXpmNDdUNmw5QnJ0VnpSd1E?oc=5",
-   "temps": "2026-12-24T16:36:33+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
-   "temps": "2026-12-24T16:34:25+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html",
-   "temps": "2026-12-24T16:30:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Corée du Sud, une fronde étudiante pour sauver l’indépendance de la justice",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/manifestations-en-coree-du-sud-une-fronde-etudiante-pour-sauver-l-independance-de-la-justice_297861",
-   "temps": "2026-12-24T16:30:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les cryptoactifs du clan Trump, la vache à lait qui risque de s’épuiser",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/etats-unis-les-cryptoactifs-du-clan-trump-la-vache-a-lait-qui-risque-de-s-epuiser_297769",
-   "temps": "2026-12-24T16:15:02+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "\"Une reconnaissance indispensable\" : 47 communes de Franche-Comté reconnues en catastrophe naturelle après la sécheresse, les habitants doivent contacter leur assurance - France 3 Régions",
-   "source": "France 3 Régions",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQc3VVdm1IcjNhOWlhaUs1cXhObm00T3hCQmdtUWgzelhMb1M5LVl3bndHdUc3N3pGZTdQRzQ0ZlZ1aTFWZ3JNWk9uSGVkQ2dBVFZHWnlfS05aZDlGaGJKMGdmTTdJN2hhVUhGUDhodF9EdUVHUjBRWnZHWEtZUlIzcTNGMFdVZWo2M29tWmF4MFBzSWtaWjhjbmpkQ0NqMUNWOHZTdEVTVzNiRm1EdEQ2SWRhMkRuNVgyYkdtMFJva09uMGo2Qi1taWhEQ0JrYUhMWGZwQTY5NjlRT2FpT1lXcW5GQi04S0E1THp3MDZLVG5fcjlrZ01iTUZNaVZ4Y0p2OWxjWmhlVVVfT3lqOWhUTFZOb0NfZDNzUEFseS1sd3lqc0wyWDJTRXNMZW1GUE9NOE9BU3BuQ28xVURTc2tfbkR0eW9tbWhxTzRxN0RxYlY2RC1TY1dNX2VtTW5Zc2xybXZ1T2hQT1RWcTRJRXQ0ZEppbw?oc=5",
-   "temps": "2026-12-24T16:14:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "France: pour Noël, les épidémies de grippe, Covid et bronchiolite mettent les urgences sous pression",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261224-france-pour-no%C3%ABl-les-%C3%A9pid%C3%A9mies-de-grippe-covid-et-bronchiolite-mettent-les-urgences-sous-pression",
-   "temps": "2026-12-24T16:07:27+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire",
-   "temps": "2026-12-24T16:02:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html",
-   "temps": "2026-12-24T16:00:22+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Japon, des enseignants créent la polémique en reproduisant des actes de discrimination dont furent victimes les chrétiens au XVIᵉ siècle",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/24/au-japon-des-enseignants-creent-la-polemique-en-reproduisant-des-actes-de-discrimination-dont-furent-victimes-les-chretiens-au-xvi-siecle_6825108_3210.html",
-   "temps": "2026-12-24T16:00:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Au Pakistan, un attentat suicide visant des funérailles fait au moins 27 morts",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/terrorisme-au-pakistan-un-attentat-suicide-visant-des-funerailles-fait-au-moins-27-morts_297796",
-   "temps": "2026-12-24T15:52:53+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
-   "temps": "2026-12-24T15:50:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Une sortie spatiale menée en urgence la veille de Noël pour effectuer des réparations sur l'ISS",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261224-la-veille-de-no%C3%ABl-une-sortie-spatiale-men%C3%A9e-en-urgence-pour-effectuer-des-r%C3%A9parations-sur-l-iss",
-   "temps": "2026-12-24T15:49:52+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Russie : le cauchemar de Doudinka, “sans chauffage, sans électricité et sans eau”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/siberie-russie-le-cauchemar-de-doudinka-sans-chauffage-sans-electricite-et-sans-eau_297766",
-   "temps": "2026-12-24T15:45:09+00:00"
   }
  ],
  "avertissements": []
