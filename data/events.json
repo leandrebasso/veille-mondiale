@@ -1,53 +1,29 @@
 {
- "updated_at": "2026-12-24T20:08:34+00:00",
+ "updated_at": "2026-12-25T00:07:11+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky - Le Monde.fr",
+   "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 49.0,
    "lon": 31.4,
-   "temps": "2026-12-24T20:08:34+00:00",
+   "temps": "2026-12-25T00:07:11+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaUxBcHFxdVVCNXVCNHM5Mjg4Zjc4TFVvajdGSTBEd05QRmNYcE5IWWRCQUZZNzY4UTZhaG5NWk0yM2NTTVFCcUJPSTdBLUxNeDhtdURIcDE2UjJndWZZbVQtRExPOS1rQnBkZVBidHhnSW9XbXZVUTRCX3ZkM2tNQnNDcVVTN0N2bjdvb0RDelNjSjJGd000MVpRTloxMzIyaV91ckl1VkIwOER5SzFMNmc3TDVsUTI1NWhmLVB6a2JkWlRWd3hNNHNTbW5EZ3FWUURjWjVFanl3NzdTYmREOTVnWENmSVk2WmxqMk1GLWtfbWhZZjJZT3lPdDJFNFhaS3pPZWZn?oc=5",
-   "source": "Le Monde.fr"
+   "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-1",
-   "cat": "politique",
-   "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations - France 24",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-24T20:08:34+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeXBqc3Z5VWRGZWsyMk13VENha0ZRNXFZT2lKQWd2UlJOODE4STV3MmNfX0hHT1liWUNYcEp4eXVwZlBrclR2ME5jVUl3Y1d5WHZ4NG9iTlA1cV9JM0p3bTFSeDRXRTZUenZnWnlPUFJxNHlRMGlWX1VtQ1RYcE00TDlBd1lscGZ0WDNnSHBxbGU0ZXBtQnJtSHJUcGFVQTZSNDJOUlNvV0NvUVV2bG5oTmZPQ2FwRlRzcWFHck5mUHR4V1A4ZzJjeGZ5eFVTN2dpQ1dLYWppUVpFS0JIem1qOVp5YmtZcDhGcUs0OQ?oc=5",
-   "source": "France 24"
-  },
-  {
-   "id": "politique-2",
    "cat": "politique",
    "titre": "Au Pakistan, un attentat suicide visant des funérailles fait au moins 27 morts",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 30.4,
    "lon": 69.3,
-   "temps": "2026-12-24T20:08:34+00:00",
+   "temps": "2026-12-25T00:07:11+00:00",
    "gravite": 1,
    "url": "https://www.courrierinternational.com/article/terrorisme-au-pakistan-un-attentat-suicide-visant-des-funerailles-fait-au-moins-27-morts_297796",
    "source": "Courrier international"
-  },
-  {
-   "id": "politique-3",
-   "cat": "politique",
-   "titre": "Chine-États-Unis, la guerre des puces menace six mois de trêve commerciale - Alliancy",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 39.5,
-   "lon": -98.4,
-   "temps": "2026-12-24T20:08:34+00:00",
-   "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzhUb0lhX3NNc1dKbHNTR0RNVWtadUV0QlVMSHlkMkdqZlJCVXVlZHVvcHFvYlpkSld1a083UTdXMmlSVzVPZnhrUTVyd0ExYU1YZ0hxa3FqTjBtZEtPMWdLZUxUcURMNkk5Nk55d19zRHlLU0IydkU2VUd2dmZCbU40VEdBRXNlVnBRLXdQdXBDYXdGTGQ1cXp1WE4xSWowSlNIR2N3SU5SQ3FvU1BsS1ozZG1iNGNxRnI1d3JmWjdFWWlqOUtzaEFn?oc=5",
-   "source": "Alliancy"
   },
   {
    "id": "meteo-pyongyang-grand-froid",
@@ -56,10 +32,22 @@
    "resume": "Minimales de -14 °C.",
    "lat": 39.04,
    "lon": 125.76,
-   "temps": "2026-12-24T20:08:28.826801+00:00",
+   "temps": "2026-12-25T00:07:06.434471+00:00",
    "gravite": 2,
    "url": "https://open-meteo.com/",
    "source": "Open-Meteo"
+  },
+  {
+   "id": "usgs-us7000u8dl",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,8",
+   "resume": "2 km au sud de Yamato, Japan",
+   "lat": 35.4465,
+   "lon": 139.4503,
+   "temps": "2026-12-24T23:00:23.005000+00:00",
+   "gravite": 4.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u8cg",
@@ -95,6 +83,18 @@
    "temps": "2026-12-24T16:23:53.844000+00:00",
    "gravite": 5.0,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u8bu",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "western Indian-Antarctic Ridge",
+   "lat": -49.758,
+   "lon": 125.5391,
+   "temps": "2026-12-24T15:25:17.666000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu",
    "source": "USGS"
   },
   {
@@ -230,51 +230,15 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u87h",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,0",
-   "resume": "31 km au nord de Port-Olry, Vanuatu",
-   "lat": -14.7592,
-   "lon": 167.0599,
-   "temps": "2026-12-23T22:20:50.416000+00:00",
-   "gravite": 5.0,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u87a",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "Kermadec Islands, New Zealand",
-   "lat": -30.1154,
-   "lon": -178.4209,
-   "temps": "2026-12-23T21:58:43.146000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u85u",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,1",
-   "resume": "124 km au sud de Kokopo, Papua New Guinea",
-   "lat": -5.4651,
-   "lon": 152.2608,
-   "temps": "2026-12-23T20:12:15.246000+00:00",
-   "gravite": 5.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
    "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -14.6,
-   "lon": -149.0,
+   "lat": -14.9,
+   "lon": -148.9,
    "temps": "2026-12-22T06:00:00",
    "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=5&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=6&eventtype=TC",
    "source": "GDACS"
   },
   {
@@ -305,10 +269,80 @@
  "news": [
   {
    "cat": "Ukraine",
-   "titre": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaUxBcHFxdVVCNXVCNHM5Mjg4Zjc4TFVvajdGSTBEd05QRmNYcE5IWWRCQUZZNzY4UTZhaG5NWk0yM2NTTVFCcUJPSTdBLUxNeDhtdURIcDE2UjJndWZZbVQtRExPOS1rQnBkZVBidHhnSW9XbXZVUTRCX3ZkM2tNQnNDcVVTN0N2bjdvb0RDelNjSjJGd000MVpRTloxMzIyaV91ckl1VkIwOER5SzFMNmc3TDVsUTI1NWhmLVB6a2JkWlRWd3hNNHNTbW5EZ3FWUURjWjVFanl3NzdTYmREOTVnWENmSVk2WmxqMk1GLWtfbWhZZjJZT3lPdDJFNFhaS3pPZWZn?oc=5",
-   "temps": "2026-12-24T20:00:08+00:00"
+   "titre": "Ukraine/Russie : la trêve ne tient qu'à un fil ? - 24/12 - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjlBbUViZzcwa0J3S3Z0bkNEcXF5LWotRzhfMHNRS0pBNVhZMjZPVXlqOFBqem1vZlE0YldYbEcwdmoxSV96ZGpMZTdRZDFBNDRubDZndDJTWWVtN1B4MWhrS2ptcjNLSm83UFd3T2ZwdWxCa1lqVU1qS3JWUS00U2Z6djdLLWRHSTI2cThTZi1vbFB2UnVKSkNJZ3RDOEZwbW4weGhBdEdrSEI3Rm45VVV6WVFQTUo1aUdOSnpKR0l3ZGtnbWpnNko4Yw?oc=5",
+   "temps": "2026-12-24T23:02:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+   "temps": "2026-12-24T22:37:18+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
+   "temps": "2026-12-24T22:36:26+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Donald Trump s'est félicité du cessez-le-feu entre la Russie et l'Ukraine, qu'il affirme avoir initié - Orange Actualités",
+   "source": "Orange Actualités",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZjN0QVRHM3VhX2hNMVVhRGxSWHc3YVdqT2ZpVldsRUNwcGJmTjhqdHRia1BtTEk3VzRGYlZsTll2eTZxR0tjOW9vQUhHWW5HTWRKU2tnXzFpakl3X0U3NGZhbjFuRDhkVU5HaGJ0czBONDU1SHlnR1p0M08yT0taalpYZE4zWDVTZnFWMzZNVEJUTUlsWUFzMGEzOENGWElseFFRa3E1YTQ0N3pYSzA2clpFLTg4d29sTnN6SUg5MmhyT05ubk9DQmt2dkFaM3ZpZUNKR056MGZzMjdWTGFqSm9BMlZqTXVjVHBGWmh3?oc=5",
+   "temps": "2026-12-24T22:26:00+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "MAZAMET. Mazamet jusqu'en Chine : une carte de France raconte le rayonnement de la cité lainière - letarnlibre.com",
+   "source": "letarnlibre.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVRsSHFQaktPSmo1MlV2VUZpYTJwenFoc3E4RnE0empybmN3bXUzMzRnMGRRWHRoSXJFTXRtUzlFQzY0LVlrOWZIYUc5bnM4NDJoeTBMcUNTMWFIbGVqYWdpV1Z0RkFEaUMyOHNOUkltUXdrUmZNOC1GYnZqcWxPem1zaTZGa0VWbDRGMExHS1ZGZjdUNEk5YnFlZ01aYW9kWWZmbG40MlVWSktCZlBUN0FNazdlbEZKWEhUVmswMGxPOHRPcWotaU91UHJVMnY4ZUFn?oc=5",
+   "temps": "2026-12-24T21:38:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Syrie: l'explosion d'une voiture fait trois morts et sept blessés à Damas",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
+   "temps": "2026-12-24T21:33:31+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+   "temps": "2026-12-24T21:25:59+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Les devises d'Amérique latine mitigées avant Noël; Cuba sur le qui-vive - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40a1BxaEFIYkZOeEdULVl5RXlJREt6aVFJWHZMNmROUmR5SlFDZXF4UFNUMU9NSG1OUjRvYnJjeklsZlM2dE1qNnVvX3NqRGNsbk9McV9MQ0FsR1dnTUdhbmwtQkZMS2Q5VXZPMFBlMU1teElmZk5z?oc=5",
+   "temps": "2026-12-24T20:42:14+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "MARCHÉS ÉMERGENTS-Les devises d'Amérique latine mitigées avant Noël; Cuba sur le qui-vive - Boursorama",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYmJSRDhSV01ua2hUcmZSNC1NT2JwWGVQNk00OEVuSkpsUzlocGYxU0pjQW5kTW1jQXV1QkZ2TW5kRGhpNUJxT1VMbGV2UFFfRHZMQXhUZ2hNTE5kR1FIS0l0VFUxWGxqNFQ5bnhVNkhMcXRsTlZVM2lJaW11TmZNY0pUMElLLWw1N0h1TGV3aTdGTVEtWm1RQXdnRjBGczVvWFBwSE5Gd1ZJVEVsWUxFVFk1R2hOZy1NT2o2SmwtRnFzNGI2ZW1zNkFIdDE3YVRuOThIcjZXQW5ybHlzWnYtTUpBQTVvXzBBek5sZ2hqYW1KcnM5WG0zeUZB0gH_AUFVX3lxTE02bDMzRDY3bC1oU0tvel96WG91UnM4ZmxkV2lGWXh2Zzlac0FlOFVGU20zM0NqVVBnSzdGUXZWdnd0ZWJsMHNfTEN5V1UtY1N2LUc2cnhQZjFEVklQUWVtNGlZb05hTVJ4Tk9Bai1QbndYOHEzOXBQYmswX3lyY3BwNi0yS1hMTG5VTmNwM25OUEM0cFFGN3p2UXRGcS1ITjc4bHJqZmYxTmVrbmVIeTVGX0otaVBwSEhMa1d0NjhfWGxocG8wN09WNUtmcFRhRzIwY2ZDcUIyMHJwdzRBalQ3bWVuUVg3ejFMQURyNkE5ZjVpYkltUXhldkF4anQxWQ?oc=5",
+   "temps": "2026-12-24T20:42:14+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "De New York à Pékin en passant par Gaza : les célébrations de Noël à travers le monde en images - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLUowR1dLMkNzY21jS2lfVXptRzJiVTlUTUxFQktIck9uUWtCRlZqR3NJdTF3bXoxMlhEV01UdnZpa0hqeGgxbGI4UkN0M2FMMXd3YWs3UnVsT3VJVm54a1gyTUdfX3ZFU0VqVHlWWEpsdlpJVG13VktxN21UUGgtb1lQZ3FQMTlBM3hESVg1eUx3enBleGROTElUZTVPcVNxaDhUU0tXOXhDdTN5OGU2S3poTTZkQ0JfdzFYUUFBdXpCbV9Odmt0ZHFfRFE3eTJqSi1vMFA5ZWtrTUFyMmRzekl3d3ZTaHlqSFZpR0IzZFJZQjVORVBfVWdCbVZ3QQ?oc=5",
+   "temps": "2026-12-24T20:34:18+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+   "temps": "2026-12-24T19:53:53+00:00"
   },
   {
    "cat": "International",
@@ -336,20 +370,6 @@
    "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
    "source": "France 24",
    "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-   "temps": "2026-12-24T19:34:27+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeXBqc3Z5VWRGZWsyMk13VENha0ZRNXFZT2lKQWd2UlJOODE4STV3MmNfX0hHT1liWUNYcEp4eXVwZlBrclR2ME5jVUl3Y1d5WHZ4NG9iTlA1cV9JM0p3bTFSeDRXRTZUenZnWnlPUFJxNHlRMGlWX1VtQ1RYcE00TDlBd1lscGZ0WDNnSHBxbGU0ZXBtQnJtSHJUcGFVQTZSNDJOUlNvV0NvUVV2bG5oTmZPQ2FwRlRzcWFHck5mUHR4V1A4ZzJjeGZ5eFVTN2dpQ1dLYWppUVpFS0JIem1qOVp5YmtZcDhGcUs0OQ?oc=5",
-   "temps": "2026-12-24T19:34:27+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "VIDÉO. Guerre en Ukraine: une trêve de Noël fragile - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzZTT1BiOVVKcnRndTZpdnUxaTd6dVJraWlxN3hHTXZvUktuYW5OS3l1NFJodzhvcmhyREtFM0ZnQWgzblFHeEtVS2IyUDVoY3F1WGkyWF9WSEVtSlZ3WDZtX2V3NHNsaXR4LXdYRnk1RE9iSDBKcThhMjZ4M25LVjJYQ1Zucm5xZ2c0MF9tMEpmRWY2SVo2Vm9feUdycWNCVUtlel9Kcw?oc=5",
    "temps": "2026-12-24T19:34:27+00:00"
   },
   {
@@ -381,20 +401,6 @@
    "temps": "2026-12-24T18:54:19+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1BKUTducEd4U3FhMnZQMHVPeFFwMmt6RFpPbkdjdFRNT0JZaUd4am1mWVdBZnM0WTZhVngySTFMay01Zzdja2ZVY0RkMmI4eTI1eDJNQlZ6WmJNeHNEdlNTb012QTlXcHVEdlJFV183dTBNS1JUUTl0V0xlTU9TNHk3N19vTFFYMUN6TUREWS15VVhzamZjUXR1bzdyX2VrTXBtYTh3ZkYzOC0zNVB3ZnBuZEhxWURRSWluSU04Um9odHk5MVladE9uYlpXbFRoSVZUbWo4LUNoM2hWVzRoVkw2UGdUN2Ra?oc=5",
-   "temps": "2026-12-24T18:45:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html",
-   "temps": "2026-12-24T18:31:33+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
    "source": "RFI",
@@ -416,13 +422,6 @@
    "temps": "2026-12-24T18:08:12+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Présidentielle 2027: pour s'inviter dans les repas des fêtes, les candidat lancent leurs jeux de société",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261224-pr%C3%A9sidentielle-2027-pour-s-inviter-dans-les-repas-des-f%C3%AAtes-les-candidat-lancent-leurs-jeux-de-soci%C3%A9t%C3%A9",
-   "temps": "2026-12-24T18:03:52+00:00"
-  },
-  {
    "cat": "Afrique",
    "titre": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid - France 24",
    "source": "France 24",
@@ -442,6 +441,13 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/livres/article/2026/12/24/anne-carson-prix-nobel-de-litterature-2026-je-crois-que-je-suis-fondamentalement-une-personne-qui-aime-divertir-les-autres_6825119_3260.html",
    "temps": "2026-12-24T17:30:09+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "VÉRIF' - Un \"nouveau coronavirus mortel\" se répand-il vraiment en Chine ? - TF1 Info",
+   "source": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN05BUW9hQzJZZGZzc29iOWFfbmxiSk9CNlBhNG9MdFFWSTlYLXBTNGtFWWhqdFNtMF9nQW9vR3VzYkhfRWk3eXBQcVl1ZTltN1pMOU1ULXZ5MTI3aHdBV3N6TVlBZDVjT1FHa1lDdFhxelNyS2U3cUhiZ3NGUFhTYkp3Rl9aTmhTemxpZ2lnSDByby1pWk5La1NqbnJBNmZxYk9yX1ZHNkNkWVhheDJtSjU4M2lEcFZtaHhUN3paTjVSR29hZ2pVbVJPZ1RCQlNrRTAyejZVWkY5TTZPUWRJ?oc=5",
+   "temps": "2026-12-24T17:29:52+00:00"
   },
   {
    "cat": "International",
@@ -535,6 +541,13 @@
    "temps": "2026-12-24T16:15:02+00:00"
   },
   {
+   "cat": "Catastrophes",
+   "titre": "\"Une reconnaissance indispensable\" : 47 communes de Franche-Comté reconnues en catastrophe naturelle après la sécheresse, les habitants doivent contacter leur assurance - France 3 Régions",
+   "source": "France 3 Régions",
+   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQc3VVdm1IcjNhOWlhaUs1cXhObm00T3hCQmdtUWgzelhMb1M5LVl3bndHdUc3N3pGZTdQRzQ0ZlZ1aTFWZ3JNWk9uSGVkQ2dBVFZHWnlfS05aZDlGaGJKMGdmTTdJN2hhVUhGUDhodF9EdUVHUjBRWnZHWEtZUlIzcTNGMFdVZWo2M29tWmF4MFBzSWtaWjhjbmpkQ0NqMUNWOHZTdEVTVzNiRm1EdEQ2SWRhMkRuNVgyYkdtMFJva09uMGo2Qi1taWhEQ0JrYUhMWGZwQTY5NjlRT2FpT1lXcW5GQi04S0E1THp3MDZLVG5fcjlrZ01iTUZNaVZ4Y0p2OWxjWmhlVVVfT3lqOWhUTFZOb0NfZDNzUEFseS1sd3lqc0wyWDJTRXNMZW1GUE9NOE9BU3BuQ28xVURTc2tfbkR0eW9tbWhxTzRxN0RxYlY2RC1TY1dNX2VtTW5Zc2xybXZ1T2hQT1RWcTRJRXQ0ZEppbw?oc=5",
+   "temps": "2026-12-24T16:14:03+00:00"
+  },
+  {
    "cat": "International",
    "titre": "France: pour Noël, les épidémies de grippe, Covid et bronchiolite mettent les urgences sous pression",
    "source": "RFI",
@@ -589,55 +602,6 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/siberie-russie-le-cauchemar-de-doudinka-sans-chauffage-sans-electricite-et-sans-eau_297766",
    "temps": "2026-12-24T15:45:09+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
-   "temps": "2026-12-24T15:44:23+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies",
-   "temps": "2026-12-24T15:41:24+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Dans l’est de la Libye, Saddam Haftar va succéder à son père, Khalifa",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/politique-dans-l-est-de-la-libye-saddam-haftar-va-succeder-a-son-pere-khalifa_297828",
-   "temps": "2026-12-24T15:39:20+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Coronavirus MERS : trois cas en Chine soulèvent la question de la propagation du virus - UN News",
-   "source": "UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tNGE0R0lkQzduWDNDVUJMUUEydllUSHR6WGNYS3hpbGVKRGhQRHNGZWZqQ25GcXRyVlJvZS1UeXBrbnFteFZVdWJxVXM0LWdDNjcxWEdMVQ?oc=5",
-   "temps": "2026-12-24T15:38:21+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Chine-États-Unis, la guerre des puces menace six mois de trêve commerciale - Alliancy",
-   "source": "Alliancy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzhUb0lhX3NNc1dKbHNTR0RNVWtadUV0QlVMSHlkMkdqZlJCVXVlZHVvcHFvYlpkSld1a083UTdXMmlSVzVPZnhrUTVyd0ExYU1YZ0hxa3FqTjBtZEtPMWdLZUxUcURMNkk5Nk55d19zRHlLU0IydkU2VUd2dmZCbU40VEdBRXNlVnBRLXdQdXBDYXdGTGQ1cXp1WE4xSWowSlNIR2N3SU5SQ3FvU1BsS1ozZG1iNGNxRnI1d3JmWjdFWWlqOUtzaEFn?oc=5",
-   "temps": "2026-12-24T15:37:42+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Reconnaissance de l’état de catastrophe naturelle - Les services de l'État dans l'Allier",
-   "source": "Les services de l'État dans l'Allier",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1dYbjRRN053NXlXRjlBSk1OdzlLYVdmeG5acnpvS1AyVjNWT2NrYWx0MFp2dFl5LWwwYXVzWV9NMHkxWmRXTmpPVXBSbjIwWnFBdldLUC1yUVpBcWpnYXhPODhnM2N6cTRiMEI0X2ZaTzZhajdqaGZZYVZKaS1MUm96YnVReG1tZ25GRFRUSWhkLUNWcGhoclFSZmxtVkJrVUxnOHVwX1ZkaHNjd0NhSnVyN0dEVzM5V2t6X3JyWWRDVldDWHNnV21mR0tZTlR6YjMw?oc=5",
-   "temps": "2026-12-24T15:33:30+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Jouets de Noël : la Chine monopolise toujours le marché français - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1J2NEwtQ0tyUmtUUGY3U0pwdkk1cW90MlhlTkswRkM2RXl6aHdUYVM3cElKb0FXTHFSTS12aXdVeWVDNjhSTzFaYVVrR1psOWN4WUVCRXNjb0d4aVJmWERmdEZJcU1mWUFfRGJTUzFMM0ZKcXk0dnh6OWVkeGQwcTNGWGtsZ3U1TWdsQlBaVXJTci16SHZfak92TnZqREN4c25BSnJJT1lZdURKRXRtanY3OW4wMDlOTUpoNmpsOUNxWkFQNHFncUd5V25MTkU?oc=5",
-   "temps": "2026-12-24T15:28:11+00:00"
   }
  ],
  "avertissements": []
