@@ -1,113 +1,125 @@
 {
- "updated_at": "2026-12-25T23:24:08+00:00",
+ "updated_at": "2026-12-26T03:11:30+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Guerre en Ukraine : fin de la trêve de Noël de 48 heures entre Kiev et Moscou sur fond d’accusations réciproques - Le Parisien",
+   "titre": "Un monde et des crises | Des frappes en Iran qui continuent de résonner - La Presse",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPWTlRVE9iZ0pJRXBLTGVtSXBPU3hvM1hIakpYc0o1ZlpKTTVES2VIdUFYMnhONGhQM2YxRUtxRlQ0dDVORkVwTUZ2MndrX2tSczVCZF9wazB5TkdlS3Q3ZU0wOUdwV01KQUJMSUFSUWhTbHVLUGFRVE1LalFOZVdyd1BwcnY3dUlCR29yNFdLalJ0QTJ3V2pyOGJkZXdzTjgtUVMxNmJLSE9Pa25YUHYwLTI2d0lkNlR5M0lrQWdLRlEzUDRmZ3FyTU0yYzJNVkJGTzV2QUtPWTBPbmlPM3B0NzF4RWRtc215Q3pmOXR5c0toZW1fOEhKa01iR1RVekhjc196NFZCWl9hU0J5QW5jTldRdDRjckRJRkZWZ1ZkdXpkRTU1MUE?oc=5",
-   "source": "Le Parisien"
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczFIekVlYUhlV3lYUzg5TmRnX2dxN3RaMXlZTEVwdi16Wnp5RmxlUWRfR2lrWGI1WnBlV3dxbVNpNzVKLWQzQWtXWjZtTkZvTWdXX1BldWZjamNNWWpSdFpwM2MtQzlGLUkyb0ZuaTZQMWtPd1QzZGl2WEs1aW1HTGxGU1Nld2pSQlN5anVQTzNHNVg5ZFUyUjFOM3dOVmRzOWxrcHNPSnRLTnRSRGd5YWxGUHc4SHlfaVN3T0xBdGN6VXoyVWVhaFp4TTViQlll?oc=5",
+   "source": "La Presse"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Brésil | Une vague de chaleur frappe le pays pour Noël - La Presse",
+   "titre": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": -10.8,
-   "lon": -52.9,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTFWMlZhckxvVmxRdmV0eTdBazNVNl8zT081MVYweTJwdGczUEpWVU05ZjRDODFLV1FIN2ZwTTQxTkRydnp2RmdodThsRlJ4N2stSkNaUURlekJCTjZvRzN5MG1SaVhfVnlGT2Q3R3ljTE40T19GWWl5NkpnN0lZNEF1TmlBb2Z0bWN0eEV0NjFtX2hOUzlZRXBPc3FGaXJCR1h3T0hSVDM0bWZrWjBhYXFqaEx0UWsyVlUyRUlR?oc=5",
-   "source": "La Presse"
+   "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+   "titre": "Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 29.3,
-   "lon": 47.5,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "lat": 15.5,
+   "lon": 18.7,
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
    "source": "Le Monde"
   },
   {
    "id": "politique-3",
    "cat": "politique",
-   "titre": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats?",
+   "titre": "Brésil | Une vague de chaleur frappe le pays pour Noël - La Presse",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "lat": -10.8,
+   "lon": -52.9,
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/france/20261225-pr%C3%A9sidentielle-en-france-les-vid%C3%A9os-de-no%C3%ABl-un-passage-oblig%C3%A9-pour-les-candidats",
-   "source": "RFI"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTFWMlZhckxvVmxRdmV0eTdBazNVNl8zT081MVYweTJwdGczUEpWVU05ZjRDODFLV1FIN2ZwTTQxTkRydnp2RmdodThsRlJ4N2stSkNaUURlekJCTjZvRzN5MG1SaVhfVnlGT2Q3R3ljTE40T19GWWl5NkpnN0lZNEF1TmlBb2Z0bWN0eEV0NjFtX2hOUzlZRXBPc3FGaXJCR1h3T0hSVDM0bWZrWjBhYXFqaEx0UWsyVlUyRUlR?oc=5",
+   "source": "La Presse"
   },
   {
    "id": "politique-4",
    "cat": "politique",
-   "titre": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
+   "titre": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 30.4,
-   "lon": 69.3,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "lat": 29.3,
+   "lon": 47.5,
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
    "source": "Le Monde"
   },
   {
    "id": "politique-5",
    "cat": "politique",
-   "titre": "La guerre en Iran a coûté 680 milliards de dollars supplémentaires aux importateurs d'énergie - La Tribune",
+   "titre": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats?",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 32.4,
-   "lon": 53.7,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNFdoM1RrUUY1OW9BY01NNlhVQ2JkSVVNaHF5RWlFWjdxWkwtVHBGeThFbEdBWXNIWlNlbTMwSjRsclNueEZUcGpOUndiV1lwNF9naE9ySkY4alhlbHMyZVhvbXlWMEt6TkF5Q0ZUM3V3UUJURVkzR19CLVBDR2YwQzBhSzBUQ1puRUlpekZaLWFPdUhlUkJVbVdkOG9tNEJqdkJKbFhTZkl6ZGVqMEwtWUhZbDIzYlNNeHQ0V0pxU0ZtemVFckxveEJvVHdoTm8xOUpsRFVpNFdVZ1BfcHRsQ1BXQkVYeE9BLWlGdTNSTWk3VjZiU1VvaTB0ZndUREEzWmxhNEJ1QW12bWRwZmxv?oc=5",
-   "source": "La Tribune"
+   "url": "https://www.rfi.fr/fr/france/20261225-pr%C3%A9sidentielle-en-france-les-vid%C3%A9os-de-no%C3%ABl-un-passage-oblig%C3%A9-pour-les-candidats",
+   "source": "RFI"
   },
   {
    "id": "politique-6",
+   "cat": "politique",
+   "titre": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 30.4,
+   "lon": 69.3,
+   "temps": "2026-12-26T03:11:30+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-7",
    "cat": "politique",
    "titre": "Trump n’écarte pas une attaque contre Cuba : “Il faut vérifier s’ils ont des armes”",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 21.5,
    "lon": -79.5,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
    "url": "https://www.courrierinternational.com/article/analyse-trump-n-ecarte-pas-une-attaque-contre-cuba-il-faut-verifier-s-ils-ont-des-armes_297960",
    "source": "Courrier international"
   },
   {
-   "id": "politique-7",
+   "id": "politique-8",
    "cat": "politique",
    "titre": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 15.5,
    "lon": 30.2,
-   "temps": "2026-12-25T23:24:08+00:00",
+   "temps": "2026-12-26T03:11:30+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
    "source": "Le Monde"
   },
   {
-   "id": "politique-8",
-   "cat": "politique",
-   "titre": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.0,
-   "lon": 34.9,
-   "temps": "2026-12-25T23:24:08+00:00",
-   "gravite": 1,
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
-   "source": "RFI"
+   "id": "meteo-pyongyang-grand-froid",
+   "cat": "meteo",
+   "titre": "Grand froid à Pyongyang",
+   "resume": "Minimales de -17 °C.",
+   "lat": 39.04,
+   "lon": 125.76,
+   "temps": "2026-12-26T03:11:24.117708+00:00",
+   "gravite": 2,
+   "url": "https://open-meteo.com/",
+   "source": "Open-Meteo"
   },
   {
    "id": "usgs-us7000u8jv",
@@ -182,18 +194,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u8ek",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,8",
-   "resume": "17 km au ouest-sud-ouest de Orkney, South Africa",
-   "lat": -27.0567,
-   "lon": 26.5181,
-   "temps": "2026-12-25T02:47:09.136000+00:00",
-   "gravite": 4.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
@@ -208,6 +208,62 @@
  ],
  "news": [
   {
+   "cat": "Moyen-Orient",
+   "titre": "Un monde et des crises | Des frappes en Iran qui continuent de résonner - La Presse",
+   "source": "La Presse",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczFIekVlYUhlV3lYUzg5TmRnX2dxN3RaMXlZTEVwdi16Wnp5RmxlUWRfR2lrWGI1WnBlV3dxbVNpNzVKLWQzQWtXWjZtTkZvTWdXX1BldWZjamNNWWpSdFpwM2MtQzlGLUkyb0ZuaTZQMWtPd1QzZGl2WEs1aW1HTGxGU1Nld2pSQlN5anVQTzNHNVg5ZFUyUjFOM3dOVmRzOWxrcHNPSnRLTnRSRGd5YWxGUHc4SHlfaVN3T0xBdGN6VXoyVWVhaFp4TTViQlll?oc=5",
+   "temps": "2026-12-26T02:45:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+   "temps": "2026-12-26T02:27:03+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOEV2ZkZyMEs3Sm5yMDkxZzdPR29oUTZMWkVyTy1kTEVuWTJTdFFQbzBaUVNXSUFwLUtTdEI1b2JacmhKM0RMRnI3aDE4VWlOb2xvUmRfbDFTTzY2YWY1MWotaFZ5VG5EcDFnNjdhUDNKbTZmNVM0OVVxcGhSR093eDc1M1pKQlMta3VaYW11Vk8zSkZyMVVPRFliREh0c2hiVFRfT0FiZUh5RWRJZ0tuV0RHU09PQWJ0YmdHYVJ5ZlpYOExwZGJCMGdJN3o0V1VsQXpaQWc4QjNFSEJSdnh3MkxTN1BfVU5mR0Z1blp3?oc=5",
+   "temps": "2026-12-26T02:27:03+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Nigeria : Tinubu appelle à sécuriser les distributions d’aide après le drame de Noël à Calabar - Libnanews",
+   "source": "Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVRkaERYcXpEcENza0tXTDZXSjFvR3M0TUFkSFZobVVURy1Lb20wNXd5a0tFaHF6ck9RODVwSmk3YTVmUXRGZG9HaE80LV9na2M3RXdVVE1JbFQ5dnpuVlVLbTA4Vl9QQUNLSDBIZHBVVUtkMlJfVEdxcFlaWUtIckdoSDZRRExZVnBidDR3RXo3WGJNcnI0TlZ5VEVHMmNRQVlheFRPM2lJZ3FEeVBQWk1Wbkc?oc=5",
+   "temps": "2026-12-26T02:06:48+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+   "temps": "2026-12-26T01:09:24+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html",
+   "temps": "2026-12-26T00:08:49+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+   "temps": "2026-12-26T00:01:26+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "Israël : mais de quels gestes « concrets » parle l’Union européenne ? - Le Soir",
+   "source": "Le Soir",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV04zekZZV2NYQUtvWGlDRDNkU3A0aG9vR3BVNXBHZG9IT0FZUXlMNTVNcmtsNFB5Z2dwLVVoeXZYaV9SMTdhWjNuV2dZNVkxTHgyMU5RWE8ydVlKdnJFM2RDMzRGOW1JaEN3ODRzcXppRzgyWC1WcDZET3h5elVTRkFRWEI1VnotQi1fYW44UTlyY2ZGcXk5Uk9XblpoZl9yQ2U4MjVEV2xEWGZO?oc=5",
+   "temps": "2026-12-25T23:30:00+00:00"
+  },
+  {
    "cat": "Europe",
    "titre": "Global Gateway et projets - EEAS",
    "source": "EEAS",
@@ -216,17 +272,31 @@
   },
   {
    "cat": "International",
-   "titre": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+   "titre": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
    "temps": "2026-12-25T23:04:39+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : fin de la trêve de Noël de 48 heures entre Kiev et Moscou sur fond d’accusations réciproques - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPWTlRVE9iZ0pJRXBLTGVtSXBPU3hvM1hIakpYc0o1ZlpKTTVES2VIdUFYMnhONGhQM2YxRUtxRlQ0dDVORkVwTUZ2MndrX2tSczVCZF9wazB5TkdlS3Q3ZU0wOUdwV01KQUJMSUFSUWhTbHVLUGFRVE1LalFOZVdyd1BwcnY3dUlCR29yNFdLalJ0QTJ3V2pyOGJkZXdzTjgtUVMxNmJLSE9Pa25YUHYwLTI2d0lkNlR5M0lrQWdLRlEzUDRmZ3FyTU0yYzJNVkJGTzV2QUtPWTBPbmlPM3B0NzF4RWRtc215Q3pmOXR5c0toZW1fOEhKa01iR1RVekhjc196NFZCWl9hU0J5QW5jTldRdDRjckRJRkZWZ1ZkdXpkRTU1MUE?oc=5",
-   "temps": "2026-12-25T22:55:00+00:00"
+   "titre": "Guerre en Ukraine : fin de la trêve de Noël, premières explosions... Les informations du vendredi 25 décembre - TF1 Info",
+   "source": "TF1 Info",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQcjJldE5qdlBrU2ZlT08ydGdzcGlTcTJHS3YxeWxEeE1VbzNwOHM0ODAxVmNDeXduWnp3NGpFS0x2eG9IS0EtcWNjMHRpOVRCa3VLd2hLenZLMHN2c2ZlcTRnV3lZZkFtdEE2bWg5RTJEeUdfZjBvbldPVlF6V2pQQjIxVWFyYzVFZVZxeHhiOVlLVzR1RlZhNjctVTNpZWRVNm5xNUt1UkViTmJBNWpWbzVHR0V0SEYwNGFYQkpkQmFVMVY5ei1oeldQY2I0UnloZUtaSW5ETUtqYW13VjlNU1E5Ry1XdXhiMmJkdExzd1A3VHpoR2lYcHZCRWtuX0FLNWNqamhqX29jTHRPY2cybHhjODl2Snd2NE9JazF3?oc=5",
+   "temps": "2026-12-25T23:03:26+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: le groupe Canal+ va voir sa TVA doubler début 2027",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261225-france-le-groupe-canal-va-voir-sa-tva-doubler-d%C3%A9but-2027",
+   "temps": "2026-12-25T23:02:02+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Japon: des haltes-garderies de nuit pour lutter contre la dénatalité",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-japon-des-haltes-garderies-de-nuit-pour-lutter-contre-la-d%C3%A9natalit%C3%A9",
+   "temps": "2026-12-25T23:02:01+00:00"
   },
   {
    "cat": "Amériques",
@@ -236,32 +306,25 @@
    "temps": "2026-12-25T22:52:59+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Ukraine: au moins deux explosions entendues à Kiev peu après la fin de la trêve de Noël - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbEtPc2I4TlZZRUpIeWlPZGlaLTRSRnV5OWhlYUpsWm5uTlg0Y2pNbkIxeWp4Wm14OXZKUGVaOS1QLUZzSkV3eWJoQXlESWhGT091aEQwbDdBUzNtZ21pU3NzNlFSVmx1ajRkcnFFeXJHRTJwY19LbEtUbjlIeGNmUnJLSmFVTnZUVFIwelVKWFlxZlV3VG56NW5YWmx0NVJrSmxkYTRqXzFuTVhTbXZiYkozWDFiQ3VMYm5BUl9OeVVXUnNOOWFxanMxdGF6RlZydHF1QnpkMTAyNzgwS3hHVE5KZ2NhVXNLaXJyVDdZYw?oc=5",
-   "temps": "2026-12-25T22:40:48+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : fin de la trêve de Noël après 48 heures de calme relatif sur le front - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlBzY0FQSURVX2FlaVA5WF9ITVlBa0cwb08yTlpYcDMyQ2tXSGNIZVlGUEFwQ0tWNGUtOGhyaUMxZENZcnNCc0szV0pSYkVTakNpcjZwRE5SOVVndFRPSXRzZERmRXVKNEt5c3JGbGVKQ1hLZzF4U29nMXdZQVNpcFF0TGJmTmlBRkRlYkVaVXN0Xy0yeUpwTnNSWmtVaGwyZE1oajZmWV9ubWpIZ2pDYVgtZ09YcnU1ZEVYc2o2WWptMTRXTFFuODR2WVBmbUk?oc=5",
-   "temps": "2026-12-25T22:12:53+00:00"
+   "cat": "International",
+   "titre": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture",
+   "temps": "2026-12-25T22:44:23+00:00"
   },
   {
    "cat": "International",
-   "titre": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+   "titre": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
-   "temps": "2026-12-25T22:12:25+00:00"
+   "temps": "2026-12-25T22:12:24+00:00"
   },
   {
-   "cat": "Moyen-Orient",
-   "titre": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOci1DVkxnbFVDS1BqOWR2V2wwMUcyTlBRZkxLdk1IeXFvSkVBNlJRTXNiUkpROVNLeWc1UEFOS1pqOVBGYTYyOFZCYmduQkVCMXBZMkJNMWMyc1I0V2Y0NExSWERKclRpOG41RWtWVWJoZi1wSHJpUWFidGJvRS1DUkZPeC16c1dmb0hMN1hDcjhPWWlVUFN5TDFiaGRsME5yVDdNT2pJV1NBSDRzOWVaQk1DaFdZb1FlMzIxNDBlWEJ3Q2s0TFVia2dJTzl2T3BxZ2JmTndBYldPaDg?oc=5",
-   "temps": "2026-12-25T22:12:25+00:00"
+   "cat": "International",
+   "titre": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+   "temps": "2026-12-25T22:04:08+00:00"
   },
   {
    "cat": "International",
@@ -276,13 +339,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
    "temps": "2026-12-25T20:59:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html",
-   "temps": "2026-12-25T20:32:19+00:00"
   },
   {
    "cat": "International",
@@ -325,13 +381,6 @@
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-secours-mes-enfants-sont-devenus-de-vrais-petits-francais_256844_1",
    "temps": "2026-12-25T19:02:09+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Sécheresse en Charente-Maritime : 49 communes reconnues en état de catastrophe naturelle - Sud Ouest",
-   "source": "Sud Ouest",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS2tIajVSUFhveDZZem92RUw2WmRRdVNOdFhQbXRYeEwxYjJKbkRUWEh2NTNoSlhQTUhaSVhGQzJaUmpQcDlUZktVYmhvTDNCcWozY0U1c055U0VnVmdiMFpjQXVCV0locFFJYmQ2WXhZRTF4X1drZGNrV2p2LU5SYlMzU1l1NmMtQzU1T0gtRDFIZjlsNXZKNXFvdmV4R21JYUxvSnR3T0pYX2cyaXdnR1V3eUtOOHlMSk9iMk45cndDOGtYeWEtRUhxTFAzODFXZVVSa2l0MUlabFZRaERn?oc=5",
-   "temps": "2026-12-25T19:00:00+00:00"
   },
   {
    "cat": "Afrique",
@@ -384,13 +433,6 @@
   },
   {
    "cat": "International",
-   "titre": "À la Une: en Serbie, des arrestations, un Premier ministre et bientôt un président",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261225-%C3%A0-la-une-en-serbie-des-arrestations-un-premier-ministre-et-bient%C3%B4t-un-pr%C3%A9sident",
-   "temps": "2026-12-25T17:24:58+00:00"
-  },
-  {
-   "cat": "International",
    "titre": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
@@ -402,6 +444,13 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
    "temps": "2026-12-25T17:19:26+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Frappe contre l’Iran : Avigdor Liberman demande l’ouverture d’une enquête sur Benjamin Netanyahou - i24NEWS",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPekk4aV9MZlUyOE9mMGlNc2RXQm96LXJBQnU4OXd4LXZTOWZfWGxxRWJrLUNNRDhTeWxQSXkzdXVST01KMVptb3BKUXJIUXc1aG5YN2c3YmRtOVlwOTV0OXFoSS1acFFuR3psS3lhS2xQTE1ITmh2YTNldnFnQ0tMU1dqMjNfc3Nqdy16YUp5a0pGZy1qUWk1QXRnRlduZXYxZVhWVjYybUtqUlBEb3I1NUxsUEZtblhLTllqSW5mMFV2WEszZ1RGS1l5MmthWUhiQkMzSA?oc=5",
+   "temps": "2026-12-25T17:18:09+00:00"
   },
   {
    "cat": "International",
@@ -416,13 +465,6 @@
    "source": "RFI",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM1Q4MnRUQU5vTk9HUExSNUJTeThfQkhCazd6djNmaG1PU01xQzVNUE5hVjBmSU1aWWNJSElPTmFsTDc5Q2QzbFd0UGs2UHhKd2c3UzFoaDZ4dEJiMjE0S1ZnaWhKR1dLQlozNExTVHZsRmRjdHZXLW5hT0FiMmRJRjlrZlFZdG1zcGlmQ0NjWEhsLW1ETV8zVV9rR2RacGFMeS1EWVl5Z09hT25TUE10b1p1eXlaN2NnUE1BTkcxUXBqdWtJUVg0X0l4MDVBU3FkMXc?oc=5",
    "temps": "2026-12-25T16:54:17+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Au Nigeria, un mouvement de foule lors d’une distribution alimentaire fait 19 morts - Le Monde.fr",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW9oeWY2NUs2aFlyUGd1X0JYblhEQkhyd3dHR0VMRFBjWGJuVTlTWi1HOHR4MDJET2lUbGprVUdsT2J6WXVSYWk4RUt4WU9NVjMyVktLM0EyNHhER2psR2VwVGNJZUxTNm5WOVdfSExsY1BPUFdrcWtWcmZRdVQ5b1U0eWlyUF9DRFY2Q0s0SGd1a2hFVzQwc3h5TGd0VjJQZTJqNjRxTkktM1JXbHJ0bVZ4V3MtbFdmdjZiOHg1aXdMRVBudXdUZU9OT1lDM1lPQVlvTGItQmFKb0ZZUE8wa3pZV08?oc=5",
-   "temps": "2026-12-25T16:52:07+00:00"
   },
   {
    "cat": "International",
@@ -446,6 +488,13 @@
    "temps": "2026-12-25T16:25:00+00:00"
   },
   {
+   "cat": "Afrique",
+   "titre": "Une bousculade lors d’un événement de Noël au Nigeria fait au moins 19 morts - L’actualité",
+   "source": "L’actualité",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjNBZVpWX29KMUFJbVM5LXlSVzE3MFZldFhjNzZ2cjRqbVZPaEtPdzVnZmNucDd4NEswU205a0hQeEl6eGx3UjN0b1pFc2dwWGdlUTNZYzNJQTJib0p4WGVkNjhYOF9pR29BQTZRRVpBMU9BcXFQZmhhR0l0UmVJaUJsRG92RGRHQmw4bC16Vk5hUEcyQ0o5VDFjR1BWTVBzelFBdHlVVE5ybFl3NHo4?oc=5",
+   "temps": "2026-12-25T16:20:59+00:00"
+  },
+  {
    "cat": "International",
    "titre": "Trump n’écarte pas une attaque contre Cuba : “Il faut vérifier s’ils ont des armes”",
    "source": "Courrier international",
@@ -453,23 +502,16 @@
    "temps": "2026-12-25T16:16:22+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Noël à Gaza: «Notre mission est de continuer à donner la foi, l'espoir, la charité et de convaincre le monde que la paix est possible»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261225-no%C3%ABl-%C3%A0-gaza-notre-mission-est-de-continuer-%C3%A0-donner-la-foi-l-espoir-la-charit%C3%A9-et-de-convaincre-le-monde-que-la-paix-est-possible",
-   "temps": "2026-12-25T16:15:53+00:00"
-  },
-  {
    "cat": "Ukraine",
-   "titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs - Franceinfo",
-   "source": "Franceinfo",
+   "titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs - franceinfo",
+   "source": "franceinfo",
    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMTBPc3dub0RLd21UcHVIZzNFaEZEZ2xxbFM2ZXZoaUlkM3JWTkhKR1dUM2hwT1Z6QjQyek1EbmFaclJtSlY4UGhINVlROVM0a2tab2dCOTdXWVNiX1h6cUlFMWVLZkkyTWc4SmFrTjRtNlExU0dZRVltSkFFOUNTc09wRGN4RVdKMF9TSmJHelBEdlFyd29GSjBVN0R4LXp6WmpGYXRRWDQ2SDhqVHVxYXVNU3VmMW41cWxSa2t5RmFnYWstNU5GTDd4S1F2bWhQcC02X2RhNGdlOF9hRG8zUTBzNEZwZ0RYUmVHMTQyWjNkNTRVM28wTVhoVGdLR1NMZzRsVzkyek1zQ2xWUXpsVTBIeVl6WmpTVUR5SHFkbVVSTzRzMDJXTFhCM2RBUHVkbndlVVdGTlRGTHk0dTFhQ1FmRnMxdUZX?oc=5",
    "temps": "2026-12-25T16:07:59+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\" - Franceinfo",
-   "source": "Franceinfo",
+   "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\" - franceinfo",
+   "source": "franceinfo",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUnV5akVJU0RzR2hfcE9BNV81UXhndDlJT2gxckVPSmI4aEhRa00zb3gzTkFTcWJCTmFiVGFXUTZuR1hTdlV2elVsTXBrOHNfNUhTbkpQUHRGcUQ2RHZPY3lkWUtoYldjSjlEbjlZdlFsUG5yTmU1UW1CRFZuc0RFUVUyTjNTT0luUW43MGI5VzAwNHNCUkJUWTFaVUxUc1RZTE9WTkZoaElsbnYxS2FhWnlaZnQ4MS1lUlg2a3VWMGVvTmR1a0N6NVZIdDdKSnVzUlE5UFQxd0lRVWtoZy1naG1XWjVmTTlmN0NYbm5DUU1MbVA5dnRjVHpB?oc=5",
    "temps": "2026-12-25T15:59:59+00:00"
   },
@@ -479,13 +521,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
    "temps": "2026-12-25T15:54:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Inde: comment le mouvement des «cafards» a réussi à affaiblir Narendra Modi",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20261225-inde-comment-le-mouvement-des-cafards-a-r%C3%A9ussi-%C3%A0-affaiblir-narendra-modi",
-   "temps": "2026-12-25T15:40:40+00:00"
   },
   {
    "cat": "International",
@@ -507,44 +542,7 @@
    "source": "France 24",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNFFzdFoxMm5pYTRRSGt5TE5nRm5HcGxqQzNPU01XSHRVdlRmU1QySnc2RlV2SlZoQVBGM0hMQ2EtQnR4TUpxTktjWmRWckhCWjdLbEZ5MEJYLTJzNU83TU44Wm40WVJvTFpYV1Q5OVNaVGh0bTRWZ3pRc2w0SHF2M1pFV25kUzZwRjZxZVBzRjFfcVBhNUhtMnRoU09nVDRGcXFzYUo5RnVGQldTdHhNWGFfQkEzRFVOM2pFVmtUM0dFbHdfbUVzZG5ZbVdKVFFMaW1MMw?oc=5",
    "temps": "2026-12-25T15:34:19+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Mgr Laurent Ulrich, l’archevêque à la foi « paisible et ferme » qui a pacifié le diocèse de Paris, se prépare à devenir cardinal",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/25/mgr-laurent-ulrich-l-archeveque-a-la-foi-paisible-et-ferme-qui-a-pacifie-le-diocese-de-paris-se-prepare-a-devenir-cardinal_6825280_3224.html",
-   "temps": "2026-12-25T15:30:02+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
-   "temps": "2026-12-25T15:05:48+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
-   "temps": "2026-12-25T15:02:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "PetiteKnit, la Danoise qui a transformé le tricot en un business très fructueux",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/portrait-petiteknit-la-danoise-qui-a-transforme-le-tricot-en-un-business-tres-fructueux_294473",
-   "temps": "2026-12-25T15:00:07+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "« La position du CIO vis-à-vis de la Russie souffre d’un manque de crédibilité et de constance »",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/25/la-position-du-cio-vis-a-vis-de-la-russie-souffre-d-un-manque-de-credibilite-et-de-constance_6825277_3232.html",
-   "temps": "2026-12-25T15:00:00+00:00"
   }
  ],
- "avertissements": [
-  "Open-Meteo"
- ]
+ "avertissements": []
 }
