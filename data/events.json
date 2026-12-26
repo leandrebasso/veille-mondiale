@@ -1,53 +1,101 @@
 {
- "updated_at": "2026-12-26T20:04:02+00:00",
+ "updated_at": "2026-12-26T23:33:51+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky",
+   "titre": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-26T20:04:02+00:00",
+   "lat": 33.9,
+   "lon": 35.8,
+   "temps": "2026-12-26T23:33:51+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
-   "source": "Le Monde"
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+   "source": "RFI"
   },
   {
    "id": "politique-1",
+   "cat": "politique",
+   "titre": "Guerre en Ukraine: \"Nous pensons que la Russie fait fi de la diplomatie et tente de dévaloriser les efforts des États-Unis\", déclare sur X Volodymyr Zelensky - BFM",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-26T23:33:51+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPQWtKWjlzVGlpc0lPR1c0VzlnaXZhcmVGM1dWcXpJVHozR1JiUU90VmxaVWJ0MWpiS09mRF9ZZ2E0R1BTNlNBaHpTUWVNOHphMlpWTFhTSGxUZkZRRmY1cTNsSWJKb0RkYWJzNUh3RTFBY2hHNHh5UWhXXzkyMkhNY2V0clY5MW1YeVVrSnN3TjJvYmVtejZJdEpWRExIUVdUT0ZDaklIZWowYTgwZER4LXdnRUt2VjVzNzM5MjZtN19sX3dSSFhwbmtLelh6U2NDYWZFY3AxeTV2MzA3X3hPQW9mWTE0RlRadzRDR2oyay1hOWNLM2s0WEZYcWZhWnZSVXNwbExuVkRnMWFtZzhfN1dPd1hUdUNmOEo0M0xGQlNlUzNwNGhfM2drc041aDFEMllYdnBrQ0F5VWJwYlB6d21RRFZVWGh5Ny11MA?oc=5",
+   "source": "BFM"
+  },
+  {
+   "id": "politique-2",
+   "cat": "politique",
+   "titre": "Israël: des milliers de manifestants à Tel-Aviv lors d'une nouvelle mobilisation antigouvernementale",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 31.0,
+   "lon": 34.9,
+   "temps": "2026-12-26T23:33:51+00:00",
+   "gravite": 1,
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+   "source": "RFI"
+  },
+  {
+   "id": "politique-3",
+   "cat": "politique",
+   "titre": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 31.4,
+   "lon": 34.4,
+   "temps": "2026-12-26T23:33:51+00:00",
+   "gravite": 1,
+   "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+   "source": "France 24"
+  },
+  {
+   "id": "politique-4",
+   "cat": "politique",
+   "titre": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas - France 24",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-26T23:33:51+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEFObGVFVWU0RmpZXy1mZklrUDc5dzdWRjMtNE1rX3VxTUl1WnlwZDY3Z1BvWGx6STNZVGFqaGVON2I3UGducGF1b2ZSbldNS2NsclV2cURHbWpCVDY4QXdUTFJPQWZhOXgxNFh4c1ZvX3YtOVRldlB0TVBXS2JGQnBXMkFnM25hQk1scHFGa0lvWVp6ZmJPZGVydnNmN2ozQV9xdlc0a2pPRVYxd1hNY2VwS3dES2R6amlTQWFmNTUtbkdXbHZ6a3dQb0JsTTlMeVNCRQ?oc=5",
+   "source": "France 24"
+  },
+  {
+   "id": "politique-5",
+   "cat": "politique",
+   "titre": "L’Union européenne s’apprête à durcir le ton dans sa guerre commerciale avec la Chine - Epoch Times",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 35.9,
+   "lon": 104.2,
+   "temps": "2026-12-26T23:33:51+00:00",
+   "gravite": 1,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ2FJQ1BfcllKNFlNZDV2Yld4NkpEOUthcUNtNzRldGpGbEtRYU1DWm5Va2RGQU5veHRpdTBoN3ZmQy1LTHdXZlBkRVgwSFNRMmV2Nl9lMnlEeVlmSnFFR2tEM1cyQWJhZzR1V1FGSDJ0ZDQ4Y2hmWlJqcUQzUGoxQTl0WU5GbnRZSEo4RkpOb2U1RnVVY1E?oc=5",
+   "source": "Epoch Times"
+  },
+  {
+   "id": "politique-6",
    "cat": "politique",
    "titre": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 44.0,
    "lon": 20.9,
-   "temps": "2026-12-26T20:04:02+00:00",
+   "temps": "2026-12-26T23:33:51+00:00",
    "gravite": 1,
    "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
    "source": "Le Monde"
   },
   {
-   "id": "politique-2",
+   "id": "politique-7",
    "cat": "politique",
    "titre": "Guerre au Soudan: ce que répond l'Éthiopie, accusée par l'armée soudanaise de soutenir les paramilitaires des FSR - tv5monde",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 15.5,
    "lon": 30.2,
-   "temps": "2026-12-26T20:04:02+00:00",
+   "temps": "2026-12-26T23:33:51+00:00",
    "gravite": 1,
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVGloX0FjOUZGRjFYUzFrZUV6emVoN2I5SkM2RFdUZU8yZ0JqMGpyMTg4bXJTSnN3Q3VkbGpUb0Nlcnhhc2QwMkJUZ3VhX0pueFV5RzJWNFZIWC1GZGNSeGF1NDhmdmVZa1puRERycHdXMEppZjlGWkhXUzhjWURnYjZ2N2c0MmhfN3hTVHBhUTdpRWUyUWE1ajU3WEJSS0h2WURidUpPcmVwTkN2QnFBVHZqQmZiX3FtOVY4OVg4MG9ZS0RwaUhXQkhrXzNNYWdkVnNzLTdTSFhnVGp3azVJWXdGUzhFNmwyVHM5cGxpcw?oc=5",
    "source": "tv5monde"
-  },
-  {
-   "id": "politique-3",
-   "cat": "politique",
-   "titre": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
-   "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 23.9,
-   "lon": 45.1,
-   "temps": "2026-12-26T20:04:02+00:00",
-   "gravite": 1,
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
-   "source": "RFI"
   },
   {
    "id": "meteo-pyongyang-grand-froid",
@@ -56,10 +104,34 @@
    "resume": "Minimales de -14 °C.",
    "lat": 39.04,
    "lon": 125.76,
-   "temps": "2026-12-26T20:03:57.087762+00:00",
+   "temps": "2026-12-26T23:33:46.125454+00:00",
    "gravite": 2,
    "url": "https://open-meteo.com/",
    "source": "Open-Meteo"
+  },
+  {
+   "id": "usgs-us7000u8pv",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,3",
+   "resume": "South Sandwich Islands region",
+   "lat": -58.7072,
+   "lon": -25.5328,
+   "temps": "2026-12-26T21:29:20.884000+00:00",
+   "gravite": 5.3,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u8pf",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,5",
+   "resume": "190 km au sud-sud-est de Baubau, Indonesia",
+   "lat": -6.9537,
+   "lon": 123.4662,
+   "temps": "2026-12-26T21:08:37.510000+00:00",
+   "gravite": 5.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u8nl",
@@ -134,18 +206,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u8jv",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,5",
-   "resume": "199 km au nord de Palu, Indonesia",
-   "lat": 0.8933,
-   "lon": 119.93,
-   "temps": "2026-12-25T21:52:23.612000+00:00",
-   "gravite": 5.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1001357",
    "cat": "catastrophe",
    "titre": "Cyclone tropical — Polynésie française",
@@ -161,6 +221,111 @@
  "news": [
   {
    "cat": "International",
+   "titre": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+   "temps": "2026-12-26T23:06:45+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-%C3%A0-kinshasa-la-solidarit%C3%A9-s-organise-entre-habitants-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+   "temps": "2026-12-26T22:41:35+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine: \"Nous pensons que la Russie fait fi de la diplomatie et tente de dévaloriser les efforts des États-Unis\", déclare sur X Volodymyr Zelensky - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPQWtKWjlzVGlpc0lPR1c0VzlnaXZhcmVGM1dWcXpJVHozR1JiUU90VmxaVWJ0MWpiS09mRF9ZZ2E0R1BTNlNBaHpTUWVNOHphMlpWTFhTSGxUZkZRRmY1cTNsSWJKb0RkYWJzNUh3RTFBY2hHNHh5UWhXXzkyMkhNY2V0clY5MW1YeVVrSnN3TjJvYmVtejZJdEpWRExIUVdUT0ZDaklIZWowYTgwZER4LXdnRUt2VjVzNzM5MjZtN19sX3dSSFhwbmtLelh6U2NDYWZFY3AxeTV2MzA3X3hPQW9mWTE0RlRadzRDR2oyay1hOWNLM2s0WEZYcWZhWnZSVXNwbExuVkRnMWFtZzhfN1dPd1hUdUNmOEo0M0xGQlNlUzNwNGhfM2drc041aDFEMllYdnBrQ0F5VWJwYlB6d21RRFZVWGh5Ny11MA?oc=5",
+   "temps": "2026-12-26T22:41:33+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "États-Unis: la cryptomonnaie s'effondre, mais le clan Trump en profite quand même",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-%C3%A9tats-unis-la-cryptomonnaie-s-effondre-mais-le-clan-trump-en-profite-quand-m%C3%AAme",
+   "temps": "2026-12-26T22:29:37+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day",
+   "temps": "2026-12-26T22:15:19+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+   "temps": "2026-12-26T21:50:29+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
+   "temps": "2026-12-26T21:33:03+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "REPLAY. Guerre en Ukraine : Vladimir Poutine signe la conscription de 286 000 Russes pour l'année 2027, une hausse de 25 000 hommes par rapport à 2026 - ladepeche.fr",
+   "source": "ladepeche.fr",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZWpBQlE4U291cVpHMzRXalVQS3A1a0Mwb2RXMXhKT2tRUXJJZGt5ck4tcmNRQldQbDVILU45WFo3WlBBR2VyWXBGeEpVSEZVWndyZkF1Yk1lVlR5cTdWbzZ3dm5xVXE4aVhLajdCemZ3dE44clh3TGtPWUYwczdWU0NSVnVXLVVhT2c0SjZwY3ZmaVMxRGdCdXRIVmQ1TTRXVzR3dlVYUmVndFBFdDdDSzdQZThTOUxlT3ZRY05FODhGS042b3BtSWVZbU15b1lsMW1WTTdJVkotNmhwWS1hVzJoN2NvUzZvNERvd1AxUm1DNVFKNURUNA?oc=5",
+   "temps": "2026-12-26T21:30:52+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Israël: des milliers de manifestants à Tel-Aviv lors d'une nouvelle mobilisation antigouvernementale",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+   "temps": "2026-12-26T21:12:54+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Des tirs israéliens font au moins 10 morts dans la bande de Gaza - Noovo Info",
+   "source": "Noovo Info",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeElXVmJJYmFiS2RBMnRPcUV1NzRuZ19melNXaTU2SWdyQzZGbzcxZzFHNE1MVV9YRGM1UzFHb1huSEx1bVhwU0V5RGNLN1ROUTN6cnJpWWFaVldJVWhuc3NVQWVKZHFyTW42bC1McWtYUDdDamxJZDZVc19yU0N4RlYzRFVOZUF0UC1DVS1yV1gzM3B3M0FIb21welA3U2ttd2EtMHFER1FpRTN1X21Gd0lYMHM5Wi1wSWptWg?oc=5",
+   "temps": "2026-12-26T20:56:54+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Sécheresse : 2000 communes supplémentaires reconnues en catastrophe naturelle en 2026 - Orange Actualités",
+   "source": "Orange Actualités",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcko4NGJWSERwNzVPMFZNcVJjZzNiU1UtS1VucGJIc3BOcWxJdS05UWp4WEFLWmNVZDVzWEg5dFVCWVpXY0I3R2xXVlJOSjNMV3lQUjh1SENwdlQ0aEx3OS0zcWI5b3RWOWI4c1RaUGh2Wnd5SGVFNzctY2ZuRmQzWFdralF1SDJRdFZ2REhnRk9WUU0yQ3EyY2d0Q1ZOTmd0U0NZdEUySFBGRG9CNzJLbFFRNmhEeTlqU0VaMDhpV3o2T2JZQWtPdDhGTXpMam1hYlhSSUhieU5ZNXh0M3FqcmwtcnpDckVKY1dz?oc=5",
+   "temps": "2026-12-26T20:26:15+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "la sécheresse de 2026 reconnue comme catastrophe naturelle - SaintNazaireNews.fr",
+   "source": "SaintNazaireNews.fr",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU09peFZ5NXZHMjVUR1lpWms0TWxFWDA4ZjMxQk5oZ1lsT0NyMWxXSW1JSVFKLUVDaDdkWXBVWXNGdmttRzl2WlhhTnpnSzFLYnBvMVNMMFprMy1lRDQ1Z2xzX1V4SC1aaDQzNXV2TG5Sb3N6M3o3TEhscXZIUWY0VWdXSUpXUEgxV0hBVEJ2VkVONlJyX3MwMGNac2t0dnNtcm81Y3AxZVhkc210dnc?oc=5",
+   "temps": "2026-12-26T20:07:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+   "temps": "2026-12-26T20:04:02+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEFObGVFVWU0RmpZXy1mZklrUDc5dzdWRjMtNE1rX3VxTUl1WnlwZDY3Z1BvWGx6STNZVGFqaGVON2I3UGducGF1b2ZSbldNS2NsclV2cURHbWpCVDY4QXdUTFJPQWZhOXgxNFh4c1ZvX3YtOVRldlB0TVBXS2JGQnBXMkFnM25hQk1scHFGa0lvWVp6ZmJPZGVydnNmN2ozQV9xdlc0a2pPRVYxd1hNY2VwS3dES2R6amlTQWFmNTUtbkdXbHZ6a3dQb0JsTTlMeVNCRQ?oc=5",
+   "temps": "2026-12-26T20:04:02+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L’Union européenne s’apprête à durcir le ton dans sa guerre commerciale avec la Chine - Epoch Times",
+   "source": "Epoch Times",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ2FJQ1BfcllKNFlNZDV2Yld4NkpEOUthcUNtNzRldGpGbEtRYU1DWm5Va2RGQU5veHRpdTBoN3ZmQy1LTHdXZlBkRVgwSFNRMmV2Nl9lMnlEeVlmSnFFR2tEM1cyQWJhZzR1V1FGSDJ0ZDQ4Y2hmWlJqcUQzUGoxQTl0WU5GbnRZSEo4RkpOb2U1RnVVY1E?oc=5",
+   "temps": "2026-12-26T20:03:42+00:00"
+  },
+  {
+   "cat": "International",
    "titre": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
@@ -171,7 +336,7 @@
    "titre": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
-   "temps": "2026-12-26T19:31:12+00:00"
+   "temps": "2026-12-26T19:31:07+00:00"
   },
   {
    "cat": "International",
@@ -179,13 +344,6 @@
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/afrique/20261226-maroc-le-rappeur-franco-marocain-maes-interpell%C3%A9-suspect%C3%A9-d-avoir-commandit%C3%A9-des-assassinats-en-france",
    "temps": "2026-12-26T19:29:29+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique-foot/20261226-r%C3%A9trospective-2026-ce-que-nous-avons-accompli-c-est-immense-l-ann%C3%A9e-inoubliable-du-mamelodi-sundowns",
-   "temps": "2026-12-26T19:04:38+00:00"
   },
   {
    "cat": "International",
@@ -237,6 +395,13 @@
    "temps": "2026-12-26T17:57:41+00:00"
   },
   {
+   "cat": "Amériques",
+   "titre": "Les intempéries liées au phénomène météorologique El Niño submergent l’Amérique du Sud - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbjRUMi1aa1dGNF9CVW1TLVctU183bm11dkdWVXdORndxNmw0LTZ4TUtSWnRmZUFrMy14cmoxM2tvUEFzRU1icjJlbEd0MG1GX3JUbmVOVzVTSWtRSlVPNy1NUlc4NXZweld1dHVHMkpfVmE0cnV5TGxoa3RoQTlQZ3BheExYdzd6a29RcEhHWUNlMHFBdGw5bEpvZVk3REZVdFNsemJXaHNENUc4bXFaVzVueEsyOW9vQzhXVE9Mc0hVYnNYaTNuR25uUU85T0JCeVBjT3FtWmdhMGY4cjFIQnNKaGpRVjh5eWZBaFZoM2g1YU1QQ2JacU94T2hOb1JV?oc=5",
+   "temps": "2026-12-26T17:52:54+00:00"
+  },
+  {
    "cat": "Afrique",
    "titre": "Au Nigeria, 21 morts dans une bousculade - Libération",
    "source": "Libération",
@@ -286,13 +451,6 @@
    "temps": "2026-12-26T17:02:12+00:00"
   },
   {
-   "cat": "Amériques",
-   "titre": "EN IMAGES. Équateur, Pérou, Bolivie, Paraguay… En Amérique du Sud, une semaine d’intempéries dévastatrices liées à un El Niño exceptionnel - Ouest-France",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZE9xYUw2V0o5OGdtNlgwYlliZnVzOUNkbUF3cXZ1WElWNWxNaHJjQW1ZejhKVkRiNkpaMGNKbE5IY3p5Z3hRUmM2Z0ZLdVhnZU5LREQ1RUgwNkJJUjJKcGhTc2VpT2x5SElYYldObXpXZG5CeTRjbFFKeEp0WjdzcnNfUHZZajhkaGhpMkRRZHFpbzBTdzZxaktvbWxoa2lJYTlFOEhhYzlkakZMQ0tDY2ZxaVVpUXc0eUFfRFlDblZaZHNaVm5vTGFJUlhNd0hiLUUzWFJqeTVuM3BNM3VIZjc5eTFPbTl6VGVLekJMUS1wUHBBRzNWYWhGTzlNM2JDMXBRSnFVRkdodTh1Vk9iTmtqQ0xMTjZZMzBRWVRtRkpQSk5vVU9LZFAzQVp0V0NjeE9mSVVKZw?oc=5",
-   "temps": "2026-12-26T17:01:49+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts",
    "source": "Le Monde",
@@ -307,13 +465,6 @@
    "temps": "2026-12-26T16:47:36+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine",
-   "temps": "2026-12-26T16:42:09+00:00"
-  },
-  {
    "cat": "Amériques",
    "titre": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine - RFI",
    "source": "RFI",
@@ -321,39 +472,11 @@
    "temps": "2026-12-26T16:42:09+00:00"
   },
   {
-   "cat": "Ukraine",
-   "titre": "Guerre en Ukraine : la Russie engagera 25 000 conscrits supplémentaires en 2027 - lejdd.fr",
-   "source": "lejdd.fr",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZi03YTAzeDNnN1NILWRwZHdEam8zZmxkOUdCblJ4dVFYdlBaVUxCY0ZVRUFuRGFIcldMdENTS3I5dmw5V1pCSnNRZl9BUlJsY0NUdVFzTF9JRFRhR3FDck9FNjQxLTZoT0RrOXhjOTRXRUxHWnBaWVR2cjdmQzgxRXE3SnVuT0RxQVdWQlphWWdpSjRTTy1hN1FZdUpDQU04cEx0bEZRLTh6dmRTalIzd3JBTmRVVUF0Q2xz?oc=5",
-   "temps": "2026-12-26T16:34:36+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
-   "temps": "2026-12-26T16:33:21+00:00"
-  },
-  {
    "cat": "International",
    "titre": "Ces médias qui nous poussent à sortir de notre bulle",
    "source": "Courrier international",
    "url": "https://www.courrierinternational.com/article/lien-social-ces-medias-qui-nous-poussent-a-sortir-de-notre-bulle_292440",
    "temps": "2026-12-26T16:31:07+00:00"
-  },
-  {
-   "cat": "Ukraine",
-   "titre": "Mer Baltique, Finlande: les Ukrainiens expriment leur étonnement face au manque de fermeté internationale - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUFk1Y1g5R1UtSkZqTlZTQ25kazJ5aDU0ZEN2UWc2T3NZclFBVkMwU082WGtQNThTS1puZFVYX05Oc1hONE13VDBSX2x3TXlDa2RrekRqTlRiSUNsdWtqZU9Tc0N3YlltZmxVZDBsdUVsellMdXMtT2R4LVZlUUE2aGFIWGJFcXpZemxqTENKOWdFSEZjU2d5UlhNUDZuZFJleDE4cEcyRnJkSnNIOGt2M3JFSGZZVS1PTnB0RldGQjRyRS04NXFPejFEX194Qi1lYThKSlNUMFhiWTk2b3hKS1BwMFhXZWVUVW9UaUN2RHluRk12ZHdBSFAzSnNtbGoxanlDbmdFUzZyZw?oc=5",
-   "temps": "2026-12-26T16:28:01+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Nouveau drame au Nigeria : au moins 21 morts dans un mouvement de foule lors d'une distribution de Noël - La Libre.be",
-   "source": "La Libre.be",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPaDFET2g2N2FnQWo1NE5CXzdyWlU4emRmcTczYS1VdWJ4MzBnWkpoUmUwLUJ5b1NmVUJXN1BhRWI2UHIyd0p2b21USmhPU1pUTGFSVFpHRW9FRzZvYzFWQVFvSjl1VHpHT0M1N1ZaY2N3WDQwVTE1OEJibE83aGE1T2hHdWlBWUVCeDF4c3loa09pUzByMXFCUUUyUnVSRjVVVXBFRUFyTjZ6WTg4OGpOSlB5YWppbGdfSTVtb1ZMSnRwSXBtYTBQQjN1aVVqQlQ2TXhrOWc3RjRJTnVrd05vU1dIcm03cVY3c1Q4NGtrY0ZvNzNNazB1aTdWV3JlUTdiY0FSUjJZVkVfQkFxTnRWVlp3?oc=5",
-   "temps": "2026-12-26T16:24:00+00:00"
   },
   {
    "cat": "International",
@@ -364,10 +487,10 @@
   },
   {
    "cat": "Ukraine",
-   "titre": "EN DIRECT - Guerre en Ukraine : Zelensky redoute une attaque russe \"de grande ampleur\" avant le Nouvel An - TF1 Info",
-   "source": "TF1 Info",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTlMzRDZrVnJ6MXJ6STU5UzBRN3dwMTZwN0lpTkt2cnRIcS03Y1JhV1ZjS0xhVXdla0I0WlVBYmlDZVBOcy1laWx6ZllyS3dyZ2VESzV6VEhRTHBkWV9rQ3RXeDNSTW4tN1Qyb1p2bFI1LVVmTTdRa2tJLWNiczFGdjl1dkM4Yy11QWpvT2JoZ0o4MExMdFo4bWd5Q2hUeUF2Q0NmcXpGdXRNX2dQNi1xc2VhN2dNaE1LaXdRSnRBVk5IVjZzMTNDcDVHajRYSkdLRHF0SXZ3Nk04RjdpLVg5QnlWZE5qNUlodlhjNmljZDdwU0k?oc=5",
-   "temps": "2026-12-26T16:18:39+00:00"
+   "titre": "Guerre en Ukraine: Volodymyr Zelensky redoute de possibles frappes russes \"massives\" avant le Nouvel an - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdHdYRTV6NmpTLXhoZjBOOXJmdGVmSVMtbHl2QkhycTdrTHp1dW1yZ3BtTnN2MnJhanpFWFNGNDRiTElOdXF3dHhkWldwYXNCWDNvOFloby1reUpNVVhybkVVdEdmWEl1OTdiTkN2dlVjWEVjeWFKZEJyTDh4Qkp3Sms3Zkl5SDBJTnVIcHBtbjRDOExqd3hiV2YyWHl3TXpWZnM1Z1B2VVpGUFRXWG1ZREJiVUlVVkxieUlPZ051ZGlnMUhyZWVTV0E2MFFDbnJoYkxxbUdxM05IQ1BDaHE5N1p0OU5LR0pMQlZHeWJxUWVjUjRvN2NEVnVkTGNHSnJiOEE?oc=5",
+   "temps": "2026-12-26T16:18:23+00:00"
   },
   {
    "cat": "International",
@@ -375,13 +498,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
    "temps": "2026-12-26T16:17:02+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Lorraine. Lorraine : 479 communes reconnues en état de catastrophe naturelle pour la sécheresse 2026 - L'Est Républicain",
-   "source": "L'Est Républicain",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOVE2cUk4ZU1ERFhlUFZyd1ZubEFGMXBiSk5ndmhTeG4tOEhsOW9LS2xzUHFjdnRHRjVJVU4tOEszR01lclhDWjQ1WVJ0X0pNcW5hRmxCZUotaHdGRVVsZ0JlSTcteTY4OFJORFVFQzZ5VmJLQ1FZeTFOVmgwcXVvNHpGcVZQMDBtOHJaenhId1BxMTF2MTlXZENVcWVsTmFJU1o4UUxoTGFPWFEtUnlNVVVHZ2RfM0hEUWNjMDIzMGxwV2c1UWpTeHVUYVpSY2tSZDM3Mk1qb1FFWms?oc=5",
-   "temps": "2026-12-26T16:16:57+00:00"
   },
   {
    "cat": "International",
@@ -396,13 +512,6 @@
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
    "temps": "2026-12-26T16:00:04+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Chine: vers une collecte d'impôt sur le revenu record en ciblant les contribuables les plus fortunés",
-   "source": "REUTERS - Carlos Barria",
-   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-chine-vers-une-collecte-d-imp%C3%B4t-sur-le-revenu-record-en-ciblant-les-contribuables-les-plus-fortun%C3%A9s",
-   "temps": "2026-12-26T15:55:33+00:00"
   },
   {
    "cat": "International",
@@ -445,55 +554,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
    "temps": "2026-12-26T15:42:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
-   "temps": "2026-12-26T15:36:22+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Irak: les autorités mettent en garde le Kataëb Hezbollah après des menaces contre l'ambassade américaine",
-   "source": "Iraqi Presidency Office via AP",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261226-irak-les-autorit%C3%A9s-mettent-en-garde-le-kata%C3%ABb-hezbollah-apr%C3%A8s-des-menaces-contre-l-ambassade-am%C3%A9ricaine",
-   "temps": "2026-12-26T15:15:52+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Bangladesh: violences avant le retour hypothétique de l'ex-Première ministre déchue Sheikh Hasina",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
-   "temps": "2026-12-26T15:09:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Équateur : au moins 17 morts dans des glissements de terrain",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-%C3%A9quateur-au-moins-17-morts-dans-des-glissements-de-terrain",
-   "temps": "2026-12-26T14:46:32+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "En Ouganda, les dérives des hôpitaux privés soutenus par l’Europe",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/enquete-en-ouganda-les-derives-des-hopitaux-prives-soutenus-par-l-europe_293360",
-   "temps": "2026-12-26T14:40:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
-   "temps": "2026-12-26T14:38:46+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
-   "temps": "2026-12-26T14:33:44+00:00"
   }
  ],
  "avertissements": []
