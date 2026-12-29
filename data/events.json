@@ -1,101 +1,125 @@
 {
- "updated_at": "2026-12-29T01:15:31+00:00",
+ "updated_at": "2026-12-29T08:20:54+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
+   "titre": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine - Le Monde.fr",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 21.5,
-   "lon": -79.5,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
-   "source": "France 24"
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUDNZeksyR1o5MFNrLUU5WHYwTUtHeWxDQ0RDT1VUOU5QcG5EMHdWSjVYeGdjWlNzNXN4dlhzY20xZW9aUDZ0TDZHdHkzV2ZLbEZleXV3OG5VZGhiYUVXNGtuVVR3TkZncTcwbHhsV2FrNEpKWGZXWlpld1k0SW1kOXVpZVFqTm9XamZscDluVlItYlRCdWs5ZS1zbktaallHZlB0VzJfQTJEdHBIRnFvcHY2ckpZUm5hUC13X2RxS0hDaG9FUjVjWUM2U1N4WU9HdW0wd2pEdGtBRGFYb0duUER4cGRTNk1lUjB0b2dpMHRST0tTelRLb21oRQ?oc=5",
+   "source": "Le Monde.fr"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+   "titre": "DIRECT. Cuba: la Chine affirme que les frappes américaines risquent de “saper” la paix en Amérique latine et dans les Caraïbes - BFM",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 17.6,
-   "lon": 8.1,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 21.5,
+   "lon": -79.5,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
-   "source": "RFI"
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQkpWWWJGaWVMeTE0VDBITlpaUjhyM0dXb1dYT3hkOE9zSjNjdWpYQmZlbzRYbDYwZGRqaElqU1RIZ2lFLS0zNTFmWkEycHVkN1NlZnBWbVJjakFxQlZiSHhsdTVmZzBfVWxmOVJSZkxVMFg0aTJrV2dMWlkyd3NtS2hCZ05ETGoxR3FmRkNKYmljMzhoTE1Fc3hUeWVWWTNhejVXN05xR2NZRWUwNlFaOHE2dFcxbTdfalhQWlZrN1QybGlfS0hfS3ZNNmZFREIzQmNZWU5hNDdJbk1iUjBOVnhNbkVIVXJpUkRMeHMzYlR4bnNvdDc5VmlXaTFjUWJnYmhMMEpqSC0?oc=5",
+   "source": "BFM"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+   "titre": "Le Mexique exige le \"respect\" de la \"souveraineté\" de Cuba après l'attaque américaine",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 31.4,
-   "lon": 34.4,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 23.6,
+   "lon": -102.5,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
    "source": "France 24"
   },
   {
    "id": "politique-3",
    "cat": "politique",
-   "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé - France 24",
+   "titre": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 46.6,
-   "lon": 2.4,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 31.4,
+   "lon": 34.4,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUFhd3hZVVdOb0dUNGx2akdHMUZhYXJ1THpYTGpjY2J4Sl91VWR4R2xNMFlSdEltSnZlQjAwanJqRjlxSXlEQXdPdWtua3ZPZkhOSlR1NThKUm16Y1dkMzE1YnliakZUbHJaaEl6UjRfWU41d09MYUZFM2htNko2dHA3WjFHdWxyTEl6ZGhPbnRfMk5NbTRqM1dEOHhoRDhVdFlFczBocnIwYTJ6dk1ZbGFTTEI5RE9kbzZWNzVBOUhrTklJUW8wSF9iSTJWZHdaaXREeC1zUQ?oc=5",
-   "source": "France 24"
+   "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html",
+   "source": "Le Monde"
   },
   {
    "id": "politique-4",
    "cat": "politique",
-   "titre": "Frappe des États-Unis sur le port de La Havane : « Cuba, c’est un caillou dans la chaussure américaine - Le Parisien",
+   "titre": "Failles de la guerre en Iran : ce rapport secret qui révèle que les États-Unis ne sont pas prêts à affronter la Chine - Challenges",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 39.5,
    "lon": -98.4,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeHVLTlFxLTZkMTN2T1VBU0pIV2lubmtYOUg3RnBhS2IxNTBJOGtpcFVyT1BiV3d4ZU1Eb3ZWVE5uN21sVVdaZEVfQWlfNGRwOHBqbWJma2xnY0N0ZE5XemZ5cW5COWxteTBOWDRYLXN4Y2d5LUx0SEo4c09Yd3Rpa05Qalgwem1rSUt1TFhPRUxFR2V0WjJqTUJ4cFltVlNmdGQ2MGYxNDRmeWdFaVdEV3lGQURHRUJqbFdSSTNHMktSZWVRLWhRS09jT05mbjRPWGl3NFlRaWlZU2ZSWjFYYnpBV0JhUGRsRHQzS3RxSTBvWGI4NlBJMERZdGppaGJidDgxaFM1bThTU0VEdHdSMA?oc=5",
-   "source": "Le Parisien"
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX1ZybGJCYUhtNzViOVhVakRuMWhJWjdmR3ZuZVVsQkxMRm9aSFNNRUpQUmtmTlNwcHd0VXZlTFIweUNxNmVMYjhSTHVxOElYNlhLclY5YXQzaXVBd0pxd09yUVZ3b3RsTTdiMkNYOVZjSGdCQTlDRnMxRHo4cFBjaGRTWjF4b0w3eHMzUGJiRkp2cWotcm5wRnpoeTFEVENzWTY0MGs3c0xXcnZHVzdTTkVMbzVsb1hfVUJ0cC1DdlZMRzFDVkJBenVMZ0Fod0pncGwxYkdsODF5Q2FiS29kYTZYOG5HTUt2Mnc0OVlDampUckxVQWlEcWdvSQ?oc=5",
+   "source": "Challenges"
   },
   {
    "id": "politique-5",
    "cat": "politique",
-   "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
+   "titre": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html",
-   "source": "Le Monde"
+   "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
+   "source": "France 24"
   },
   {
    "id": "politique-6",
    "cat": "politique",
-   "titre": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
+   "titre": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional - France 24",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 15.5,
-   "lon": 30.2,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0Z4X2tldjdSM205NDNScFhTRHJOUWJxS1lTRzc1TUhZekU4VHJOZ2o4RGhqWkNfX1pHVE53UWh6d195R05USllCS096Q1ZlUjdTaHl5LURxZmZUenVpNGtNQ0IydWx3NGFURDBDV2JuY0pHbUdOSjgxY2o5clRNQUlPeE9NendTdlczWlJCVHRqekFQdGFOOW53Y0E1aEQyN2pZYzdZUEFTaDVlc0x0eFg5YnJnWUhKcHVrNzhGMy0?oc=5",
+   "source": "France 24"
   },
   {
    "id": "politique-7",
    "cat": "politique",
-   "titre": "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition",
+   "titre": "La guerre en Iran met à nu les faiblesses de l’armée américaine: a-t-elle vraiment les moyens de poursuivre ce conflit? - Geo.fr",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 9.1,
-   "lon": 8.7,
-   "temps": "2026-12-29T01:15:31+00:00",
+   "lat": 32.4,
+   "lon": 53.7,
+   "temps": "2026-12-29T08:20:54+00:00",
    "gravite": 1,
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/28/nigeria-en-pleine-campagne-presidentielle-les-dons-de-nourriture-tournent-aux-drames-a-repetition_6826077_3212.html",
-   "source": "Le Monde"
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlFNRmE2TTNLem1TNllhMnRQV19LQ3FTRVdhN2ZQQW9Ga3FIcl94TmFYeHJKeHo3SXRsbDNlT01ZY2dMY3FfazE1d0U1YzZyTlhPNE5hNFdITVpkbTQ1amdyVkhrb3QwRFhxZFB3ZE1yTWpGVTlsdUNsZ3p5UFNRZ3ZwUjYwdGVpMjN0Y3N3QlpVOVNHeE1HR3VOVEVlUnYzSUJkMWsyblNrVkh6Sld5N3B2ZGJFMmo4ZnBVMVVmbGN1Q3NVLXBUdWNNeFYxTGJaMWJHTHpORkN6OV94OXRNVGQ4amhCYzNYRFpj?oc=5",
+   "source": "Geo.fr"
+  },
+  {
+   "id": "usgs-us7000u94w",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "southern Mid-Atlantic Ridge",
+   "lat": -14.2084,
+   "lon": -13.7961,
+   "temps": "2026-12-29T04:46:17.367000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u93a",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,7",
+   "resume": "Southwest Indian Ridge",
+   "lat": -31.2929,
+   "lon": 58.3322,
+   "temps": "2026-12-29T01:08:14.392000+00:00",
+   "gravite": 4.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u928",
@@ -194,54 +218,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u8z2",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,5",
-   "resume": "27 km au nord-nord-ouest de Coquimbo, Chile",
-   "lat": -29.7404,
-   "lon": -71.4942,
-   "temps": "2026-12-28T07:21:05.135000+00:00",
-   "gravite": 4.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u8z1",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,6",
-   "resume": "295 km au est de Levuka, Fiji",
-   "lat": -17.9939,
-   "lon": -177.8961,
-   "temps": "2026-12-28T07:08:44.591000+00:00",
-   "gravite": 5.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u8y8",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "24 km au ouest-sud-ouest de Apongo, Peru",
-   "lat": -14.0998,
-   "lon": -74.1448,
-   "temps": "2026-12-28T02:10:39.402000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u8y2",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "Chagos Archipelago region",
-   "lat": -5.3502,
-   "lon": 68.7262,
-   "temps": "2026-12-28T01:37:14.901000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1104332",
    "cat": "catastrophe",
    "titre": "Inondation — Brésil",
@@ -304,340 +280,340 @@
  ],
  "news": [
   {
-   "cat": "International",
-   "titre": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
-   "temps": "2026-12-29T00:46:20+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Des lieux, des vies: en Italie, des cours de langue pour les enfants suisses d'origine italienne",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261228-des-lieux-des-vies-en-italie-des-cours-de-langue-pour-les-enfants-suisses-d-origine-italienne",
-   "temps": "2026-12-28T23:00:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "USA / Cuba : le retour d'un bras de fer historique",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
-   "temps": "2026-12-28T22:39:27+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
-   "temps": "2026-12-28T22:21:37+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "États-Unis: Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
-   "source": "REUTERS - Eric Lee",
-   "url": "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie",
-   "temps": "2026-12-28T22:11:26+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
-   "temps": "2026-12-28T21:46:30+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise - Bourse Direct",
-   "source": "Bourse Direct",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORUZ3NzV1X2x1azdiRlRUcks2aTJwbmptZmlLVXRqT1BEYnRDNFp3czZaNFllQWlPUk8tOWRnU2Z2OEQxdC1IU0dfUVFkc09Xb1hkaDFoLVVCLVFxOXlTOWlESkZRWHluZlFzQWJsdU9DdDRTRy1FSVZLaERmdjM1TXJmdXhkRjV0VFdQbEFvNzc2NHhjZV85RTZvT1RfRUU0bXh2Y1RuWHo3MlctcFAtc0MzdjdLMHc4Z3hsN3FRNjdQUUFvWTZmcE1Gd3hOWUtpUGdaSi1mMWk1dURFMU8yUkhwRkpLVVhOLVN4YzBYeGtvSW90aDdOS2g1TDUxVndtQlhIeWRlSHBmMjU1?oc=5",
-   "temps": "2026-12-28T21:38:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
-   "temps": "2026-12-28T21:33:01+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Cuba : l’Union européenne appelle à la désescalade et au respect du droit international après les frappes américaines - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcFB0R1hmeFIyYnRKQldXa0FaV19NNDJlWEJ3TVNnY05DMU9sYTZabFUxMFIzTm8xWnVQUkRoWUpXNkFzYTJ4aUdyOHhqZFZFZmhlbS1UdDJtSF9kTGdsWjNoSWFMdFlCYV9CZElQQ21Ob2ZYNk1iVWlNd3doMEVRaTV0RDdlQTEzYjFpb29iN29yUVFiWGxLWmRhazNiaVVhNHhvNXBBYjNjdWs1RmxKaXl1Q1RVdWd1U2JQdFM3Vk5JOXhselNpZ1IwQ0VQMjczeGdCSHctU3BwRXFwaUQwbTBGYzVRN3c2YW9NSHQ5WHAtZDhKSnFyblhNMTg0M1p3QThHMHZoV3IyMjVaZk9kUw?oc=5",
-   "temps": "2026-12-28T21:12:25+00:00"
-  },
-  {
    "cat": "Afrique",
-   "titre": "Nigeria : des «bandits» ont tué 21 personnes dans un village - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSm5KVjJ0SDdqUEx6eFVpNGtoZURiaXpWMmZwRnNsbjA4UHVkWkNFTEVoMjFvTFdDQ2xDU3BzMVpJTTN1dGVDY0tkYnpDREhNOUdnMFBuUmNUbVdtcElkU2tpV19URWg5aHBNUTc4QVZNWmZ3V0x1TTBGU09xTkp3N3gxeE1nejg0R29wUTJEelpOdkticVVYR3RGZnUxWEVPbUE?oc=5",
-   "temps": "2026-12-28T21:12:18+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Après les frappes états-uniennes à Cuba, la guerre des fausses images en ligne",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne",
-   "temps": "2026-12-28T21:05:02+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-   "temps": "2026-12-28T20:49:51+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUFhd3hZVVdOb0dUNGx2akdHMUZhYXJ1THpYTGpjY2J4Sl91VWR4R2xNMFlSdEltSnZlQjAwanJqRjlxSXlEQXdPdWtua3ZPZkhOSlR1NThKUm16Y1dkMzE1YnliakZUbHJaaEl6UjRfWU41d09MYUZFM2htNko2dHA3WjFHdWxyTEl6ZGhPbnRfMk5NbTRqM1dEOHhoRDhVdFlFczBocnIwYTJ6dk1ZbGFTTEI5RE9kbzZWNzVBOUhrTklJUW8wSF9iSTJWZHdaaXREeC1zUQ?oc=5",
-   "temps": "2026-12-28T20:49:51+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente",
-   "temps": "2026-12-28T20:39:56+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
-   "temps": "2026-12-28T20:28:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Israël: le possible recours au Shin Bet pour identifier les émeutiers irrite Benyamin Netanyahu",
-   "source": "REUTERS - Lee Marzel",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261228-isra%C3%ABl-le-possible-recours-au-shin-bet-pour-identifier-les-%C3%A9meutiers-irrite-benyamin-netanyahu",
-   "temps": "2026-12-28T20:11:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie",
-   "source": "via REUTERS - Mikhail Metzel",
-   "url": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie",
-   "temps": "2026-12-28T19:51:23+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "EN DIRECT | Réunion d'urgence sur l'escalade dans l'est du Soudan - UN News",
-   "source": "UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHYUkzT2FaSnpaRjVUbTBueDhtMVF6cER4SVZta010VE1lUUJaRG9uQ1hpWXQwUTZJLVVMbF9RYVZPbVA2TDFvb3hlRnFPblp4X3V0WnhQNA?oc=5",
-   "temps": "2026-12-28T19:41:14+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
-   "temps": "2026-12-28T19:40:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
-   "temps": "2026-12-28T19:39:50+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Frappe des États-Unis sur le port de La Havane : « Cuba, c’est un caillou dans la chaussure américaine - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeHVLTlFxLTZkMTN2T1VBU0pIV2lubmtYOUg3RnBhS2IxNTBJOGtpcFVyT1BiV3d4ZU1Eb3ZWVE5uN21sVVdaZEVfQWlfNGRwOHBqbWJma2xnY0N0ZE5XemZ5cW5COWxteTBOWDRYLXN4Y2d5LUx0SEo4c09Yd3Rpa05Qalgwem1rSUt1TFhPRUxFR2V0WjJqTUJ4cFltVlNmdGQ2MGYxNDRmeWdFaVdEV3lGQURHRUJqbFdSSTNHMktSZWVRLWhRS09jT05mbjRPWGl3NFlRaWlZU2ZSWjFYYnpBV0JhUGRsRHQzS3RxSTBvWGI4NlBJMERZdGppaGJidDgxaFM1bThTU0VEdHdSMA?oc=5",
-   "temps": "2026-12-28T19:31:30+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Marco Rubio, le consul d’Amérique latine qui se rêvait président de Cuba - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGRubzI5Q3VEY3BMQUtVVC13SGQ3ajctUFJSTlpFYUNJMmMweFZ1bGhfZ0JidllkeEU3Z0VZbUpmeTEwb2J4NElydTdTNkV6al9kLVZSR2F0SVpsWEtZUUpZYWFrTGNmSTRfWkljX2ZJb1cxeHBrdHRJTXFqYXhtc2dSRUZnOHh3S1N5X3VtUE5sbjlrVVFOeFZhUEF1R0hlNG9JYVJQOFo1Q1l1cTExQktqRFBLVElwaWc?oc=5",
-   "temps": "2026-12-28T19:30:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Frappe américaine contre Cuba : la chronologie de la montée en tension sous Donald Trump",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/frappe-americaine-contre-cuba-la-chronologie-de-la-montee-en-tension-sous-donald-trump_6826088_4355770.html",
-   "temps": "2026-12-28T19:00:07+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Attaque américaine à Cuba: la Chine a-t-elle beaucoup à perdre avec cette nouvelle offensive de Donald Trump? - magazine GEO",
-   "source": "magazine GEO",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR0F5UVBOeWhDNjRlaGdxM1prREY3R25SVDVfbzBzVlVWaXVNNzJYbXFEZGFDUldBRXZadk44TWQyN19telk3bHdhUnNTT2hqZk5jc1RfVFAyNHdvM3o4VmRxaXgxaHB3ZVc0WDRHdGdKd1pNWGw5Y21OMVRMLUphWWl6aGMtM2VDQzFSRExXQTJRUTZ4bFh5bnNUTFl4LXVIeFpfQktYNGQ0d0tmZWJ2X256NmZNMFBza1V1WDZwd1JiTmpHZ0FSRi1CUDRJbzREZFhKVk1SbWdlZ2syUHFN?oc=5",
-   "temps": "2026-12-28T18:43:00+00:00"
-  },
-  {
-   "cat": "Amériques",
-   "titre": "Objectifs assumés ou non, justifications, conséquences, suites… Tout comprendre sur les frappes américaines à Cuba - lanouvellerepublique.fr",
-   "source": "lanouvellerepublique.fr",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVUZZcHV4QTV2bFNQNmNqa0dYbWlUNDBJSUJ6azloaVNXaHdaTUFIZ0hwNlNuaWVTOWhwS3dhcl9hdnV4ZnJId1pNRUItRlhULWxfUEktMUM2N3ZNMW44V2o2REI0MmhuaGY2TlhFTnRzT1k5UTd0QVZhUDlxblA3TEJlWGdPNUYyRU96dDY0eXdwYnlNZkFvMGZmSk10dzV1RWhXaVB4ZmY1eWxYV0I2T0FuaElHZHZicVBkWllweGo0aFMzbVd1UjJzTnpydU5EREJILU9sZEhOYUhROVdMNmU5QmczbXZxZ0MzelNiN1paZFVzM1U4eUVB?oc=5",
-   "temps": "2026-12-28T18:40:36+00:00"
-  },
-  {
-   "cat": "Catastrophes",
-   "titre": "Franchise tempête assurance habitation : contester une franchise catastrophe naturelle appliquée après un coup de vent - Reda KOHEN",
-   "source": "Reda KOHEN",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSkMxZ2VOR2ZiMERSc2ltdk93eHlTdHRyeW50N3lNamJ0YlRqT1puZ0M4Z2FwSUpac21MRmVjOEVZRW5PWnQ4N1hhR3BCZWowZXJ1VlgzYlNhRmc4SFk3cGh2bS05cUdaNVY3dV8ySjFyTERpQnE2eEtBbVNTRDFHd2ZXTkQwODZyUGx3eTFzUVZYUF9qSUVGb2VmSE5Ua0R3TnJEdVNVMGk1Vy01UGFKdGRTX21tNHc?oc=5",
-   "temps": "2026-12-28T18:39:00+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
-   "temps": "2026-12-28T18:29:51+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Guinée : les familles réticentes à confier leurs manuscrits au musée",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-guin%C3%A9e-les-familles-r%C3%A9ticentes-%C3%A0-confier-leurs-manuscrits-au-mus%C3%A9e",
-   "temps": "2026-12-28T18:21:04+00:00"
+   "titre": "Soudan : l’escalade à Gedaref inquiète l’ONU - Enderi",
+   "source": "Enderi",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90RDFIN2dGY1BoeDdWRWhiUGEtMzZsVkNzOEM2OWJGOUx1ZENKdTVfemZMT1hrOWRhWGZMNVd4OXQ0RXcydTlsR2JIVTVDRDBNRFpkVHBUSU9fdXNNWW9mNnVPWkRhM3dYQ3FB?oc=5",
+   "temps": "2026-12-29T08:14:30+00:00"
   },
   {
    "cat": "Ukraine",
-   "titre": "Poutine rencontre le Premier ministre slovaque, Zelensky mets en garde - 20 Minutes",
-   "source": "20 Minutes",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUGdzamtLcmwtR3NRUlRxWllDNHpmenk1cHR4NmxLb0s5b2h6VVNzX0xSdWJlQTRaNzJ4Um5mY3pLbUVjSkJZRXk0OWw4dkh3MS1yX0hGd3JZVi1RcktPV2Z3dnF6RUlBVVB4T1IyclNhclh3NWtnME1EVFVWZ2FreEpZdXlMTWN3UC1vclZ6YkhfTjVqTXNSdjZJNUZpUUV2ckJwazM0SUhtUldTYzBXbUxUQVg5am43Y2hyRWQwcUFtZnQ3am9iaHJiQk9QRV9MRGJkUjgzZEktVlJqSVpXSUdVNEl2THJCeThId3VB?oc=5",
-   "temps": "2026-12-28T18:21:00+00:00"
+   "titre": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUDNZeksyR1o5MFNrLUU5WHYwTUtHeWxDQ0RDT1VUOU5QcG5EMHdWSjVYeGdjWlNzNXN4dlhzY20xZW9aUDZ0TDZHdHkzV2ZLbEZleXV3OG5VZGhiYUVXNGtuVVR3TkZncTcwbHhsV2FrNEpKWGZXWlpld1k0SW1kOXVpZVFqTm9XamZscDluVlItYlRCdWs5ZS1zbktaallHZlB0VzJfQTJEdHBIRnFvcHY2ckpZUm5hUC13X2RxS0hDaG9FUjVjWUM2U1N4WU9HdW0wd2pEdGtBRGFYb0duUER4cGRTNk1lUjB0b2dpMHRST0tTelRLb21oRQ?oc=5",
+   "temps": "2026-12-29T08:12:15+00:00"
   },
   {
    "cat": "International",
-   "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html",
-   "temps": "2026-12-28T18:16:03+00:00"
+   "titre": "Cuba entre espoir et terreur du changement : “Qu’allons-nous devenir quand tout va exploser ?”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/dans-nos-archives-cuba-entre-espoir-et-terreur-du-changement-qu-allons-nous-devenir-quand-tout-va-exploser_244315_1",
+   "temps": "2026-12-29T08:07:25+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "DIRECT. Cuba: la Chine affirme que les frappes américaines risquent de “saper” la paix en Amérique latine et dans les Caraïbes - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQkpWWWJGaWVMeTE0VDBITlpaUjhyM0dXb1dYT3hkOE9zSjNjdWpYQmZlbzRYbDYwZGRqaElqU1RIZ2lFLS0zNTFmWkEycHVkN1NlZnBWbVJjakFxQlZiSHhsdTVmZzBfVWxmOVJSZkxVMFg0aTJrV2dMWlkyd3NtS2hCZ05ETGoxR3FmRkNKYmljMzhoTE1Fc3hUeWVWWTNhejVXN05xR2NZRWUwNlFaOHE2dFcxbTdfalhQWlZrN1QybGlfS0hfS3ZNNmZFREIzQmNZWU5hNDdJbk1iUjBOVnhNbkVIVXJpUkRMeHMzYlR4bnNvdDc5VmlXaTFjUWJnYmhMMEpqSC0?oc=5",
+   "temps": "2026-12-29T08:04:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "Après les bombardements américains à Cuba, les condamnations du Brésil et du Mexique, l’attentisme du reste de l’Amérique latine",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/28/apres-les-bombardements-americains-a-cuba-les-condamnations-du-bresil-et-du-mexique-l-attentisme-du-reste-de-l-amerique-latine_6826086_3210.html",
-   "temps": "2026-12-28T18:13:55+00:00"
+   "titre": "Le Mexique exige le \"respect\" de la \"souveraineté\" de Cuba après l'attaque américaine",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
+   "temps": "2026-12-29T08:01:58+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : « Une cible prioritaire », Kiev a détruit un système de défense aérienne Pantsir-S2 estimé à 20 millions d’euros - Le Parisien",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNTk5HaEV0cnU1bGhyaEYzTnRXdTJrSUFQMTlNV2pWaGpzSWY1MkFrR2JtN0dKdFlIZXJoMGsxa2E3LU9zcEF2WFNndGQ5OVVaWEhybFJXS3RZSm5xRWYxRkJjYTFzSEVnTnJPVE5kMnRJUWxDZEVaa0VPcW5MVTZXak51NGZIWVoteF9DVFNJTDZrOWNuNkd5dHZQc3JJVEhKNG85TEpQRWZHN0pCZHR1bFJjRG15VVdmMmlTb1h2VGtuNlAwUGFqX0NZaXU1MlRnSGsxQXg1YWJ0QTVHeXJ4NkRBaHRxbGJtdW1fUkNleDlIT3hiM2lJeHZ3akZiZlZ1WThOLXl3cWI0SUpzZ0ZBcWVLV3I5cFRlaFZqbUxrUTcwNl9GNGNqaHhtTmNOLWhOMzRubGJ0eDZKZw?oc=5",
+   "temps": "2026-12-29T07:56:22+00:00"
   },
   {
    "cat": "International",
-   "titre": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+   "titre": "Hippopotame, crocodile, moustique… quels sont les animaux les plus dangereux pour l'Homme?",
    "source": "RFI",
-   "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-   "temps": "2026-12-28T18:13:08+00:00"
+   "url": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261229-hippopotame-crocodile-moustique-quels-sont-les-animaux-les-plus-dangereux-pour-l-homme",
+   "temps": "2026-12-29T07:53:28+00:00"
   },
   {
    "cat": "International",
-   "titre": "En cartes : Cuba, de l’asphyxie économique à la démonstration de force américaine",
+   "titre": "Frappes américaines sur Cuba: «un énorme avertissement à la dictature», selon l'auteur d'opposition Jacobo Machover",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261229-frappes-am%C3%A9ricaines-sur-cuba-un-%C3%A9norme-avertissement-%C3%A0-la-dictature-selon-l-auteur-d-opposition-jacobo-machover",
+   "temps": "2026-12-29T07:48:21+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/visuel/2026/12/28/en-cartes-cuba-de-l-asphyxie-economique-a-la-demonstration-de-force-americaine_6716523_3211.html",
-   "temps": "2026-12-28T18:10:34+00:00"
+   "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html",
+   "temps": "2026-12-29T07:47:15+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMTByejMwWXMyTlVpcGdaMHlCRFlKem51RGdsYlQ2SlhKNVRzeF9mdlltNlVxYjlScUZNelpkMUpIdXdzOTl5a2NzRFR0dXRMNjlYYzZ4Tk1IVGtBOHpmUF9jRS1EVjJnNUZHN0haMGUwRXV5VGFtLXhMSTQ5WWl6VDNJS2xvNy1hNTZtU3BQRWJsWERROFBQaXpmblJwZWUzU3hLRnRDT2ozWG9MWTZiT0NiOS1iYVVQZnJhY0dkOElNWjRhYjFwSlE1Wm9LbDBoejQ3dEdRbktscG1LVnczMVV6N1RQRjE2ZGVvNlRJeldtXy00WTZxSnFxNkpuaXRoeS16a2FMeE9zd09ORGJsdk9obmtWUzM0U1pBLUZxVXNDWTJOSllj?oc=5",
+   "temps": "2026-12-29T07:47:15+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "Chine: les actions progressent de 0,2% - ABC Bourse",
+   "source": "ABC Bourse",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMm5iNkVQZ1hWS3MtMmtORVNySTBVeUFpRUFLbUQtRDU4YmlwR0xKck53WjR3TEdhT0Z2QnhXYmpTalo4X3N2NE9qcnhsUF96M0dfNUMwemtMZ2Nna1Q4cFhHRHFXMExqTjhVQ0RwWmY0M0ZleGxMR29GdGFhdzJTWU54OA?oc=5",
+   "temps": "2026-12-29T07:31:34+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Malgré les trêves, la Russie intensifie ses frappes en Ukraine : des civils tués et une attaque massive redoutée - La Provence",
+   "source": "La Provence",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUG53ZnhGRnVfaUo4YmNsWXB3bGMyRGs4V1l6ajF4akZVeUpWTmxKdlVZMGV6aGt0UEVudUZmdVU1aWRPcERuZzMwX3p6dWhYUUJIdm50Y19Ka1M1dC1MRVBzb1FuLTJVT2stTTI2LUVxb19Bd0sweWZvemYxSHBCYlo5NmlYMjhJaThqbWdZZGlDc2tRcTJwWVIzdmMxWmZyLWcxXzNHS0xMdkpaa0gteWxLUHNaaEswLVpqRno1VTdvcl9QenF3S1hsX3J1dGNoM2ROR1Y4T1dQdXVSbjZEVWFIWldUNUVIcmlJMnRVX2RsZ0pwUTJGdVVDNm5WMWlKclBRVThB?oc=5",
+   "temps": "2026-12-29T07:30:27+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Le chef de l'ONU demande la \"cessation immédiate\" des \"attaques transfrontalières\" au Soudan - franceinfo",
-   "source": "franceinfo",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdm91VjVjUVBtdzFmd3NwS0lmMXJUbDB4YzVCdm9LV0s5OFpyeUl2Y1FUWnl4cTFJWFdhVGkyS3ZjUGFYTkNUbHAxOG1ZeGd6c0pRaHltZVVCM2pkcUJJVG9jaWlxMEVlaTBFZDNVdndCQVcxMDJtM3BLSXpLVUlZVHpwVjgwSkNpMGdlU0o0TVVqTS1QZEpYNVpMQ3B3NmdkV3Uwdkh5S05tV0loZzFtaEIySmhXUTBXY2liX2lucTREYnlGcDQ0dUNZOVhJTS1jYWw2dDAxU0F6b3p1Uk5JZk9B?oc=5",
-   "temps": "2026-12-28T17:59:40+00:00"
+   "titre": "Nigeria : 13 637 milliards de nairas d’obligations fédérales allouées en 2026 - Financial Afrik",
+   "source": "Financial Afrik",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSldOQlZNYmhDWGc0MENtOVBEX1ozQk0tZ1FyOG9Bb3lPU3JWaEhRTXJXLUkyeU9rWEJkZmQtRnU4ZlplRFB2cl92WDZNTTVPc0ZEa0ZWdjZrT1FjanlZeUtnVDdTdXhLUE1CcVZlZ0l5OWJNclN3NGJ4cnZvVWpJZnpUWUlscHZDbU9GeWV4M3czSG1SbjNHZWVSZ3MwOWk5b2l3VFhfMDVYWFozMjF1ZWRMTzM?oc=5",
+   "temps": "2026-12-29T07:27:25+00:00"
   },
   {
-   "cat": "International",
-   "titre": "Cuba et les Etats-Unis dans les archives du « Monde » : du débarquement raté dans la baie des Cochons à la crise des missiles",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-et-les-etats-unis-dans-les-archives-du-monde-du-debarquement-rate-dans-la-baie-des-cochons-a-la-crise-des-missiles_6826083_3210.html",
-   "temps": "2026-12-28T17:57:42+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
-   "temps": "2026-12-28T17:49:38+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Présidentielle 2027: Le Pen et Mélenchon en tête, Lisnard s'invite, Philippe décroche à trois mois du premier tour",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-2027-le-pen-et-m%C3%A9lenchon-en-t%C3%AAte-lisnard-s-invite-philippe-d%C3%A9croche-%C3%A0-trois-mois-du-premier-tour",
-   "temps": "2026-12-28T17:47:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html",
-   "temps": "2026-12-28T17:39:37+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Frappes sur Cuba : Donald Trump se vante d'un succès total",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total",
-   "temps": "2026-12-28T17:37:59+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ?",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/dans-quelles-conditions-les-etats-unis-ont-ils-le-droit-de-mener-une-action-militaire-contre-un-autre-pays_6826079_4355770.html",
-   "temps": "2026-12-28T17:37:38+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/28/nigeria-en-pleine-campagne-presidentielle-les-dons-de-nourriture-tournent-aux-drames-a-repetition_6826077_3212.html",
-   "temps": "2026-12-28T17:30:05+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Frappes américaines sur Cuba: «Le gouvernement cubain est prêt à tout négocier sauf sur sa domination politique»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261228-frappes-am%C3%A9ricaines-sur-cuba-le-gouvernement-cubain-est-pr%C3%AAt-%C3%A0-tout-n%C3%A9gocier-sauf-sur-sa-domination-politique",
-   "temps": "2026-12-28T17:29:14+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Frappes américaines sur Cuba: l'Union européenne appelle à \"la plus grande retenue\" et \"au respect du droit international\" - BFM",
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine: trois morts dans des frappes russes dans le nord-est - BFM",
    "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbzBXVTR4ZkJ6YjlJY3Jib1FzZkJMNVljLXoydXhTS3dCdGVVbkpWVVJ1ZGJBWVBUQVFNQ2NmcnNHS3pHYjVsaTVCLVN0TTdOQzVDSDNVdUhoUlM2YThFbGlQVXRkWmhVaVV2WldwNF9LR1F5OTFiMjYwd3YxSFg4RXJQQUdvSWkwdkJOLThNWHQ0c3dac0Y3T09XNm5NRXpNOWptQmdIWE9EaDhkVkdSa1FEbElld1JJbFZRelRtajlSLW5qQi14M2lCcS1RWFNHSWVkWW4zenhlQjNEUGl4bE5Hck5weDhtcVBqQjlkeWoxUURKN0RCUWxCMFh4alh5eEhnUVdPZDN6TmI4V2lSYmh0eTVjVVhxd0Y2T0lEajdVSmRkWEE?oc=5",
-   "temps": "2026-12-28T17:27:17+00:00"
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUW8tbElvSDZIcTVRa1ZGLVFHOUp3bFFkXzZza3FXc1ZPeFdzWXRNTmR0eGFvMHNNUVVxRE5SLTRiSnY1NXVPdm1sNl82dUx6c2s0eGtKSE51TEhrMlZCSE1zWDBsVURrMG56a3B1ZWV4OXg0SkJoTE15OE56RDg2YnVoX2JydzBBaWN6bGpsYWNpdl95eUhUQ0EyVG9tUFNiRHlrMTlaWmR3S283M2V5UE03Q1hKMklOdjBvam5ydmhPSllHTEp0aDNXV3V2SC16aTNoMFV2d0lZUQ?oc=5",
+   "temps": "2026-12-29T07:21:40+00:00"
   },
   {
    "cat": "International",
-   "titre": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
-   "temps": "2026-12-28T17:26:27+00:00"
-  },
-  {
-   "cat": "Europe",
-   "titre": "Cuba : l’Union européenne appelle à la désescalade et s’interroge sur la légalité des frappes - Libnanews",
-   "source": "Libnanews",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMjhESnR5Rld2T1d3T2gyNHI1Uzc2WWMybjZtaFFzRnVyWkFwUXlDVGZwY0prVWQ1YXYyY3lONWJKaFFuRUlBRXBaRHJTaEdGMFdaSGVxMnhVU1dSa1I5RUhXRnhuTWktSllhbmkwWE5vTGJzaHk5ZldvZDFJQkVQdFVKWVdsTTlMOFRKVjNpOXVCLURyV2h1ckY5WFFGbTkyai1peXVoMkoxV0dLU21IYTFB?oc=5",
-   "temps": "2026-12-28T17:21:58+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Trump et sa mafia sont prêts à tout pour racketter Cuba",
+   "titre": "Les doctorants étrangers délaissent les États-Unis pour l’Asie et l’Europe",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/opinion-trump-et-sa-mafia-sont-prets-a-tout-pour-racketter-cuba_298491",
-   "temps": "2026-12-28T17:15:04+00:00"
+   "url": "https://www.courrierinternational.com/article/recherche-les-doctorants-etrangers-delaissent-les-etats-unis-pour-l-asie-et-l-europe_292619",
+   "temps": "2026-12-29T07:14:05+00:00"
   },
   {
    "cat": "International",
-   "titre": "Trafic de puces Nvidia : l'entreprise Megaspeed inculpée d'infractions financières à Singapour",
+   "titre": "Kylian Mbappé récompensé pour sa saison aux Globe Soccer Awards à Dubaï",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
-   "temps": "2026-12-28T17:03:53+00:00"
+   "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261229-kylian-mbapp%C3%A9-r%C3%A9compens%C3%A9-pour-sa-saison-aux-globe-soccer-awards-%C3%A0-duba%C3%AF",
+   "temps": "2026-12-29T07:12:13+00:00"
   },
   {
-   "cat": "Europe",
-   "titre": "L’Union Européenne et l’ONU sortent du silence après les frappes américaines à Cuba - Nord Littoral",
-   "source": "Nord Littoral",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHE4THIzVnZCazJvRzZabk82WVVQSEdWTGEzNS1KSk5qNnZtajNmOFdzSlplNnRMYWlCVklsbzI5YmktUnl2UVZLaktUZ1Ezbmx5SzBfcC1aemZlZFl2OUdyaFpLUzhrc0FrVGFMMmk5eTJUeGpDR3J0QUhBZ0ZiZHlIcjJFWVN6Nzc5M1JYWTBfWGRhTTNzcWNtY0NHZWh1c2t4OWJ3LVBMZTRYSkpzMlBVSTlaOGRTeDkxeFhGOXJyYUZUaHFKT21B?oc=5",
-   "temps": "2026-12-28T17:00:53+00:00"
+   "cat": "Amériques",
+   "titre": "Frappes américaines contre Cuba : pourquoi les États‑Unis ont‑ils attaqué l’île, et que pourrait‑il se passer ensuite - Centre Presse Aveyron",
+   "source": "Centre Presse Aveyron",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQzRNRVhMdXdQLXNPU3ZWTVI0LTBkcXFJWmZzLW0wUWhldllHRVZmSjFRTWJ6b1dxTTFRNHJnZm9wTzdqSTBxRFdyUmNBaWhsRVpMenQ3bUdLRUtlRWE4N19tOC1Dc2FJVURXakdfcndseW5DeDN2NkhFb1Z2VGlKQzR4S3czNFFhT1lEQkp4OGJqcm5ROEhyQ2VYTUZQVU01T0JnSVAxRFd5ZkpUVVdsM3UwSlZKenVYSThQY1pwWmxaZk1QTXhZZUQteTc0TDlsWUd6bkVSdHZDaFpCQWRJU1E5Zy1fbzhhX084dXRPSjBrTWJ3QThzVTFEQldhdw?oc=5",
+   "temps": "2026-12-29T07:11:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "Frappes américaines sur Cuba : de nombreux pays dénoncent la décision de Trump, soutenue par une partie de l'Amérique latine - parismatch.be",
+   "source": "parismatch.be",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPTmpVRVAwRjlXMEhxU1VHblZUaXAtbThMUkMyNkNNMVZCWGhicnJKY1dMUmpucHhrTjZFak1kOVdwTVlpSnphU2lraGJnNXRVSGt6MlFBc2V4QmRiczg4OHJTQ0swOGdzckFsMzhDd292Xy1CbEtrMnpzb1R2aEs0S0dkNGtiQkxBTDdKQUVWRVJiMTVoTTJkMVl1UzFSTnRiWnpqaDZPZlVxR04wWEtSWTV3RVYtWlgzZ0MwQ1FsM2xOcFZwT2k2WldtZk9FeHFidDNheXphRHd4NG51VjliY21GeVJsQVh0RnYweEZEYjJ3VVFBTGxWSUN3Zk5qYk5vVkpkMnRXWkV6TWwwSTlUV21rQVRUdkdvZ0dEdUF0RWpyZEQ2LXhIeGF3?oc=5",
+   "temps": "2026-12-29T07:08:00+00:00"
+  },
+  {
+   "cat": "Amériques",
+   "titre": "En direct Frappes américaines contre Cuba : le Conseil de sécurité de l'ONU convoqué en urgence ce mardi à la demande de Moscou et Pékin - CNews",
+   "source": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXdjd0Y1d3hiYzc3QmZXTDUzdFRYZ3BQelRIQkFGdGtiaGFFRndmMnVmZHBZNkhJVmJoS0NBQ2RBMmlWWnlTSThMb21uSTEyOElhTDAwNEVhNzRzN2VWejJ2bEF6UThmSzMwLXYzN2RQdTdEaW94NEhFRk1ZWS1iZUpUc0Z6a1JrUmZFaEY5YnVPTHNHcFZBTkU3eGV0dUFfZDQ4VXZjQ1JDQldfZGFOYjFhMl90empZVTJQeg?oc=5",
+   "temps": "2026-12-29T07:05:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les pays d’Asie du Sud-Est s’alarment du recrutement de leurs ressortissants dans l’armée russe",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/les-pays-d-asie-du-sud-est-s-alarment-du-recrutement-de-leurs-ressortissants-dans-l-armee-russe_6826222_3210.html",
+   "temps": "2026-12-29T07:00:12+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Guerre en Ukraine : Kiev et Moscou s'accordent sur un nouvel échange de 1.400 prisonniers avant le Nouvel An - Les Echos",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOU90M3lHMG84R1oyTEhUY3FSQlZwRWVOLUtYdHhmVFZadEMyNFpocmkzMkxfejRzN2NxX1YyWl94TXlIRHlRekhlXzFqZlo3NVlTdVptbUNkSTM0ZWVrLXpCZV93Uk56Y280UVhROEJWMUxKU1ZJRnhYWUJzRUhGWjZYYUdpMVJhV0RZN0VDZFhRalhJeVoyOFBTVEd0bmhtbEhwbTBwdUNGejluVlpXVkIyRDVkUmM1d2xaOU05R0VpY25acWk1NGZpTkJkcFdsdDdYTmg5eEsxWWxPd0RHU1Jmbw?oc=5",
+   "temps": "2026-12-29T06:58:11+00:00"
+  },
+  {
+   "cat": "Asie",
+   "titre": "En direct Frappes américaines contre Cuba : la Chine condamne le «recours à la force arbitraire» des Etats-Unis, le Conseil de sécurité de l'ONU se réunit en urgence ce mardi - CNews",
+   "source": "CNews",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEhrdWpVYkw2NzlHN1dnNUh1Ry1wLUJuTC1zR05xcG5mckUtbG9WWGs5MER0S3BxVjFFS2VjWWxxc0Zua2RhN0VzRzhZcWFLOHYwMjEteUVfUjRrbldhVHA2dkJMakRxVHcxMlNISTNEbEZJeWZ6QzJfaWlTeFhocGplRHpyOHZLY0s0emxSNy14Z3pNVG52WEd3LTFPTGVoZzc3M3RCZnBINlhmY3kwd2JTcklOd3A1UFE?oc=5",
+   "temps": "2026-12-29T06:49:34+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Derrière les frappes américaines sur Cuba, les motivations divergentes de Donald Trump et de Marco Rubio",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio",
+   "temps": "2026-12-29T06:48:45+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Sécheresse : pas d'état de catastrophe naturelle pour Belfort, le maire Damien Meslot dépose un recours - ici.fr",
+   "source": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNa1NqUjYwZmc2aXp4UllMT3pCZHVTeF9vWXU4TDZqWXlpVmtZRHhWRUhaNFNNYVNTYlJwNVNudUJEeG9kM3V5SDg4dWpmcWZtdkw2X01TZDQtelU5OXdleEtkUXZCMk44MjlPRl9uZUZiUEF5UjEwUUl4NW9HbE5sWEswaUVWTzlmdGNLcnZrTGxJUDAtNXRfbWkyQlljMUloOW5xbmtFMFMzeWVhOUVzZWI3SUVQSVNkWThQQ2cyd3VoRlBjZ1lwUVRYd0U0RThQNGdrS0RpUFZuNzVsajVDc2xHQXpkTzlPMjNmclBRQ21DNGxwVElJNjlmcVdqSDhOVGZvcVdpWUtnWlp2TlRZ?oc=5",
+   "temps": "2026-12-29T06:48:00+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Sécheresse : la Ville des Herbiers reconnue en état de catastrophe naturelle - www.lesherbiers.fr",
+   "source": "www.lesherbiers.fr",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYXVFNlhibk5MNm5CcDc0b0lyRTlOYlIwSXNyZjhYdkxRTFJRZWJLWE1JaXVMNE9UN0s1Qmk2b3hHaUZiN3FIR29EV2JBZ2V2RWVIMVgzQ1lZZnBtQnVZNjNLcTRJNjBoa0N3alZhLVdscEtHOVVvWWc0bGFyN2hMcFJsZmdUeFc1TThwazJCZEFuN2toajAyLUJ5UnZjUVE2Vm9BMzFsVWxON3ktTm9PWGZLS3RpV0FYcG90UDZUekl3QjNETndpdUJYUkNJYWNT?oc=5",
+   "temps": "2026-12-29T06:44:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
+   "temps": "2026-12-29T06:43:42+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, Cuba : une réunion d’urgence du Conseil de sécurité des Nations unies se tiendra mardi à 16 heures",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-se-tiendra-mardi-a-16-heures_6826037_3210.html",
+   "temps": "2026-12-29T06:43:14+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an… - 20 Minutes",
+   "source": "20 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlRVTUtqY3p2VFg0a2luYVVwek9zYmswaE9hampOZWlmamw0bklBRE5zejdoaVNJUUNQWGNqRVgteU9BemdIcjltVkxKTmFlT0pjMmRSNG9sYm5Fbjg5b0VLTzg4TUlqek5tN3AxaFdDdzhpb1FqQzRIbHNPaFhncUdEVUNTekdZQkdPSW1jaHVwV3BGUXhiTjctbDM3aUg5X0ZGbFRBRXZsWUw0cVd5Y0xacVNHRU8wTkVoREQ3bndMRl93UHNjWXhLbGIwT1U?oc=5",
+   "temps": "2026-12-29T06:30:31+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Failles de la guerre en Iran : ce rapport secret qui révèle que les États-Unis ne sont pas prêts à affronter la Chine - Challenges",
+   "source": "Challenges",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX1ZybGJCYUhtNzViOVhVakRuMWhJWjdmR3ZuZVVsQkxMRm9aSFNNRUpQUmtmTlNwcHd0VXZlTFIweUNxNmVMYjhSTHVxOElYNlhLclY5YXQzaXVBd0pxd09yUVZ3b3RsTTdiMkNYOVZjSGdCQTlDRnMxRHo4cFBjaGRTWjF4b0w3eHMzUGJiRkp2cWotcm5wRnpoeTFEVENzWTY0MGs3c0xXcnZHVzdTTkVMbzVsb1hfVUJ0cC1DdlZMRzFDVkJBenVMZ0Fod0pncGwxYkdsODF5Q2FiS29kYTZYOG5HTUt2Mnc0OVlDampUckxVQWlEcWdvSQ?oc=5",
+   "temps": "2026-12-29T06:30:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
+   "source": "REUTERS - ABOUBAKAR TRAORE",
+   "url": "https://www.rfi.fr/fr/afrique/20261229-mali-nouvelle-vague-d-arrestations-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
+   "temps": "2026-12-29T06:25:13+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre - franceinfo",
+   "source": "franceinfo",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX1duTGEwMkFMWXVnb1JETEZ4OFhFUHdod0VIY2pieXRkbUExY3pRS0lIUDBTMlZTNmpXdU5hUUdBWG1mZ0J5b21LeGt2UVFNOWtLMld2U29iQ0RVUEdJSmFuOVVoWHZZMGUwbFJQMTFkamFiak9FZ3AyYjJhY1hmOUU5NnpXb2d4WkJnSEdjTkNVTGRuNlZ1bUw5a0VzalhRMEhIMkM3bERJeHZRdGVQMmhqNWRwc21xNDQ3bXBkSFRlRFZtdnJDRjk0cHBnbjFIVExqSWE1QVQ4WWFjU2RFMEVJQVNIRkZM?oc=5",
+   "temps": "2026-12-29T06:16:17+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
+   "temps": "2026-12-29T06:09:20+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0Z4X2tldjdSM205NDNScFhTRHJOUWJxS1lTRzc1TUhZekU4VHJOZ2o4RGhqWkNfX1pHVE53UWh6d195R05USllCS096Q1ZlUjdTaHl5LURxZmZUenVpNGtNQ0IydWx3NGFURDBDV2JuY0pHbUdOSjgxY2o5clRNQUlPeE9NendTdlczWlJCVHRqekFQdGFOOW53Y0E1aEQyN2pZYzdZUEFTaDVlc0x0eFg5YnJnWUhKcHVrNzhGMy0?oc=5",
+   "temps": "2026-12-29T06:09:20+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
+   "temps": "2026-12-29T06:00:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts",
+   "temps": "2026-12-29T05:56:51+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Guerre à Gaza: le bilan humain atteint les 75.000 morts, selon le ministère de la Santé du Hamas - BFM",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNjViQTNBR05UbDg0YmhsdmFFMjRMRUVqSjhaa0NTanpnbFVMMktFSk9QQmVJM09fTU9sek53YXAxY05BbVQzZEJCSHc4QlMyOVRCNkJvRWRuNkVxdDE3OHZTN2ZHQ0tqakt6YmRxU1hkOTVWZWdGc00tZ1lJZzVXNV9XcW9JVWNMLWtPc0Y0NGZtalhiUUtKS2ZuSnZmQ2RQaU9fdUk3TVM2N1FrcUtnbXR6SjdFczZIUnB2dVJjMm12c1JnbFhweWFIUWpNZzVRNnhnN2hzN1k2WFJUcHl0enRKeVBaMGJrV2dibFhZNkVEaEtxQkhFb1ZjTmFCR0dkNU5BWg?oc=5",
+   "temps": "2026-12-29T05:43:54+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Marco Rubio, figure centrale des frappes américaines contre Cuba",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba",
+   "temps": "2026-12-29T05:36:14+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "Gaza : 75.000 personnes tuées dans le territoire palestinien depuis le début de la guerre, selon un nouveau bilan du ministère de la Santé - RTL",
+   "source": "RTL",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ21yZlJSemVRd0F2N2Uyb0QwM01JcTJ3YVpSQ0dnaklkZHdJR0MwWmw3c3NzbWdpUUU1eF95XzR3aC15M29zVlQ1Wlh4OVRlM0QxeFUzbjZqdVVmVTFQQ3dLR1B6Tl9yR0RDaEViT1B3cUV3WENsSnN0RWs0NjYxVXY4NWs2YVBqVHpsYng3RFI5Wnk5dHEyb0t0dFB6c1NUX2U1QXRmTWxkc0IwUzFzSVUzUUxGWUZxYklob3dScnVsQXktRV81X0lBMEN5NDBmbzdqenZISTZKbWYtaVVBYzdwZGkzU2Faby0wMHc5aTNCWkdReTExUUpBelZNcVRLMjUzOXpmSDZpQjZla05HQ1Z3?oc=5",
+   "temps": "2026-12-29T05:25:59+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+   "temps": "2026-12-29T05:20:37+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "VIDÉO. Algérie : Tebboune affiche ses ambitions économiques et ses positions au Sahel - tv5monde",
+   "source": "tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzF4aTZoNDJvdFJTbGs5Nkp6T3hqSTVRT1Q4dkdESW52Wjd1V0Z1UjBJUWN3SmJyWG9pZFdoNTVCdXQxS2xfeHAyT19qZmNKTmxpM1lhOUdHUlNlRzE5Z0JNUVN1TGYyM20yRnZxWmhUa3ZEeUVKTHNXa296OGc4djcxOFU4c1lGa0F0NER3dXVOSE81VzR2UGEweFZEUFFDRkZ2aTgtUmFvWk42VldTWXBCbzlkVEQwNkxfVnFDTWptbDU2WTRULTc5OA?oc=5",
+   "temps": "2026-12-29T05:17:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
+   "temps": "2026-12-29T05:16:16+00:00"
+  },
+  {
+   "cat": "Moyen-Orient",
+   "titre": "La guerre en Iran met à nu les faiblesses de l’armée américaine: a-t-elle vraiment les moyens de poursuivre ce conflit? - Geo.fr",
+   "source": "Geo.fr",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlFNRmE2TTNLem1TNllhMnRQV19LQ3FTRVdhN2ZQQW9Ga3FIcl94TmFYeHJKeHo3SXRsbDNlT01ZY2dMY3FfazE1d0U1YzZyTlhPNE5hNFdITVpkbTQ1amdyVkhrb3QwRFhxZFB3ZE1yTWpGVTlsdUNsZ3p5UFNRZ3ZwUjYwdGVpMjN0Y3N3QlpVOVNHeE1HR3VOVEVlUnYzSUJkMWsyblNrVkh6Sld5N3B2ZGJFMmo4ZnBVMVVmbGN1Q3NVLXBUdWNNeFYxTGJaMWJHTHpORkN6OV94OXRNVGQ4amhCYzNYRFpj?oc=5",
+   "temps": "2026-12-29T05:12:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "A La Havane, les Cubains partagés entre crainte de l’escalade et espoir de changement",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html",
+   "temps": "2026-12-29T05:00:50+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Des momies retirées de musées britanniques faute de « consentement » des défunts",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html",
+   "temps": "2026-12-29T05:00:38+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+   "temps": "2026-12-29T05:00:27+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html",
+   "temps": "2026-12-29T05:00:03+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "À la conférence de presse sur Cuba, une justification des frappes qui “suscite le scepticisme”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/operation-militaire-a-la-conference-de-presse-sur-cuba-une-justification-des-frappes-qui-suscite-le-scepticisme-et-pas-de-j-d-vance_298653",
+   "temps": "2026-12-29T04:55:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Poutine, Cachemire, Chili, Harry Potter et “Nature” : les informations de la nuit",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-poutine-cachemire-chili-harry-potter-et-nature-les-informations-de-la-nuit_298686",
+   "temps": "2026-12-29T04:55:05+00:00"
   }
  ],
  "avertissements": []
