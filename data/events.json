@@ -1,41 +1,65 @@
 {
- "updated_at": "2027-01-01T04:04:50+00:00",
+ "updated_at": "2027-01-01T12:37:03+00:00",
  "events": [
   {
    "id": "politique-0",
    "cat": "politique",
-   "titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+   "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 49.0,
-   "lon": 31.4,
-   "temps": "2027-01-01T04:04:50+00:00",
+   "lat": 15.5,
+   "lon": 30.2,
+   "temps": "2027-01-01T12:37:03+00:00",
    "gravite": 1,
-   "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+   "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
    "source": "France 24"
   },
   {
    "id": "politique-1",
    "cat": "politique",
-   "titre": "Guerre en Iran : l’émir du Qatar et Trump ont échangé sur les efforts à mener pour éviter une extension du conflit régional - Le Figaro",
+   "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique - France 24",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
-   "lat": 25.3,
-   "lon": 51.2,
-   "temps": "2027-01-01T04:04:50+00:00",
+   "lat": 46.6,
+   "lon": 2.4,
+   "temps": "2027-01-01T12:37:03+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVmh4R1N5bzlDWVo3bWVmMzdraHpmY2dZTGU1RzZpVDdicTM2X3BERWppb1ljVURQa3JwR01oSGl5NEdOcVMzSFMtOHhnWmFVb3p2ejhldjJ3UFcwQ2VmdGhqYi1QVEc0ZTBlMUo5Smc4cUIxWGJtanpocWFld09SM3pyZXRxY0NkMS1GcVVsMi03c0YwUXF5NC0yRXJMc1FYRWVOS3hqTjQ5NUxvRkpzNnYycTA4N0Z3anFWbWY3V052S2dUWDc4bk5DcXJWZXBuZ29lUXg4akdQMER5eTZFcjBOUm9lSUMwSnlIVHUyNzNuRFppOGVfUjBHcjg?oc=5",
-   "source": "Le Figaro"
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVERxN2NOaWs2RzNXRFFCRVAzSER2bjNqd3JqRnBKQ0ZvRDY4UFJpdVBUM3NNbGh5dVFSeXplSXlURllzQlZHeVYyT0wzRTFLVzBrRUoxbXZSbUxndmV3NXZaUEdfSFowaXd0WkVab0wxYS1XRWttWDBwMXo2eWhMaDlPT1E1bGFiVnYzTy1XYnpXMVpSTDljVkg2ZThWVl9sU1hnSE9laUo4c1VWZ2dNR3JpUVhVY2lfRGpKZTB6U0RQX0xreWhTbjEyVERsanhk?oc=5",
+   "source": "France 24"
   },
   {
    "id": "politique-2",
    "cat": "politique",
-   "titre": "Les frappes américaines à Cuba exacerbent les divisions en Amérique latine - Orange Actualités",
+   "titre": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 49.0,
+   "lon": 31.4,
+   "temps": "2027-01-01T12:37:03+00:00",
+   "gravite": 1,
+   "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+   "source": "Le Monde"
+  },
+  {
+   "id": "politique-3",
+   "cat": "politique",
+   "titre": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
+   "resume": "Tension politique ou sécuritaire signalée par la presse.",
+   "lat": 31.9,
+   "lon": 35.2,
+   "temps": "2027-01-01T12:37:03+00:00",
+   "gravite": 1,
+   "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
+   "source": "RFI"
+  },
+  {
+   "id": "politique-4",
+   "cat": "politique",
+   "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
    "resume": "Tension politique ou sécuritaire signalée par la presse.",
    "lat": 21.5,
    "lon": -79.5,
-   "temps": "2027-01-01T04:04:50+00:00",
+   "temps": "2027-01-01T12:37:03+00:00",
    "gravite": 1,
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGlXTnhmRnkzMzhiSkNKMENKaHEyTllUdTNWRkRXb1JFSlFoV3N3d2RtQVYxUnNIYlVlTFI2R0wwX2lzVzFSS2oxVnpKSE54MHpHY1ZOZG1KZWNuNFVIaFBhWG4tWmt3SzV2NmN1N29lSGFpem90elBVWFNqckFEeTQ1VXZsckVYX0J0ZFA5RWNlVEZ1bEpWNmNsRWpJVHFBbUJJOGtRU2g1S2dUWFZfX1U2VDhoX1RlVTh3X2Utc3Q?oc=5",
-   "source": "Orange Actualités"
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+   "source": "Le Monde"
   },
   {
    "id": "meteo-pyongyang-grand-froid",
@@ -44,10 +68,58 @@
    "resume": "Minimales de -15 °C.",
    "lat": 39.04,
    "lon": 125.76,
-   "temps": "2027-01-01T04:04:45.155950+00:00",
+   "temps": "2027-01-01T12:36:58.768087+00:00",
    "gravite": 2,
    "url": "https://open-meteo.com/",
    "source": "Open-Meteo"
+  },
+  {
+   "id": "usgs-us7000u9qy",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,6",
+   "resume": "257 km au ouest-nord-ouest de Houma, Tonga",
+   "lat": -20.3165,
+   "lon": -177.6007,
+   "temps": "2027-01-01T08:21:52.777000+00:00",
+   "gravite": 4.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u9qv",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 4,5",
+   "resume": "297 km au est-sud-est de Katobu, Indonesia",
+   "lat": -5.5896,
+   "lon": 125.3039,
+   "temps": "2027-01-01T07:57:01.222000+00:00",
+   "gravite": 4.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u9qi",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,0",
+   "resume": "southeast of the Loyalty Islands",
+   "lat": -22.9587,
+   "lon": 172.7618,
+   "temps": "2027-01-01T06:54:15.215000+00:00",
+   "gravite": 5.0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+   "source": "USGS"
+  },
+  {
+   "id": "usgs-us7000u9qg",
+   "cat": "seisme",
+   "titre": "Séisme de magnitude 5,1",
+   "resume": "Macquarie Island region",
+   "lat": -57.3748,
+   "lon": 157.412,
+   "temps": "2027-01-01T06:44:49.406000+00:00",
+   "gravite": 5.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+   "source": "USGS"
   },
   {
    "id": "usgs-us7000u9p8",
@@ -74,42 +146,6 @@
    "source": "USGS"
   },
   {
-   "id": "usgs-us7000u9kz",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 5,1",
-   "resume": "248 km au est-sud-est de Biak, Indonesia",
-   "lat": -2.1748,
-   "lon": 138.0829,
-   "temps": "2026-12-31T11:37:04.620000+00:00",
-   "gravite": 5.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u9k0",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,7",
-   "resume": "23 km au est-sud-est de Flor de Cacao, Mexico",
-   "lat": 16.0463,
-   "lon": -90.2528,
-   "temps": "2026-12-31T06:44:19.787000+00:00",
-   "gravite": 4.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
-   "source": "USGS"
-  },
-  {
-   "id": "usgs-us7000u9jb",
-   "cat": "seisme",
-   "titre": "Séisme de magnitude 4,6",
-   "resume": "15 km au sud-sud-ouest de Methóni, Greece",
-   "lat": 36.693,
-   "lon": 21.6329,
-   "temps": "2026-12-31T04:49:38.826000+00:00",
-   "gravite": 4.6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
-   "source": "USGS"
-  },
-  {
    "id": "gdacs-1104341",
    "cat": "catastrophe",
    "titre": "Inondation — Seychelles",
@@ -120,368 +156,344 @@
    "gravite": 1,
    "url": "https://www.gdacs.org/report.aspx?eventid=1104341&episodeid=1&eventtype=FL",
    "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104340",
-   "cat": "catastrophe",
-   "titre": "Inondation — Turquie",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": 36.928,
-   "lon": 30.7277,
-   "temps": "2026-12-27T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104340&episodeid=1&eventtype=FL",
-   "source": "GDACS"
-  },
-  {
-   "id": "gdacs-1104332",
-   "cat": "catastrophe",
-   "titre": "Inondation — Brésil",
-   "resume": "Épisode suivi par GDACS, niveau vert.",
-   "lat": -23.5507,
-   "lon": -46.6334,
-   "temps": "2026-12-27T01:00:00",
-   "gravite": 1,
-   "url": "https://www.gdacs.org/report.aspx?eventid=1104332&episodeid=1&eventtype=FL",
-   "source": "GDACS"
   }
  ],
  "news": [
   {
-   "cat": "Asie",
-   "titre": "Le président taïwanais affirme que « Taïwan est Taïwan, la Chine est la Chine » après les propos de Trump - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTk11SUd0OFpndXFSTHRSRGpoQWdENW1UaVEwb0NSd2lTei1YV1NhT0w5bkVBYXd4RlVJNWpXa3lkTWNmMVVIS29RVWJpT1BXbG1OY0xZRDcxdWJtYVNXd0ZVMHk1VzduZFRnZFA4NlZrXzF5cGlmUVIydThQMzBUNndfYVlCNXhKdm1GaXJiTXBFNzI5YW5jUUx1elZPSGFURnBKRGFoYVFaRWtHVTljZHhaVHZWMVJaWVo5d2pfNWZUdnpqdUtOd3JkRTI3VVN3MkdpYUw0WnMtZVRyejZRRDdXRmYyMVR2R3c?oc=5",
-   "temps": "2027-01-01T02:03:11+00:00"
-  },
-  {
-   "cat": "Asie",
-   "titre": "Le président de Taïwan déclare : “Taïwan est Taïwan, et la Chine est la Chine”, après une déclaration de Trump - Boursorama",
-   "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOUp4MzMwZ3huWkROc05NRDlwNmlJVUtPQ2pSaWdRQ0N2SWZkcFhhS0hxUWM4eHdCVVd3TUViT3JvbGZNdUE4eURxeU1uT1NpOVRScmM2YWhxcy0xOXMyaEtEWXRiYU1EanEzdkM4cU85RHRCYnd5cXltbkJVdXNILTJ0UHFYcW83aHpnRDZJNF9sbjBEQmpWdGFQMmxlc0EzSlIxd3QwYk1POHhQQjBpRVlheGtxMlBaQXFtYVpoYWp1N3lGY3hWVFB3WkphRS0wbGdDMUNFNHU4UWpiR2psRDE4V2pxamNIWGxjM3lNZHZuRUhaa25Ba1pyem1TUi05MEMzVzY1Ul85YVNiWVNB0gGUAkFVX3lxTE16RHhhNjAxX2xZR3dmTHBQVWpBR1RhZzhuVE9aSHNtZENpQkd6WGJEWl9JaTFQdVdvRHBXTC1VNVpFOVZWaTdWNUNXRmpZdnh0d3FzRnJkSmg2SUV5VEdyWjRfc3p3cmJoc09VX1F6VU1rUTdFeVZ4dmVpcm9PUFB6WklFZ2JDc1NmaFZhYWs1SGlhdV96SVFDTkthbkthN19McGhSUVVPRmJnQmUySGNjSXVkTjFiV1o1X1FiVlN1dG02LS01cDhRM3I1c0htQXRVVV9pNDNyOHpSSHVFak9rRndNNl96X0t1ZU5XaTlEUEpUV1N2VWZ1XzFrX29hRHZzV2pzdXZxV1kybGVHaFVBaVNCLQ?oc=5",
-   "temps": "2027-01-01T02:02:32+00:00"
-  },
-  {
    "cat": "International",
-   "titre": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-   "temps": "2027-01-01T01:56:56+00:00"
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+   "temps": "2027-01-01T12:30:29+00:00"
   },
   {
    "cat": "International",
-   "titre": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
-   "temps": "2027-01-01T00:29:37+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher - RFI",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRHJ5cVB1OFB5TlhaNkNCSjZnckwyMVhITjVIUHhqSWtFaEpfTjRyMVRJNU5MREVGV1dZelJ1U1dwRk1fbkQyblVfeWZkYS00dG5zYVpBaXdlZ0FjdFdmU2Y3eGpMVmE0THRub3NOeWduNGwzbEc4TTd0bmJQa21EVHk0TXZyVnR0dnhIckdLX1VLMHhtVGdqeHNoWk1pT01iVnBVUjk3ZGFTcnJqUl9ZMzhOSHVqQnZ3S2d2ZjV2SGpYY3VqQVlFV0hWdWNwb25zZmxhVElVYmg?oc=5",
-   "temps": "2027-01-01T00:22:40+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-   "temps": "2026-12-31T23:53:06+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
-   "temps": "2026-12-31T23:35:20+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s",
-   "temps": "2026-12-31T23:27:47+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Liban: avec les soldats français de la FINUL, aux portes de la zone occupée",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261231-liban-avec-les-soldats-fran%C3%A7ais-de-la-finul-aux-portes-de-la-zone-occup%C3%A9e",
-   "temps": "2026-12-31T23:14:21+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+   "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
-   "temps": "2026-12-31T22:54:56+00:00"
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+   "temps": "2027-01-01T12:26:01+00:00"
   },
   {
    "cat": "International",
-   "titre": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+   "titre": "Royaume-Uni: le gouvernement interdit la vente de tabac aux personnes nées après 2009, une mesure inédite",
+   "source": "CC-by-nc-sa_Fredrik Alpstedt (flickr)",
+   "url": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite",
+   "temps": "2027-01-01T12:20:13+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Les “weutiir”, les calèches de Dakar qui “résistent à la modernité”",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/senegal-les-weutiir-les-caleches-de-dakar-qui-resistent-a-la-modernite_293915",
+   "temps": "2027-01-01T12:09:13+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
    "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
-   "temps": "2026-12-31T22:24:54+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
-   "temps": "2026-12-31T22:05:03+00:00"
+   "url": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va",
+   "temps": "2027-01-01T12:07:05+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "Taïwan appelle à la paix avec la Chine, alors que Pékin prône la réunification - Noovo Info",
-   "source": "Noovo Info",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDRuaVc0Q2ZCWU93cHJ3WU5wOEhGYVlKUC1wenJzeEpXVWRWbmxZWEo4Y0s0WFpGdVZTeVJTb2JmaXQ3REpzQ2lqOFI4UnhzcS1hbWVEcEtsd0Q1c2tseDJoTmlZZXhOZUZSQVdnem9MNXN4UjlmeldoUGdzM2NacHZqMjF0S0FNTlM4ZlJ6WWJKSHRLWkMyM3UtX3g1eEo4NTlMSzdpajktZHZxOXhkeHR5VDBPOUpCZjNGNDhMemZaSmVwSU5jWC1WYl9zQQ?oc=5",
-   "temps": "2026-12-31T21:52:00+00:00"
+   "titre": "IA : la Chine tire un bilan optimiste et compte aussi sur d’autres domaines - ZDNET",
+   "source": "ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcldIQ0NoTFFDVEhDaFkxLXVvbjVpUHFPTHZqSGcwSTdZeGNhdTJPQU9zRjQ0V010TkdidmpuT0Z5RHhtdmlJTnVhZ0FSelBkZUJTMVZMTmdXUVQzYkpWRzg4Yy1xR19JNFdXanc2MWNVWnh4YkhXTnZhZ3VOMURfOEVOWGlLZC1xenFtb2lDajJxaWZUaF9vdmNoQ2FwV2NrOUVjR09vMVR0Z2VnaU5UNTg2RlBVUQ?oc=5",
+   "temps": "2027-01-01T11:54:22+00:00"
   },
   {
    "cat": "International",
-   "titre": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+   "titre": "Liban : le Hezbollah bloque à nouveau des routes à Beyrouth",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
-   "temps": "2026-12-31T21:46:37+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Guerre en Iran : l’émir du Qatar et Trump ont échangé sur les efforts à mener pour éviter une extension du conflit régional - Le Figaro",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVmh4R1N5bzlDWVo3bWVmMzdraHpmY2dZTGU1RzZpVDdicTM2X3BERWppb1ljVURQa3JwR01oSGl5NEdOcVMzSFMtOHhnWmFVb3p2ejhldjJ3UFcwQ2VmdGhqYi1QVEc0ZTBlMUo5Smc4cUIxWGJtanpocWFld09SM3pyZXRxY0NkMS1GcVVsMi03c0YwUXF5NC0yRXJMc1FYRWVOS3hqTjQ5NUxvRkpzNnYycTA4N0Z3anFWbWY3V052S2dUWDc4bk5DcXJWZXBuZ29lUXg4akdQMER5eTZFcjBOUm9lSUMwSnlIVHUyNzNuRFppOGVfUjBHcjg?oc=5",
-   "temps": "2026-12-31T21:38:44+00:00"
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-liban-le-hezbollah-bloque-%C3%A0-nouveau-des-routes-%C3%A0-beyrouth",
+   "temps": "2027-01-01T11:42:09+00:00"
   },
   {
    "cat": "International",
-   "titre": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
-   "temps": "2026-12-31T21:25:01+00:00"
+   "titre": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+   "temps": "2027-01-01T11:38:49+00:00"
   },
   {
    "cat": "International",
-   "titre": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
-   "source": "via REUTERS - CUBAN PRESIDENCY",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
-   "temps": "2026-12-31T21:12:12+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Ukraine, Israël, Gaza... Les questions internationales au cœur des vœux d'Emmanuel Macron pour le Nouvel An - tv5monde",
-   "source": "tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUnppbmE2T0RWVVpPQ0ZmNy02NE0yaFJ3OVhMVUtTVjVnck80UXpMbnZSRVJSRTkxRTEwT19nX1k0SU9lcngzekRfVkZWamVyblIxeG12OGwxdk1zVmhwOWtGTk5rR3RYOEVnUzJZd3A4WGs0MkNKNzRGQ1hJQVkyY1IybGhpR0lOZ2RpMER3N09CS3V4ak1NWmQ5UnJtdUltRUJLZzFOaGlPMWRzMjEyNU43dFRoVDBNU2FQaE1lNUdJaGd2NDZhZWh0U1BFOUs0X2NWS3BTNVpkNm9rMTZzM19zVUdPbTBTOG5n?oc=5",
-   "temps": "2026-12-31T21:00:00+00:00"
+   "titre": "La tempête Éric balaye la France, les transports fortement affectés",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s",
+   "temps": "2027-01-01T11:34:38+00:00"
   },
   {
    "cat": "International",
-   "titre": "Des moteurs chinois dans des drones russes, le nouveau casse-tête de la défense aérienne de l'Ukraine",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine",
-   "temps": "2026-12-31T20:42:42+00:00"
+   "titre": "Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cachemire-indien-au-moins-60-personnes-auraient-p%C3%A9ri-dans-une-avalanche",
+   "temps": "2027-01-01T11:30:34+00:00"
   },
   {
    "cat": "International",
-   "titre": "France: le Conseil constitutionnel valide l'élargissement de l'indemnisation des victimes des essais nucléaires",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261231-france-le-conseil-constitutionnel-valide-l-%C3%A9largissement-de-l-indemnisation-des-victimes-des-essais-nucl%C3%A9aires",
-   "temps": "2026-12-31T20:31:11+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Soudan : l’escalade des combats fait craindre une contagion régionale - UN News",
-   "source": "UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SWUUzWHBmZ3R6MFlQNnBiTFlwdzM3WkVmdEYtR1RGRU9CaHNDcG1ldkJGNFNBLWtFemhqT2Q4NXZiSTN4WFBsUUVPOERHQzdwUEdJQU5iNA?oc=5",
-   "temps": "2026-12-31T19:15:20+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien",
+   "titre": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
-   "temps": "2026-12-31T19:00:08+00:00"
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
+   "temps": "2027-01-01T11:30:04+00:00"
   },
   {
    "cat": "International",
-   "titre": "En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
-   "temps": "2026-12-31T18:58:30+00:00"
+   "titre": "Pourquoi les États-Unis sont-ils obsédés par Cuba ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/explainer/tout-s-explique-pourquoi-les-etats-unis-sont-ils-obsedes-par-cuba_298959",
+   "temps": "2027-01-01T11:23:07+00:00"
   },
   {
    "cat": "International",
-   "titre": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+   "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
    "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
-   "temps": "2026-12-31T18:47:59+00:00"
+   "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+   "temps": "2027-01-01T11:18:55+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Soudan : le consul général à Istanbul salue les efforts de la Türkiye pour résoudre la crise - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3NSQl8tSTAyQ3RfQzNRSDlDRFhLS19VdUI2ZmtJcjMteE0zTWxEZDJlWl9oNTRmeGhha1ZEM0YzMlNleUxjdmJOV0NUaGVfeS1uWHA3Y2l3QjVMRXF1Rkw0ZUY1VVp4UmtFTGYwOUdJVlhtVnY3cG93N3I3cU13NlM4eldOWDE2Z3RQb3NKMHBMR1p4R3JmWHVFTHZKRzJNcnJKdldKX0xudHMyTEFZcDFBNmY5elZzVlg1X3A4Ui1WNzBZZnZtRWY4cG9FTjVrWXJTZlBmd1A4VGxzZjBHdg?oc=5",
-   "temps": "2026-12-31T18:35:33+00:00"
+   "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVERxN2NOaWs2RzNXRFFCRVAzSER2bjNqd3JqRnBKQ0ZvRDY4UFJpdVBUM3NNbGh5dVFSeXplSXlURllzQlZHeVYyT0wzRTFLVzBrRUoxbXZSbUxndmV3NXZaUEdfSFowaXd0WkVab0wxYS1XRWttWDBwMXo2eWhMaDlPT1E1bGFiVnYzTy1XYnpXMVpSTDljVkg2ZThWVl9sU1hnSE9laUo4c1VWZ2dNR3JpUVhVY2lfRGpKZTB6U0RQX0xreWhTbjEyVERsanhk?oc=5",
+   "temps": "2027-01-01T11:18:55+00:00"
   },
   {
    "cat": "International",
-   "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+   "titre": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/sports/20270101-r%C3%A9trospective-2026-les-meilleurs-moments-de-sport-de-l-ann%C3%A9e",
+   "temps": "2027-01-01T11:08:59+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Tornade et coulées de boue : une tempête alimentée par El Niño balaie la Californie",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/video/video-tornade-et-coulees-de-boue-une-tempete-alimentee-par-el-nino-balaie-la-californie_299181",
+   "temps": "2027-01-01T11:04:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Pluies, inondations et glissements de terrain : chaos en Californie",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+   "temps": "2027-01-01T11:04:25+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "« Ils trament quelque chose contre nous » : une présidence lituanienne de l'UE sous la menace des ingérences russes - Les Echos",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUXBxSjk2M21yd0V3N0NnRWpsRThZZGhLMlMwMnJDN213VlVpZHdteWtHNE5LYmk0RU93bURWSXh4VXlsQ1BRcUREZ0VmRzdPdm9yUmFSbWpPZ0dDRWZsUDZEamNWY3BfRm5PaWhiXzJBaDNWWlBIeEJMS3hqSXAwMERQVE1JWWktN2NQN1RnSzl3TjVXS004djJpQk1uX1BjNUdWMUM1d3BHN1I0bm1HcWhKT3ZIbUdPZ29RRVN5TkdZUDBzWlBUd2JXdUdTa0d3MDdWTHJnSW1KdHFiOUxWUlNlN2hybldE?oc=5",
+   "temps": "2027-01-01T11:00:09+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le monde accueille 2027, découvrez les festivités en images !",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-le-monde-accueille-2027-d%C3%A9couvrez-les-festivit%C3%A9s-en-images",
+   "temps": "2027-01-01T10:58:28+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cyberattaques en série en France : que deviennent nos données volées ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
+   "temps": "2027-01-01T10:46:41+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
+   "temps": "2027-01-01T10:43:29+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Crans-Montana : \"Vous avez droit à la justice\", assure le président suisse",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-crans-montana-vous-avez-droit-%C3%A0-la-justice-assure-le-pr%C3%A9sident-suisse",
+   "temps": "2027-01-01T10:39:58+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
+   "temps": "2027-01-01T10:37:39+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
+   "temps": "2027-01-01T10:33:35+00:00"
+  },
+  {
+   "cat": "Europe",
+   "titre": "L’Union européenne ferme le robinet du gaz russe au profit des États-Unis - TRT Français",
+   "source": "TRT Français",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jbS1qMENZMVl5TU4yMEpyRkIyZ3AxN2FndTU4bHIyaVR1UEUxU2VXUkFRQXdERTBrY2x5WEVWWE0weHNsN3VwNVp1Tm92Z2d2bVpxRVZFYzFnZXVC?oc=5",
+   "temps": "2027-01-01T10:22:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+   "temps": "2027-01-01T10:19:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Comment sortait-on du lit avant l’invention du réveil ?",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/article/courrier-ados-comment-sortait-on-du-lit-avant-l-invention-du-reveil_284867",
+   "temps": "2027-01-01T10:16:05+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
    "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
-   "temps": "2026-12-31T18:22:37+00:00"
+   "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
+   "temps": "2027-01-01T10:15:47+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
+   "temps": "2027-01-01T10:08:10+00:00"
   },
   {
    "cat": "Catastrophes",
-   "titre": "Sécheresse : 27 communes du Val-d’Oise reconnues en état de catastrophe naturelle - laclepublique.fr",
-   "source": "laclepublique.fr",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGMtUDlsWmNtam1faG5XbG1nbm9FZk5jNENVZ2tFU2N3MEpveklDQmNxM3UwSV9uVkFTaGp2Sk0tT01VNVkwdGdUa09fVEZtY0h2NlhKbUpwakQwVFhzU3dFNEpLWXZwLUNxU2xzckZOZE4wanR5UkE2RTB4OW52T1JjRjBXa1FrenNaQlF3eU5PRTREeDNBbzJ5TQ?oc=5",
-   "temps": "2026-12-31T18:21:43+00:00"
+   "titre": "Catastrophe naturelle : dès le 1er janvier, une seule franchise légale pour 2 sinistres à moins de 4 mois - JeChange",
+   "source": "JeChange",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVh3SDVwNkJUVTFwYUZKNjc3U1ZXXzFmSVliY0VXQi1BRFRLQThHZUFUU0YtSFduRWgySlBheGRXOHBFRzRNMDExaDdYaEdlU1ltSjNtZ1dHdi1idzdjVFFWNnc3MmFwSEt3bUxiWHJWd3BQYnNoSTZRSGt4QVlId3hWNmIzcUJBaDNyTk90ODdoZUhubWYteEhsMXFrbEhmS0dNVUoxWmRVbDNaMFhuSjNGeGVOVVI3cE5ZTk13MVFreWJ2WEszMHhn?oc=5",
+   "temps": "2027-01-01T10:07:00+00:00"
   },
   {
-   "cat": "International",
-   "titre": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
-   "temps": "2026-12-31T18:20:24+00:00"
+   "cat": "Asie",
+   "titre": "Chine : la principale filiale d'Evergrande déclarée en faillite par la justice - France 24",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcU9INE90TlRIbnE3Z1RWZVlHaEVBdUkzUVBBaS1WTjd0UjZJZHZMRzlPb0pNRW1LbktRdUF3X1cwekY2N2VjTHNSYUxidGh4NUVnSXktRV9STFRVZkRWXzhuVUhZdWJ5TEc0YVk1bklBbG9VMlA3dTJ4dXQ0blpaS3U3LWRHbFJ4M2hBazlJa012SzV6ZldiUENPem1lQzRrVXFvTEtKemJhU0YtcFNVb0hTY1dVSEhSOHBwbGJRTmRaRjloazNtU1JuUldlVnYySThoVlZn?oc=5",
+   "temps": "2027-01-01T10:02:25+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Autour de La Châtre. Sécheresse 2026 : dix communes reconnues en catastrophe naturelle pour des mouvements de terrain - echoduberry.fr",
+   "source": "echoduberry.fr",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRGZHMWg2em03YTV4QUstZmQ2M2x0UGJJRnBuVUJIaXcxY3pqcEhQMW8xOWZ6Ry1SQ2pYRlEtcnhJNmhCX0tFSUhxTmlrVGIwUnVXLTQtSlRJaVVFX0labnVzeEY4UjNPcGc4bzU3NEdkVnhERHlCcFJqWHhVQXRHTlIzZ3VKSWRGWm5YQTdydFJVcFR1VmR4QVQwekxBT21TVWFjUWduSkoyeUhaUTk5UFRPVGd4RThud0xmOGtRVXd3bWpVSWl3bGJNSVBhZkFRRHIyR1QwYnJYWkZjSjhCRHBFR0xJMHlQR3RJNkFR?oc=5",
+   "temps": "2027-01-01T10:00:00+00:00"
   },
   {
    "cat": "Afrique",
-   "titre": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR - France 24",
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenBPVmtxNWpJUUJ5TmFRTE9FeXpma0hTUDFMNExJOTJ1ZUNjU09pMUJjeGI0VmFyVGNFNTcxMUxoQU03MWE5Y0JHU2M2ZkswRTdmM1cyWTlnOEZWYng5U0tEbDY3UWh0RXB2ZWszd05CUDlNODBacXlaMWlNWldSZjduRnJRTzdHbnN5dkNPSUhNSl9EU3BUT1p2bTF2R21RQWNtMEtNOThrbFVRWVBRZTcxTDNXMGc2NUE?oc=5",
-   "temps": "2026-12-31T17:58:00+00:00"
+   "titre": "Argentine, Nigeria, Italie, Mexique, Palestine… Quelles sont les élections à suivre dans le monde en 2027 - maville.com",
+   "source": "maville.com",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcFMtSXBrcGNSUk5hQmlNRHJFdEdXQU13RTktdHdVaS0wck9kLXo5NUFqbl9xRG9zRGtzcmVlbFlWNTJ6cTNOdzNyUmJybHlDR0JFM2JYaVRKa21PQVlrOXVDdEQ0X0lUODRoekdJbVB3dHBpNlBoVU82YjlJUWhBT3owMVpkVUxtS19sRHAwZUhJdEFmQUJWYzl3OHhxNUplVDJxekgzYl9jZ2s0VGpja0JIZ2JUOW9tU1dod1Q5MHp2RUlDS1lHNHFCSTBvMHEzdTVPZC1wLVlpbVh3U2pwWldtWWpuLVhKUmpJOXdkSWIwcWdkVjZWQWExQQ?oc=5",
+   "temps": "2027-01-01T09:30:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Venezuela: six mois après les séismes de La Guaira, une vie précaire et toujours la recherche des morts",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-venezuela-six-mois-apr%C3%A8s-les-s%C3%A9ismes-de-la-guaira-une-vie-pr%C3%A9caire-et-la-recherche-des-morts",
+   "temps": "2027-01-01T09:27:29+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Cameroun: «La paix doit régner avant, pendant et après les élections», déclare Paul Biya pour 2027",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20270101-cameroun-la-paix-doit-r%C3%A9gner-avant-pendant-et-apr%C3%A8s-les-%C3%A9lections-d%C3%A9clare-paul-biya-pour-2027",
+   "temps": "2027-01-01T09:21:09+00:00"
+  },
+  {
+   "cat": "Ukraine",
+   "titre": "Dans son message de Nouvel An, Zelensky tacle la \"poule russe\" et envoie une pique à l'administration Trump - La Libre.be",
+   "source": "La Libre.be",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOeHhnbV83UDB1T1FhbmtGMDJXdmxSV0k5S2lPek9hMGx4NkVNVjMxNWNDU05kZ1B3MnFsYlBWT2Q1VkluZUZVUXpvWXRYam1GY1V4RUxYWlhUTTVqbGVENERPYWwybFJKT3lfSURGQ0NKVE1wSHVzOTdrUnJGanZtdEsxTzY3Y0lJLWtacGkzZjl1aDRENDI3c2tMVVdXUzJyMEs1NnZDX0RYVkRKclR1QUFWOXRSYV9jb0RMZFFJbUc0YXY2V3dtLW5YQXY1akRWVkNsbmtkQm0yZWRIU0FESXFBMUdoTFdCQVR6cjdCRjNVeC00VWZYUEtaUzR0WjVjUHVYWm1KWElIRXhFUzlsUXZCSkVsMnpQdDRSczF6SDkxSnZGQ0FkZ0ZBSjJRYURHT0E?oc=5",
+   "temps": "2027-01-01T09:18:00+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "L’Amérique latine aussi se lance dans la course à l’espace",
+   "source": "Courrier international",
+   "url": "https://www.courrierinternational.com/long-format/analyse-l-amerique-latine-aussi-se-lance-dans-la-course-a-l-espace_284872",
+   "temps": "2027-01-01T09:05:12+00:00"
   },
   {
    "cat": "Amériques",
-   "titre": "Les frappes américaines à Cuba exacerbent les divisions en Amérique latine - Orange Actualités",
-   "source": "Orange Actualités",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGlXTnhmRnkzMzhiSkNKMENKaHEyTllUdTNWRkRXb1JFSlFoV3N3d2RtQVYxUnNIYlVlTFI2R0wwX2lzVzFSS2oxVnpKSE54MHpHY1ZOZG1KZWNuNFVIaFBhWG4tWmt3SzV2NmN1N29lSGFpem90elBVWFNqckFEeTQ1VXZsckVYX0J0ZFA5RWNlVEZ1bEpWNmNsRWpJVHFBbUJJOGtRU2g1S2dUWFZfX1U2VDhoX1RlVTh3X2Utc3Q?oc=5",
-   "temps": "2026-12-31T17:35:39+00:00"
+   "titre": "L’Amérique latine aussi se lance dans la course à l’espace - Courrier international",
+   "source": "Courrier international",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcmlCUGMyLU9LalE0b0s0UDRzYnBTZ2hzNVNUQ0hHMXFCWk1Da1pqaUJyTzQxLWRtMUVXOEV5S0g5SWx0N095a3NtUjFHNVZaTmFOOC1jMk9PY1J2UW55SFZUcUYtWDV2Zi12SExDXzdwejhxQzhJQzhXWld0TXN4c25EWkl2RXRidHZ5RVBXSnBrdzhKRllPM2gyTG9GLXlNcmJ0TFpJTDE2eXJiZHpsckdUNFZ5R0pEZUJaZFNCYlI?oc=5",
+   "temps": "2027-01-01T09:05:12+00:00"
   },
   {
    "cat": "International",
-   "titre": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
+   "titre": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
-   "temps": "2026-12-31T17:30:03+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir",
-   "temps": "2026-12-31T17:16:16+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-   "temps": "2026-12-31T17:00:10+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les Nouvelles Mésaventures de Cliff Booth” : avec Brad Pitt, pas besoin de scénario",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/sur-netflix-les-nouvelles-mesaventures-de-cliff-booth-avec-brad-pitt-pas-besoin-de-scenario_299055",
-   "temps": "2026-12-31T17:00:08+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062",
-   "temps": "2026-12-31T16:30:13+00:00"
-  },
-  {
-   "cat": "Moyen-Orient",
-   "titre": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ? - Courrier international",
-   "source": "Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObURoeFg5Ty1UY0M2SkY0andDUG1XTTlvTEtfRS1GQUNBcmxPQlNlVkdsNFlINVphZ255NUhzNE12RWlkeS1rZGVadTRJcngxQW9XQjFtbTU5RTI3U29KNVktRWE1aDlnSnJXQktGb0xIeDVRTTdwNXAtQXQxdkZyVkl0RzdpQi03SDAxbVRCdi1iMVFNRzFHamVTSlh4NGxGdUxKM1ZjRzdvLW9udWJVMEZySV9yWUJhdDRvYnRqbEZmQQ?oc=5",
-   "temps": "2026-12-31T16:30:13+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les événements qui ont marqué l’actualité en 2026",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026",
-   "temps": "2026-12-31T16:27:30+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
-   "temps": "2026-12-31T16:26:57+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-une-jeune-p%C3%A2tissi%C3%A8re-met-en-valeur-les-produits-locaux",
-   "temps": "2026-12-31T16:20:50+00:00"
-  },
-  {
-   "cat": "Afrique",
-   "titre": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie - Libération",
-   "source": "Libération",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOY214d0RISzB4cEo1dHZDWDBwUDFmUS1VTjEyWUd5T0ZkbjhrZWJiTGxVZ01CSXJEUnlZQzZvVnJXdUo4MVJYdWp3R25sczNpR0k1LUhiRGhwRXBZa1Y1WVJnT3lRVmdQS2xqc1M0VnNoYjNiNWlPdU0tc1hjQ29faUtfZTA1QjE1SmdyQlVLY3BPaWp5YXFaeWo1RWRzX2VrdUFpZm93OXNmVDJQVllmaTNDTUx3YldvZ1pYalNVbC0zNDRLWS12ZHdHZlNJX3FVbC03ZEJ3elVlR1VFTHhjRTc5UDFpdENCVFVUMXZDZWhVNGVKUkQ1dUJid0Q4XzRWN1JUY0FBcmlxVURa?oc=5",
-   "temps": "2026-12-31T15:57:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Edwin Yansané dévoile les secrets du chocolat chez Edwart",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-edwin-yansan%C3%A9-d%C3%A9voile-les-secrets-du-chocolat-chez-edwart",
-   "temps": "2026-12-31T15:42:28+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "La Lituanie prend les rênes de l’UE pour six mois, mais “elle n’a que quelques semaines pour agir”",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/defi-la-lituanie-prend-les-renes-de-l-ue-pour-six-mois-mais-elle-n-a-que-quelques-semaines-pour-agir_299082",
-   "temps": "2026-12-31T15:40:11+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "L’ancien président du Panama Ricardo Martinelli condamné à dix ans de prison dans l’affaire Odebrecht",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/une/une-du-jour-l-ancien-president-du-panama-ricardo-martinelli-condamne-a-dix-ans-de-prison-dans-l-affaire-odebrecht_299084",
-   "temps": "2026-12-31T15:39:17+00:00"
-  },
-  {
-   "cat": "International",
-   "titre": "Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
-   "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/vu-d-espagne-les-derniers-v-ux-d-emmanuel-macron-un-bilan-conteste-et-un-heritage-complique_299059",
-   "temps": "2026-12-31T15:34:02+00:00"
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
+   "temps": "2027-01-01T09:00:14+00:00"
   },
   {
    "cat": "Asie",
-   "titre": "La Corée du Sud passe à son tour en 2027, avec un feu d'artifice sur la plus haute tour du pays - BFM",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0VTRjdKcW51aXZQb1hrVEtYWkJBeEZWcVBLSjFRd25UYmItZWQwVndIaGlnb3hJT0RvWGpSY3ZJVG43SHFvUHI3LVBfUnlmYThnalM4UXBUNVpUV1dNbjNndmFSTFVSazkzOHZqUHVvN2xKRmNWVnB4dElWOXBOY2hONWMxenRoVnlueWViNVMwbXlTRTlGYlFxOFBkcGFueC0wZGtsRW9iVUt5am5BQzNIVlU2T2RPdE52OWw0UkwwZGlUSTRaQmEzLVpCQzVYLXVuZmVxR1VqNzZvTVhBbHphQzh0MHNKaThXLWVRYnM3X2k3UWpDYUJMSDZ4Unctd3c?oc=5",
-   "temps": "2026-12-31T15:29:32+00:00"
+   "titre": "Le triptyque gagnant de Zhu Rongji, légendaire réformateur de la Chine - l'Opinion",
+   "source": "l'Opinion",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWJlRGpORGNwQy1iT0RBZHNRSXpodm9LXzFwWmZwUnRVeUZPWTNDZXYtU0ptOWh0MzNJMWVkRkRUcml5MXd2R2pNY3ktaTl4WE5RdWlua292WlBrWVNhVnBwYloyWC02NmkxX1JDOWFRZElSYWFBNWxTSVgyTGtnR2c0Ym51VzEyTERsMzlRaExfNVRmbmJlUzJrV2Fpd1hkOHZjNVNlUGxPWms?oc=5",
+   "temps": "2027-01-01T09:00:00+00:00"
   },
   {
    "cat": "International",
-   "titre": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
-   "temps": "2026-12-31T15:16:30+00:00"
+   "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+   "temps": "2027-01-01T08:58:32+00:00"
   },
   {
    "cat": "International",
-   "titre": "Au Kirghizistan, l’affaire des 22 nourrissons révèle les zones d’ombre de la GPA",
+   "titre": "Le Royaume-Uni réintègre le programme Erasmus+, six ans après en être sorti avec le Brexit",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/europe/20270101-le-royaume-uni-r%C3%A9int%C3%A8gre-le-programme-erasmus-six-ans-apr%C3%A8s-en-%C3%AAtre-sorti-avec-le-brexit",
+   "temps": "2027-01-01T08:32:14+00:00"
+  },
+  {
+   "cat": "Afrique",
+   "titre": "Argentine, Nigeria, Italie, Mexique, Palestine… Quelles sont les élections à suivre dans le monde en 2027 ? - Ouest-France",
+   "source": "Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkdKRVlkaV84dEhiTGhBdzBuNFdkOUhmWkFWWWlsWVNxSUZ0QU5rZW9DQjF3MnJDNjNfOVZvd05hZ0hXaDl0eVFTMzR3d2p3MzlqV0k5YzJ5Ym1rN25VdTFpVWlFTU1tU1R6d2ZjQzg0LVAwSldoRHFHMEtEclpDRm5hcjNqV0dUQ0RkQ092Rk5qeURRQnViLWI3R0pJcllWOHRsQ2MtekM5ODBSUVYwV2xuS1d4TTlmZkFnZkwxUHN0bGZKQTFoOExYMXBueVhacHh6T2ZsaVJiMFJXV09UaGNyaW4xeDdHRUZhRlY0QUd4N096QzdTbHpWNnZVWG50?oc=5",
+   "temps": "2027-01-01T08:30:11+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "En Europe, onze pays aux urnes en 2027 et un coup de barre à droite ?",
    "source": "Courrier international",
-   "url": "https://www.courrierinternational.com/article/societe-au-kirghizistan-l-affaire-des-22-nourrissons-revele-les-zones-d-ombre-de-la-gpa_299063",
-   "temps": "2026-12-31T15:14:52+00:00"
+   "url": "https://www.courrierinternational.com/article/politique-en-europe-onze-pays-aux-urnes-en-2027-et-un-coup-de-barre-a-droite_298953",
+   "temps": "2027-01-01T08:13:12+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "Le Parlement le plus puissant au monde? Les pouvoirs du Congrès américain à l’épreuve de l’ère Trump",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20270101-le-parlement-le-plus-puissant-au-monde-les-pouvoirs-du-congr%C3%A8s-am%C3%A9ricain-%C3%A0-l-%C3%A9preuve-de-l-%C3%A8re-trump",
+   "temps": "2027-01-01T08:11:36+00:00"
+  },
+  {
+   "cat": "International",
+   "titre": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+   "temps": "2027-01-01T08:10:40+00:00"
   },
   {
    "cat": "Catastrophes",
-   "titre": "Inondations, coulées de boue : 49 communes héraultaises reconnues en catastrophe naturelle - Echo des Tribunes",
-   "source": "Echo des Tribunes",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTJLZFBpU3E0RFhaZzJfYUF1aUZlLWo3RHROMUJaVUw0V1pKcHlGVjYwYXRVaVBOQVNTdHNWaVcxcVZCNzdEbE9kdlBNNHJUWlFBWUdRR0tWd0JYbkpTZFk1SUNnWlJycTFlRjlEdzUtT2hBNkY5SVJEQWtpZTRJVWhBemhlbUtPY3pJTUNYRGpCZ3I1TXUycVNNQ0ZqSjg1ZWtKSUpYZlJxNEd1czRlaWNtZ1pNOGdZUUlWZllvc09CTWE4dFRQdTVUR2pIZ2RfcVQ4aGtMVi1EZw?oc=5",
-   "temps": "2026-12-31T15:13:03+00:00"
+   "titre": "Après la sécheresse de l’été 2026, l’état de catastrophe naturelle reconnu dans 35 communes du Lot-et-Garonne - Actu.fr",
+   "source": "Actu.fr",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGNGRWlKc0N3b0RzRnZTUDh6aG9ScUhEeEg5RDJTSlBOeEV3ZkQ1WmNra2JXRDhYUUlRdHowcUxxNTFDQ0hkOGlIeWxXM0RDZjRvNWQ1SWpyQVdfRTdPTGx0OUlMZjVyM2NWa1NaemZ3aFVMZlg0VHRQTXJtNGhucVB0NVdTWlZzb3BIUXQ5M01TS3hhWHZYTnNTUlp4akVpdWRDWmhOZmNqekhYUFBSREUwQnRvWmJWOGdjWUZMTklkZm5XOVVQRktySEJZQk50ZjJFQU9KMGdnamNp?oc=5",
+   "temps": "2027-01-01T08:06:01+00:00"
+  },
+  {
+   "cat": "Catastrophes",
+   "titre": "Vallauris : l'état de catastrophe naturelle de nouveau reconnu après les intempéries de février - www.nicemag.fr",
+   "source": "www.nicemag.fr",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVZ5cGZ1dS1jYndVMUY5Vm42ZW9UQ3VlSXhIVUxtRE5XTWdLaXVjcnVfUzdmVXJpR05vaWVlT2J3eFJpY2U2X2VwUXlzNjBYTnMwOXVoNFpHYU9mdXJ6a2tHZWhZZE85NC1lNzhBTW00aXZKbE1mRkRZT0dVTGJ6WVpPTTNOd3MtbjNTbEtZQVdTTnNnejNoV3lnUV9VQVpkdTQ0aTZOWHRpM3JvbFJuMU04M0c?oc=5",
+   "temps": "2027-01-01T08:00:00+00:00"
   }
  ],
  "avertissements": []
